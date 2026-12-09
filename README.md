@@ -117,6 +117,7 @@ Python 3.11+, standard library only (pytest for the tests).
 | **"Asymptomatic" matched "symptomatic."** A rule that *allowed* asymptomatic brain metastases was counted as an exclusion. | Reading a sample of brain-metastases matches. | Added word boundaries so allowances are recognised. |
 | **"ECOG 0, 1, or 2" read as "0 or 1."** The comma before "or" was not handled, which would have overstated restrictive performance-status rules. | Spotted while reviewing the parser, before the first full run. | Fixed the list parser and added a test. |
 | **"Creatinine ≤ 1.5 ULN" marked vague** because it lacked an "×". | Reading vague kidney matches. | Accepted thresholds with or without "×", and "UNL" as a variant. |
+| **The pipeline crashed on Windows when saving results.** Output files were written in the system's default cp1252 encoding, which cannot store characters such as "≥" from trial criteria. | Running heart failure on Windows stopped with a `UnicodeEncodeError` while saving its results, leaving an empty trials file. | Wrote output files as UTF-8 (`encoding="utf-8"` in `run.py`). Rerunning without any special settings produced identical files. |
 
 Still open: broad "investigator judgement" clauses can trigger the
 psychiatric category, and registry criteria are shorter than full protocols,
