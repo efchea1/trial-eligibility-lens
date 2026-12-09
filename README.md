@@ -114,8 +114,15 @@ them all.
 
 **How it was built:** I chose the problem, designed the exclusion taxonomy
 from the FDA and ASCO guidance, set the validation approach and reviewed the
-results. The pipeline code was written with Claude (Anthropic); the Amplify
-app will be built with the AWS Agent Toolkit's Amplify skill.
+results. The Amplify Gen 3 app was set up and deployed with Claude Code using
+the AWS Agent Toolkit's aws-amplify skill (December 8–9, 2026): the skill
+guided creating the app in us-east-2, connecting this GitHub repo with `app/`
+as the root directory, and checking deployments and build logs. It also
+shaped the refresh design: Amplify Gen 3 has no scheduled functions, so the
+weekly refresh runs on GitHub Actions and redeploys through a git push. The
+application code was written with Claude (Anthropic): the pipeline and
+classifier, and the React front end in Claude Code. Timeline:
+[`docs/agent-toolkit-usage.md`](docs/agent-toolkit-usage.md).
 
 ### Run it
 
