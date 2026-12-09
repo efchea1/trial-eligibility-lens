@@ -55,8 +55,14 @@ def test_kidney_defined_clearance():
 
 
 def test_kidney_vague():
-    r = f("Inclusion Criteria:\n* Adequate organ function", "kidney")
+    r = f("Inclusion Criteria:\n* Adequate renal function", "kidney")
     assert r["present"] and r["vague"] is True
+
+
+def test_generic_organ_function_is_not_kidney_or_liver():
+    # Labelling rule: "adequate organ function" that names no organ counts for neither.
+    for cat in ("kidney", "liver"):
+        assert not f("Inclusion Criteria:\n* Adequate organ function", cat)["present"]
 
 
 def test_kidney_serum_creatinine():

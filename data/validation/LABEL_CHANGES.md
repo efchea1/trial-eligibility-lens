@@ -14,7 +14,8 @@ reviewing classifier disagreements.
 - **Kidney and liver:** a vague "adequate organ function" that names no organ
   is 0. A criterion that names the organ ("renal function", "liver
   dysfunction") or sets a specific lab test (creatinine, bilirubin, urine
-  protein) is 1.
+  protein) is 1. An organ named inside a list of excluded illnesses
+  (e.g. "…renal or hepatic disease…") counts.
 - **Brain metastases:** an exclusion of leptomeningeal disease alone, with no
   brain or CNS metastases mentioned, is not a brain-metastases exclusion (0).
 - **Donor-only exclusions:** still count.
@@ -97,6 +98,15 @@ no prediction that agreed before stopped agreeing.
 | Performance status (ECOG 0-1 only) | 1.00 → 1.00 | 0.94 → 1.00 |
 
 ## Known limitations
+
+Repeated criteria: near-identical criteria from the same sponsor can repeat
+across trials, so trials are not fully independent and the 95% intervals are
+somewhat narrower than they should be. Examples: NCT02442765, NCT02442778 and
+NCT02446132 (Otsuka, Alzheimer disease) share the same systemic-disease
+exclusion; NCT02477800 and NCT02484547 (Biogen) share "Indication of impaired
+renal or liver function". Shared wording also appears across sponsors:
+NCT03380442 (University of Helsinki) and NCT03429075 (Imperial College London)
+use nearly the same "Medically significant condition …" exclusion.
 
 Brain metastases: four trials are still flagged that are labelled 0. A rule
 for sentences that allow or only measure brain metastases was drafted but not

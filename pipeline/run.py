@@ -25,11 +25,15 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--condition", required=True)
     ap.add_argument("--slug", required=True)
-    ap.add_argument("--use-cache", action="store_true", help="reuse raw/{slug}.json.gz if present")
+    ap.add_argument("--use-cache", action="store_true",
+                    help="load raw/{slug}.json.gz instead of fetching; stop with an error if it is missing")
     args = ap.parse_args()
 
     raw_path = DATA / "raw" / f"{args.slug}.json.gz"
-    if args.use_cache and raw_path.exists():
+    if args.use_cache:
+        if not raw_path.exists():
+            raise SystemExit(f"--use-cache: {raw_path} not found. Nothing was fetched. "
+                             f"Run without --use-cache to fetch from ClinicalTrials.gov.")
         studies = load(raw_path)
     else:
         studies = fetch_studies(args.condition)
