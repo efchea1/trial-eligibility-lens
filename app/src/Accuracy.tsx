@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import type { AccuracyInfo } from './conditions'
 
 type Score = {
   label: string
@@ -9,15 +10,6 @@ type Score = {
   precision_ci95: [number, number] | null
   recall: number | null
   recall_ci95: [number, number] | null
-}
-
-export type AccuracyInfo = {
-  /** Path of the scored validation results, as written by score_validation.py. */
-  file: string
-  /** Sentences shown under the table. */
-  notes: string[]
-  /** Link to the full method and results. */
-  more: string
 }
 
 const fmt = (x: number | null, ci: [number, number] | null) =>

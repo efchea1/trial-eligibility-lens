@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
-import { Accuracy, type AccuracyInfo } from './Accuracy'
+import { Accuracy } from './Accuracy'
+import { CONDITIONS, noteText, rankGroups, type Condition } from './conditions'
 import { ResultsTable, type Category, type Row } from './ResultsTable'
 
 type Summary = {
@@ -9,51 +10,6 @@ type Summary = {
   scope: string
   categories: Record<string, Category>
 }
-
-type Condition = {
-  slug: string
-  name: string
-  /** Category keys not shown for this condition. */
-  hidden: string[]
-  note?: string
-  /** Set when the classifier has been checked against hand labels for this condition. */
-  validation?: { headline: string; detail: string; accuracy: AccuracyInfo }
-}
-
-/** Rows that only make sense for cancer trials. */
-const ONCOLOGY_ONLY = ['brain_mets', 'performance']
-
-const CONDITIONS: Condition[] = [
-  {
-    slug: 'lung-cancer',
-    name: 'Lung cancer',
-    hidden: [],
-    validation: {
-      headline: 'checked against 60 hand-labelled lung cancer trials',
-      detail:
-        'On 30 trials not used for tuning, it mostly missed exclusions rather than inventing them, so these figures are more likely slightly too low than too high. See “How accurate is this?” below the table.',
-      accuracy: {
-        file: '/data/validation/lung-cancer.json',
-        notes: [
-          '30 trials is a small sample, so every range is wide. Body weight (2 trials) is barely measured, and language (no trials) is not measured.',
-          'Known weakness: trials that enrol people with brain metastases can be flagged as excluding them.',
-          '7 of the 30 trials were not standard lung cancer treatment trials (multi-tumour, neuroendocrine, imaging and blood-clot trials); the ClinicalTrials.gov search returns some of these, and they are counted in the figures above.',
-        ],
-        more: 'https://github.com/efchea1/trial-eligibility-lens#6-validation',
-      },
-    },
-  },
-  { slug: 'heart-failure', name: 'Heart failure', hidden: ONCOLOGY_ONLY },
-  { slug: 'type-2-diabetes', name: 'Type 2 diabetes', hidden: ONCOLOGY_ONLY },
-  { slug: 'alzheimers', name: "Alzheimer's disease", hidden: ONCOLOGY_ONLY },
-  {
-    slug: 'depression',
-    name: 'Depression',
-    hidden: [...ONCOLOGY_ONLY, 'psychiatric'],
-    note:
-      'Psychiatric history is not shown for depression. In these trials, psychiatric rules mix two things the classifier cannot yet tell apart: rules that define who the trial is for, and rules that exclude people with other conditions such as bipolar disorder or psychosis.',
-  },
-]
 
 function conditionFromHash(): Condition {
   const slug = window.location.hash.replace(/^#/, '')
@@ -93,10 +49,11 @@ function App() {
   }
 
   const rows: Row[] = summary
-    ? Object.entries(summary.categories)
-        .filter(([key]) => !condition.hidden.includes(key))
-        .map(([key, c]) => ({ key, label: c.label, ...c.overall }))
-        .sort((a, b) => b.pct - a.pct)
+    ? rankGroups(condition, summary.categories).map(({ key }) => ({
+        key,
+        label: summary.categories[key].label,
+        ...summary.categories[key].overall,
+      }))
     : []
 
   return (
@@ -152,7 +109,9 @@ function App() {
               rows={rows}
               categories={summary.categories}
             />
-            {condition.note && <p className="note condition-note">{condition.note}</p>}
+            {condition.note && (
+              <p className="note condition-note">{noteText(condition, summary.categories)}</p>
+            )}
             {condition.validation && (
               <Accuracy
                 key={condition.slug}
