@@ -11,7 +11,10 @@ Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hac
 > depression trials. The web app is live on AWS Amplify Hosting at the link
 > above. All numbers are **preliminary**. The classifier has been checked
 > against 30 hand-labelled lung cancer trials (section 6); the other four
-> conditions have not been validated.
+> conditions have not been validated. **Scheduled data refreshes are
+> switched off until judging ends (February 12, 2027)**, so the live figures
+> match this submission; section 5 will be updated to the latest figures at
+> submission. Weekly refreshes resume after judging.
 
 ---
 
@@ -69,17 +72,33 @@ them all.
    (the organ is named but no threshold is given, such as "adequate renal
    function"). A generic "adequate organ function" that names no organ is not
    counted as a kidney or liver exclusion. Every result keeps the exact
-   criterion text as evidence. Covered by 29 unit tests.
+   criterion text as evidence. Covered by unit tests (52 across the
+   pipeline, including the refresh check).
 4. **Summaries** (`pipeline/leftout/summarize.py`): share of trials with each
    exclusion, with Wilson 95% confidence intervals, by phase, sponsor type,
    start period and recruiting status.
 5. **Validation tools** (`make_validation_sample.py`,
    `score_validation.py`): draw a random sample for blind hand-labelling,
    then report precision, recall and F1 per category.
-6. **Web app (planned):** AWS Amplify Gen 2 front end with an exclusion map,
-   a trend view, a trial drill-down that highlights the matched text, and a
-   private in-browser checker ("could I join?"). A scheduled AWS Lambda will
-   refresh the data weekly into Amazon S3.
+6. **Web app** (`app/`): a static React + Vite site on AWS Amplify Gen 3
+   Hosting. It shows, for each condition, the share of trials excluding each
+   group with its 95% CI, read from the summary files in `app/public/data/`.
+   Planned: a trend view, a trial drill-down that highlights the matched
+   text, and a private in-browser checker ("could I join?").
+7. **Weekly data refresh** (`.github/workflows/refresh.yml`): a GitHub
+   Actions job, Mondays 06:17 UTC. It fetches fresh records, re-runs the
+   classifier and summaries, and runs `pipeline/check_refresh.py`, which
+   blocks publishing if a summary is malformed or impossible, trial counts
+   drop by more than 10%, any figure moves by more than 5 points, the unit
+   tests fail or the app build fails. On a pass it commits the new summaries
+   to `main`, and Amplify's git deploy publishes them. On a block the
+   published data stays live, the reason is logged in
+   `data/REFRESH_LOG.md`, an issue is opened and the run fails. Amplify Gen 3
+   has no scheduled functions, so the schedule runs in GitHub; it needs no
+   AWS credentials. A manual run can allow a large change, with a recorded
+   reason, for an intended classifier change. Scheduled runs are skipped
+   while the repository variable `REFRESH_ENABLED` is `false`, and always
+   from January 14 to February 13, 2027 (UTC) as a backstop for judging.
 
 **How it was built:** I chose the problem, designed the exclusion taxonomy
 from the FDA and ASCO guidance, set the validation approach and reviewed the
@@ -91,9 +110,11 @@ app will be built with the AWS Agent Toolkit's Amplify skill.
 ```bash
 cd pipeline
 python run.py --condition "lung cancer" --slug lung-cancer
+python run.py --condition "lung cancer" --slug lung-cancer --use-cache   # reuse data/raw; stops if missing
 python -m pytest -q tests
 python make_validation_sample.py --slug lung-cancer --n 30
 python score_validation.py --slug lung-cancer
+python check_refresh.py --help   # the refresh safety check
 ```
 
 Python 3.11+, standard library only (pytest for the tests).
@@ -107,7 +128,7 @@ Python 3.11+, standard library only (pytest for the tests).
 | `docs/img/exclusion-map.png` | *(placeholder)* How often each group is excluded from lung cancer trials |
 | `docs/img/drill-down.png` | *(placeholder)* The exact criterion text behind one trial's classification |
 | `docs/img/checker.png` | *(placeholder)* The checker run on a labelled example profile |
-| `docs/img/architecture.png` | *(placeholder)* The AWS architecture: Amplify, Lambda, S3, CloudFront |
+| `docs/img/architecture.png` | *(placeholder)* The architecture: the static site on Amplify Gen 3 Hosting, deployed from `main`, and the weekly GitHub Actions refresh |
 
 ## 4. What broke, and the fix
 
@@ -127,11 +148,16 @@ psychiatric category, and registry criteria are shorter than full protocols,
 so some exclusions are missed and vagueness may be overstated. Both will be
 measured in the hand-labelled validation.
 
-## 5. What I found (preliminary)
+## 5. What I found (preliminary, as of 2026-12-08)
 
 > **Every figure in this section is preliminary.** Only lung cancer has been
 > checked against hand labels, on a small sample (section 6); the other four
 > conditions have not. Do not cite these numbers yet.
+>
+> These figures are a snapshot from December 8, 2026, and will be updated to
+> the latest figures at submission. Scheduled refreshes are switched off until
+> judging ends (February 12, 2027), so the live app shows the same figures as
+> this section; `data/REFRESH_LOG.md` records every refresh.
 
 Scope for all five conditions: interventional drug or biologic trials, phase
 2 or 3, started 2015 or later, with readable eligibility sections. Data pulled
