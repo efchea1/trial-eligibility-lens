@@ -1,0 +1,338 @@
+{
+ "data_date": "2026-12-08",
+ "seed": 2026,
+ "n_per_category": 5,
+ "categories": {
+  "age_upper": [
+   {
+    "nct_id": "NCT06128980",
+    "title": "Withdrawal of Treatment for Heart Failure Patients With Recovery From Tachycardia-induced Cardiomyopathy",
+    "sentence": "18 years or older and able to consent"
+   },
+   {
+    "nct_id": "NCT04945460",
+    "title": "A Study of Sotatercept for the Treatment of Cpc-PH Due to HFpEF (MK-7962-007/A011-16)",
+    "sentence": "maximumAge: 85 Years"
+   },
+   {
+    "nct_id": "NCT03128528",
+    "title": "Analysing the Effect of Empagliflozin on Reduction of Tissue Sodium Content in Patients With Chronic Heart Failure",
+    "sentence": "maximumAge: 75 Years"
+   },
+   {
+    "nct_id": "NCT05150704",
+    "title": "MYTHS - MYocarditis THerapy With Steroids",
+    "sentence": "maximumAge: 69 Years"
+   },
+   {
+    "nct_id": "NCT06660732",
+    "title": "Rilonacept in Subjects With Cardiac Sarcoidosis",
+    "sentence": "maximumAge: 80 Years"
+   }
+  ],
+  "kidney": [
+   {
+    "nct_id": "NCT06578078",
+    "title": "A Clinical Trial to Define the Best Strategy for the Management of Heart Failure in Elderly Patients",
+    "sentence": "Individuals must have a confirmed diagnosis of Chronic Kidney Disease defined as a renal impairment of eGFR less than 60ml/min/1.73 m2."
+   },
+   {
+    "nct_id": "NCT04696120",
+    "title": "Effects of APIXaban on BRAIN Protection in Patients With Sinus Rhythm and Heart Failure: APIXBRAIN-HF Trial",
+    "sentence": "Estimated glomerular filtration rate (CKD-EPI formula) < 15 ml/min/1.73 m2)"
+   },
+   {
+    "nct_id": "NCT04435626",
+    "title": "Study to Evaluate the Efficacy (Effect on Disease) and Safety of Finerenone in Participants With Heart Failure and Left Ventricular Ejection Fraction (Proportion of Blood Expelled Per Heart Stroke) Greater or Equal to 40%",
+    "sentence": "Estimated glomerular filtration rate (eGFR) <25 mL/min/1.73 m² at either screening or randomization visit."
+   },
+   {
+    "nct_id": "NCT04128891",
+    "title": "Study of Sacubitril/ValsarTan on MyocardIal OxygenatioN and Fibrosis in Heart Failure With Preserved Ejection Fraction",
+    "sentence": "Patients with severe renal impairment of the following: eGFR <30 ml/min/1.73 m2 as calculated by the Modification in Diet in Renal Disease (MDRD) formula at entry"
+   },
+   {
+    "nct_id": "NCT05084235",
+    "title": "The Cardiac Effects of Empagliflozin in Patients With High Risk of Heart Failure",
+    "sentence": "chronic kidney disease (eGFR 30-45ml/min/1.73m2)"
+   }
+  ],
+  "liver": [
+   {
+    "nct_id": "NCT05964738",
+    "title": "Effect of Diuretics Withdrawal in Chronic Heart Failure With Reduced Ejection Fraction",
+    "sentence": "Severe hepatic failure or cirrhosis"
+   },
+   {
+    "nct_id": "NCT05687058",
+    "title": "Empagliflozin in ESKD - A Feasibility Study",
+    "sentence": "liver cirrhosis"
+   },
+   {
+    "nct_id": "NCT03146741",
+    "title": "Zepatier For Treatment Of Hepatitis C-Negative Patients Who Receive Heart Transplants From Hepatitis C-Positive Donors (HCV)",
+    "sentence": "Any other chronic liver disease (excluding non-alcoholic fatty liver disease (NAFLD) with abnormal liver enzymes"
+   },
+   {
+    "nct_id": "NCT07288749",
+    "title": "Efficacy Evaluation of Glimepiride in Patients With Type 2 Diabetes Mellitus and Chronic Heart Failure With Reduced Ejection Fraction.",
+    "sentence": "Heart failure caused by valvular disease, congenital heart conditions, pericardial diseases, arrhythmias, or non-cardiogenic illnesses; as well as heart failure resulting from failure of vital organs such as renal or hepatic failure; and right-sided heart failure due to pulmonary origin or other definitive causes."
+   },
+   {
+    "nct_id": "NCT06220032",
+    "title": "Prevention of Anthracycline-Induced Cardiac Dysfunction With Dexrazoxane in Patients With Diffuse Large-B Cell Lymphoma",
+    "sentence": "Significant hepatic dysfunction (serum bilirubin or transaminases ≥ 3 times the upper limit of normal) unless related to lymphoma infiltration of the liver;"
+   }
+  ],
+  "hiv": [
+   {
+    "nct_id": "NCT02329834",
+    "title": "Crossover Study to Compare the Pharmacokinetics and Bioavailability of a Novel Furosemide Regimen Administered Subcutaneously vs. the Same Dose Administered Intravenously in Subjects With Chronic Heart Failure",
+    "sentence": "Positive test for hepatitis B, hepatitis C, or HIV at Screening"
+   },
+   {
+    "nct_id": "NCT02941705",
+    "title": "Regression of Fibrosis & Reversal of Diastolic Dysfunction in HFpEF Patients Treated With Allogeneic CDCs",
+    "sentence": "Human Immunodeficiency Virus (HIV) infection"
+   },
+   {
+    "nct_id": "NCT02869022",
+    "title": "Study of Organ Perfusion With Custodiol-N Solution Compared With Custodiol Solution in Heart Transplantation",
+    "sentence": "history/demonstration of HIV antibodies or AIDS"
+   },
+   {
+    "nct_id": "NCT06556810",
+    "title": "IC14 for Treatment of Acute Decompensated Heart Failure",
+    "sentence": "Active infection (of any type), including chronic/recurrent infectious disease (including hepatitis B virus, hepatitis C virus, and HIV/AIDS) - but excluding HCV+ with undetectable plasma RNA."
+   },
+   {
+    "nct_id": "NCT03370887",
+    "title": "AZD8601 Study in CABG Patients",
+    "sentence": "Treatment with dipyridamole (e.g. Persantin or Asasantin), theophyllamine or fluvoxamine that cannot be paused 11. Inability to comply with the protocol 12. History of severe allergy/hypersensitivity or ongoing clinically important allergy/hypersensitivity to drugs with a similar chemical structure or class as study drugs 13. Patients unable to give their consent or communicate reliably with the…"
+   }
+  ],
+  "hepatitis": [
+   {
+    "nct_id": "NCT04384653",
+    "title": "Crossover Study to Compare the Pharmacokinetics and Bioavailability of a Novel Furosemide Regimen Administered Subcutaneously vs. the Same Dose Administered Intravenously in Subjects With Chronic Heart Failure",
+    "sentence": "Positive test for hepatitis B (HBsAg), hepatitis C (HCV), or human immunodeficiency virus (HIV) at Screening."
+   },
+   {
+    "nct_id": "NCT06705023",
+    "title": "Study to Assess Safety and Efficacy of Treating Symptomatic, Ischemic, Chronic Congestive Heart Failure Patients with an LVEF of ≤40% with Fresh, Uncultured, Autologous, Adipose-derived Regenerative Cells Isolated from Lipoaspirate.",
+    "sentence": "HIV or active HBV or HCV"
+   },
+   {
+    "nct_id": "NCT06220032",
+    "title": "Prevention of Anthracycline-Induced Cardiac Dysfunction With Dexrazoxane in Patients With Diffuse Large-B Cell Lymphoma",
+    "sentence": "Active hepatitis B or C infection (serology testing is required at screening). Patients positive for hepatitis B surface antigen (HBsAg) regardless of antibody status or HBsAg negative but anti-HBc positive are only eligible if HBV-PCR is negative and patients are protected with lamuvidine or entecavir. Patients with positive hepatitis C serology are only eligible if HCV-(RNA) is confirmed negati…"
+   },
+   {
+    "nct_id": "NCT05177822",
+    "title": "Interleukin-1 Blockade in Acute Myocardial Infarction to Prevent Heart Failure",
+    "sentence": "Active infection (such as acute, i.e. COVID-19, or chronic/recurrent infectious disease i.e HBV, HCV, and HIV/AIDS-but excluding HCV+ patients with undetectable plasma RNA)"
+   },
+   {
+    "nct_id": "NCT03383419",
+    "title": "Transplant of Redeemed Organs by Judicious Administration of New Direct-Acting Antivirals for Hepatitis-C Heart Recipients",
+    "sentence": "HCV seronegative (or, if HCV seropositive, then subject must be PCR negative on at least 2 draws consistent with a spontaneously cleared or fully-treated and cleared prior infection; in this case last anti-HCV antiviral dose must be ≥12 weeks ago and 2 negative titers ≥12 weeks after completion of the antiviral regimen)"
+   }
+  ],
+  "prior_cancer": [
+   {
+    "nct_id": "NCT05004363",
+    "title": "Lokelma for RAAS Maximisation in CKD & Heart Failure.",
+    "sentence": "Active malignancy or infection"
+   },
+   {
+    "nct_id": "NCT05392764",
+    "title": "Early Treatment With a Sodium-glucose Co-transporter 2 Inhibitor in High-risk Patients With Acute Heart Failure",
+    "sentence": "A diagnosis of active malignancy or suspected active malignancy made within 2 years"
+   },
+   {
+    "nct_id": "NCT06299826",
+    "title": "A Phase IIb Study of AZD5462 in Patients With Chronic Heart Failure",
+    "sentence": "History of active malignancy within 2 years, except for fully excised or treated basal cell carcinoma, or ≤ 2 squamous cell carcinomas of the skin and participants who are under investigation for breast or cervical cancer, including participants with a pap smear of grade ≥ 3."
+   },
+   {
+    "nct_id": "NCT07643818",
+    "title": "Intravenous Iron to Improve Symptoms, Quality of Life and Exercise Capacity in HFpEF With Iron Deficiency",
+    "sentence": "Known active malignancy."
+   },
+   {
+    "nct_id": "NCT07628777",
+    "title": "Fecal Microbiota Transplantation for Elderly Patients With HFpEF: A Randomized Controlled Trial",
+    "sentence": "11.Current malignant tumors requiring anti-tumor treatment;"
+   }
+  ],
+  "brain_mets": [
+   {
+    "nct_id": "NCT07262723",
+    "title": "Levosimendan in Acute Decompensated Heart Failure",
+    "sentence": "CNS disease (e.g. stroke, TIA)"
+   },
+   {
+    "nct_id": "NCT07654426",
+    "title": "The CARDIOPROTECT Trial",
+    "sentence": "Presence of central nervous system involvement"
+   },
+   {
+    "nct_id": "NCT06844669",
+    "title": "HER2HEART-US: Prevention of Cardiotoxicity in Breast Cancer Patients Receiving HER2-directed Therapy",
+    "sentence": "Patients with untreated brain metastases requiring central nervous system directed therapy and interruption of systemic HER2 directed therapy (as determined by the treating medical team."
+   },
+   {
+    "nct_id": "NCT06220032",
+    "title": "Prevention of Anthracycline-Induced Cardiac Dysfunction With Dexrazoxane in Patients With Diffuse Large-B Cell Lymphoma",
+    "sentence": "o Central Nervous System involvement by DLBCL;"
+   }
+  ],
+  "performance": [
+   {
+    "nct_id": "NCT03760588",
+    "title": "Prevention of Cardiac Dysfunction During Breast Cancer Therapy",
+    "sentence": "Eastern Cooperative Oncology Group performance status 0-1"
+   },
+   {
+    "nct_id": "NCT06092606",
+    "title": "A Multicenter Clinical Trial on DH001 Tablets in the Prevention of Doxorubicin-induced Cardiotoxicity in Cancer Patients",
+    "sentence": "Subjects with no history of systemic chemotherapy involving anthracyclines； 2.Age 18-75 years old, male or female； 3.ECOG PS score 0-1； 4.Expected survival ≥24 weeks； 5. Vital organs function well, that is, relevant examination indicators within 14 days before randomization meet the following requirements："
+   }
+  ],
+  "weight": [
+   {
+    "nct_id": "NCT06597006",
+    "title": "Study to Evaluate Safety, Tolerability and Efficacy of Inclisiran in Children With Homozygous Familial Hypercholesterolemia",
+    "sentence": "Body weight (at the screening and/or randomization (Day 1) visit) <16 kg for participants 6 to <12 years (at screening) or <11 kg for participants 2 to <6 years (at screening)"
+   },
+   {
+    "nct_id": "NCT05004363",
+    "title": "Lokelma for RAAS Maximisation in CKD & Heart Failure.",
+    "sentence": "BMI>35 kg/m2"
+   },
+   {
+    "nct_id": "NCT03756285",
+    "title": "Safety and Tolerability Study of AZD4831 in Patients With Heart Failure.",
+    "sentence": "Body Mass Index (BMI) range 18-40kg/m2"
+   },
+   {
+    "nct_id": "NCT04730947",
+    "title": "Dapagliflozin (DAPA) Effects in HFpEF",
+    "sentence": "EF ≥ 50% + BMI ≥ 30 kg/m^2"
+   },
+   {
+    "nct_id": "NCT07471139",
+    "title": "SWITCH: Apixaban vs Vitamin K in HM3",
+    "sentence": "Apixaban dose reduction criteria (Age ≥80 years, weight ≤60 kg, creatinine ≥1.5 mg/dL)"
+   }
+  ],
+  "psychiatric": [
+   {
+    "nct_id": "NCT03292653",
+    "title": "Safety, Tolerability and Pharmacodynamic Activity of Sotagliflozin in Hemodynamically Stable Participants With Worsening Heart Failure",
+    "sentence": "Appears unlikely or unable to participate in the required study procedures, as assessed by the study Investigator, study coordinator, or designee (ex: clinically-significant psychiatric, addictive, or neurological disease), or sectioned due to an official or court order."
+   },
+   {
+    "nct_id": "NCT06264310",
+    "title": "To Evaluate the Safety, Tolerability and Efficacy of R2R01 Combined With SOC as Compared to SOC Alone in Outpatients With Worsening Heart Failure (WHF)",
+    "sentence": "Any other medical condition(s) that might put the patient at risk or influence study results in the Investigator's opinion, or that the Investigator deems unsuitable for the study including drug or alcohol abuse or psychiatric, behavioral, or cognitive disorders sufficient to interfere with the patient's ability to understand and comply with the protocol instructions or follow-up procedures."
+   },
+   {
+    "nct_id": "NCT04667598",
+    "title": "Clinical and Metabonomics Study on the Treatment of Heart Failure After Myocardial Infarction With Modified Wenxin Decoction",
+    "sentence": "Having a serious primary liver, kidney or blood system disease or having a serious mental illness or a systemic disease that is out of control;"
+   },
+   {
+    "nct_id": "NCT06795399",
+    "title": "A Proof-of-concept Trial for OPC 131461 in Patients Hospitalized for Worsening Heart Failure",
+    "sentence": "History of serious mental disorders that, in the opinion of the investigator, would exclude the participant from participating in this trial."
+   },
+   {
+    "nct_id": "NCT05887271",
+    "title": "A Randomised, Controlled Trial of a Low-energy Diet for Improving Functional Status in Heart Failure With PRESERVED Ejection Fraction Preserved Ejection Fraction",
+    "sentence": "History of a severe mental illness including an eating disorder"
+   }
+  ],
+  "substance": [
+   {
+    "nct_id": "NCT02941705",
+    "title": "Regression of Fibrosis & Reversal of Diastolic Dysfunction in HFpEF Patients Treated With Allogeneic CDCs",
+    "sentence": "Drug or alcohol abuse within the last 12 months"
+   },
+   {
+    "nct_id": "NCT04049045",
+    "title": "Effects of Empagliflozin on Diuresis and Renal Function in Patients With Acute Decompensated Heart Failure",
+    "sentence": "Ongoing reported alcohol abuse (daily alcohol intake of more than 2 drinks (liquor, beer or wine) in men and 1 drink in women, corresponding to 12/24 g of pure alcohol per day women / men and/ or obvious alcoholisation of the patient during screening )"
+   },
+   {
+    "nct_id": "NCT05093959",
+    "title": "Metformin for Older Patients With Heart Failure With Preserved Ejection Fraction",
+    "sentence": "Alcohol abuse (>14 drinks/week)"
+   },
+   {
+    "nct_id": "NCT06643442",
+    "title": "Repurposing Empagliflozin for DMD-associated Cardiomyopathy in Children 6-18 Years of Age",
+    "sentence": "Any known illicit drug abuse."
+   },
+   {
+    "nct_id": "NCT03159988",
+    "title": "Angiotensin (1-7) Treatment to Improve Cognitive Functioning in Heart Failure Patients",
+    "sentence": "Active substance abuse disorder i.e. alcohol, nicotine. Previous substance abuse of cocaine, Ecstasy, LSD, IV drugs"
+   }
+  ],
+  "pregnancy": [
+   {
+    "nct_id": "NCT03394365",
+    "title": "A Phase 3 Study of Tabelecleucel for Participants With Epstein-Barr Virus-Associated Post-Transplant Lymphoproliferative Disease After Failure With Rituximab or Rituximab and Chemotherapy",
+    "sentence": "Female who is breastfeeding or pregnant or female of childbearing potential or male with a female partner of childbearing potential unwilling to use a highly effective method of contraception."
+   },
+   {
+    "nct_id": "NCT05150704",
+    "title": "MYTHS - MYocarditis THerapy With Steroids",
+    "sentence": "Pregnant women (known pregnancy) or POSITIVE human chorionic gonadotropin (HCG) test measures (urine/blood) for women of 18-50 years of age."
+   },
+   {
+    "nct_id": "NCT03797092",
+    "title": "Stem Cell Therapy in Non-IschEmic Non-treatable Dilated CardiomyopathiEs II: a Pilot Study",
+    "sentence": "Pregnant women"
+   },
+   {
+    "nct_id": "NCT03532802",
+    "title": "The Effect of Metoprolol in Patients With Hypertrophic Obstructive Cardiomyopathy.",
+    "sentence": "Female patients who are pregnant (positive plasma-HCG), breastfeeding or of child-bearing potential while not practicing effective chemical contraceptive hormones."
+   },
+   {
+    "nct_id": "NCT03720288",
+    "title": "Acetazolamide in Patients With Acute Heart Failure",
+    "sentence": "Pregnancy"
+   }
+  ],
+  "language": [
+   {
+    "nct_id": "NCT03917459",
+    "title": "COmparing arNi and Ace For Improving Erectile Dysfunction in mEN With reduCed Ejection Fraction Heart Failure",
+    "sentence": "Patients must be literate in German"
+   },
+   {
+    "nct_id": "NCT03572660",
+    "title": "Use of Bone Marrow Derived Stem Cell and G-CSF With Circulatory Assistance in the Treatment of DCM",
+    "sentence": "Patients who are unable to understand or read written English will be excluded from the trial."
+   },
+   {
+    "nct_id": "NCT04438213",
+    "title": "Ertugliflozin in Chronic Heart Failure",
+    "sentence": "English speaking participants only"
+   },
+   {
+    "nct_id": "NCT06029712",
+    "title": "Heart Failure Polypill at a Safety Net Hospital",
+    "sentence": "Patients who are not fluent in English (due to constraints of the small pilot trial)"
+   },
+   {
+    "nct_id": "NCT04252287",
+    "title": "A Study on Impact of Canagliflozin on Health Status, Quality of Life, and Functional Status in Heart Failure",
+    "sentence": "Be able to read and understand English"
+   }
+  ]
+ }
+}

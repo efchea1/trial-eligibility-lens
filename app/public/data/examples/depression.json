@@ -1,0 +1,332 @@
+{
+ "data_date": "2026-12-08",
+ "seed": 2026,
+ "n_per_category": 5,
+ "categories": {
+  "age_upper": [
+   {
+    "nct_id": "NCT06775379",
+    "title": "A Randomized Study of Azetukalner Versus Placebo in Major Depressive Disorder",
+    "sentence": "maximumAge: 74 Years"
+   },
+   {
+    "nct_id": "NCT06360419",
+    "title": "Progressing TAAR-1, Dopamine, and Norepinephrine in Depression Using Solriamfetol",
+    "sentence": "maximumAge: 65 Years"
+   },
+   {
+    "nct_id": "NCT03078322",
+    "title": "AV-101 as Adjunct Antidepressant Therapy in Patients With Major Depression",
+    "sentence": "maximumAge: 65 Years"
+   },
+   {
+    "nct_id": "NCT06752759",
+    "title": "Nebulized Ketamine for the Treatment of Major Depressive Disorder",
+    "sentence": "maximumAge: 88 Years"
+   },
+   {
+    "nct_id": "NCT07088380",
+    "title": "Ketamine Augmentation of ECT in Treatment-Resistant Depression",
+    "sentence": "maximumAge: 70 Years"
+   }
+  ],
+  "kidney": [
+   {
+    "nct_id": "NCT04317001",
+    "title": "Treatment for Cognitive Impairment in Depression",
+    "sentence": "Kidney or liver function impairment"
+   },
+   {
+    "nct_id": "NCT02459236",
+    "title": "A Study of Intermittent Doses of CERC-301 in MDD",
+    "sentence": "Clinically significant renal impairment defined as estimated creatinine clearance [CrCl] <50 mL/min at screening measured using Cockcroft-Gault formula."
+   },
+   {
+    "nct_id": "NCT05644301",
+    "title": "INflammation-based Stratification for Immune-Targeted Augmentation in Major Depressive Disorder",
+    "sentence": "Renal impairment (creatinine clearance < 30 mL/min)."
+   },
+   {
+    "nct_id": "NCT02695472",
+    "title": "Study of NSI-189 for Major Depressive Disorder",
+    "sentence": "Clinically significant abnormal clinical chemistry values, as determined by the Site Investigator, or any values for Alanine aminotransferase (ALT), Aspartate aminotransferase (AST), total bilirubin or creatinine that are 1.5 times above the upper limit of normal (ULN) and deemed clinically significant by the Site Investigator; any clinically significant values as determined by the Site Investiga…"
+   },
+   {
+    "nct_id": "NCT06559306",
+    "title": "Phase 3 Study of Adjunctive Treatment With Seltorexant in Adult and Elderly Participants With Major Depressive Disorder and Insomnia Symptoms",
+    "sentence": "Has a recent (last 3 months) history of, or current signs and symptoms of, severe renal insufficiency clinically significant or unstable cardiovascular, respiratory, gastrointestinal, neurologic, hematologic, rheumatologic, immunologic or endocrine disorders and uncontrolled Type 1 or Type 2 diabetes mellitus"
+   }
+  ],
+  "liver": [
+   {
+    "nct_id": "NCT04670081",
+    "title": "Efficacy and Safety of Psilocybin in Treatment-Resistant Major Depression",
+    "sentence": "The patient has any disorder for which the treatment takes priority over treatment of depression or is likely to interfere with the study treatment or impair treatment compliance. This includes current signs/symptoms of liver or renal insufficiency, hypothyroidism or hyperthyroidism (subjects who are on stable treatment with thyroid supplementation and show an euthyroid metabolism with normal thy…"
+   },
+   {
+    "nct_id": "NCT06508710",
+    "title": "Early Effects of Ketamine vs Placebo With Venlafaxine in Severe Depression Patients",
+    "sentence": "Liver impairment (AST and/or ALT > 3 ULN, PAL and/or GGT and/or bilirubin > 2 ULN)."
+   },
+   {
+    "nct_id": "NCT02389816",
+    "title": "A Phase 3 Study of Lu AA21004 in Patients With Major Depressive Disorder",
+    "sentence": "The participant has a clinically significant chronic liver disease."
+   },
+   {
+    "nct_id": "NCT05757791",
+    "title": "Sodium-Glucose Cotransporter-2 Inhibitor (SGLT2) in Major Depressive Disorder (MDD)",
+    "sentence": "History of liver or kidney disease;"
+   },
+   {
+    "nct_id": "NCT07801703",
+    "title": "Behavioural Activation Therapy and Ketamine for Treatment-Resistant Depression",
+    "sentence": "Not medically cleared to receive ketamine treatment due to presence of clinically relevant disease, per study physician judgement (e.g., uncontrolled hypertension, renal or hepatic impairment, significant coronary artery disease, vascular disease, diabetes mellitus, seizure disorder, intracerebral hemorrhage, history of cerebrovascular accident [CVA])"
+   }
+  ],
+  "hiv": [
+   {
+    "nct_id": "NCT03538691",
+    "title": "A Trial to Evaluate the Efficacy, Safety & Tolerability of Brexpiprazole in the Maintenance Treatment of Adults With Major Depressive Disorder",
+    "sentence": "Participants who currently have clinically significant neurological, hepatic, renal, metabolic, hematological, immunological, cardiovascular, pulmonary, or gastrointestinal disorders such as any history of myocardial infarction, congestive heart failure, HIV seropositive status/acquired immunodeficiency syndrome, chronic hepatitis B or C."
+   },
+   {
+    "nct_id": "NCT07493317",
+    "title": "Neutralizing Interleukin (IL)-6",
+    "sentence": "Known HIV infection"
+   },
+   {
+    "nct_id": "NCT06958692",
+    "title": "A Trial of Dextromethorphan and Bupropion Sustained-Release Tablets in Patients With Major Depressive Disorder",
+    "sentence": "3. Hospitalization in a psychiatric hospital during a current depressive episode 4. There is a clinically significant risk of suicide or self-harm and harm to others 5. Screening patients tested positive for substance abuse 6. In the investigator's judgment, there are any clinically significant oncology, hematology, or internal diseases that are not suitable for entry into the study Secretory/met…"
+   },
+   {
+    "nct_id": "NCT07949500",
+    "title": "Intravenous Esketamine Combined With Oral Sirolimus in Adults With Unipolar or Bipolar Depression Who Have Not Responded to Esketamine: An Open-Label Phase 2a Study",
+    "sentence": "A condition related to HIV, hepatitis B, or hepatitis C that the study infectious disease physician considers a clinical contraindication to participation after individual review of medical history, clinical findings, serology, and additional tests when indicated. Screening includes a fourth-generation HIV immunoassay, HBsAg, total anti-HBc, and anti-HCV. A reactive result alone does not automati…"
+   },
+   {
+    "nct_id": "NCT04630964",
+    "title": "The Effect of Psilocybin on MDD Symptom Severity and Synaptic Density",
+    "sentence": "26. Have an allergy or intolerance to any of the materials contained in either drug product 27. Have Hepatitis B, C or HIV 28. Have one or more pathological blood test results as defined in 5.6.3 (as determined by a study physician; with the exception of CRP)."
+   }
+  ],
+  "hepatitis": [
+   {
+    "nct_id": "NCT03674671",
+    "title": "Ketamine Versus Electroconvulsive Therapy in Depression",
+    "sentence": "Evidence of clinically relevant disease, e.g., uncontrolled hypertension, renal or hepatic impairment, significant coronary artery disease (myocardial infarct within a year prior to initial randomization), cerebrovascular disease, history of cerebrovascular accident, viral hepatitis B or C, acquired immunodeficiency syndrome."
+   },
+   {
+    "nct_id": "NCT03265808",
+    "title": "Allogeneic Human Mesenchymal Stem Cell Infusion vs Placebo in Alcohol Use Disorder and Major Depression.",
+    "sentence": "Be serum positive for HIV, hepatitis BsAg or Viremic hepatitis C."
+   },
+   {
+    "nct_id": "NCT05570812",
+    "title": "Neuroactive Steroid to Treat Depressed Mood: A Trial for People With HIV",
+    "sentence": "Decompensated cirrhosis, active liver inflammation (alanine aminotransferase (ALT)/aspartate aminotransferase (AST) ≥ 5 times the upper limit of normal) or unsuppressed viral hepatitis B or C infection"
+   },
+   {
+    "nct_id": "NCT04673383",
+    "title": "SPL026 (DMT Fumarate) in Healthy Subjects and MDD Patients",
+    "sentence": "Pre-menopausal females who are pregnant or lactating, or who are sexually active and not using a reliable method of contraception; clinically relevant abnormal findings at the screening assessment; acute or chronic illness (other than MDD [Part B only]) or infection; clinically relevant abnormal medical history or concurrent medical condition (other than MDD [Part B only]); positive tests for hep…"
+   },
+   {
+    "nct_id": "NCT03870776",
+    "title": "RESIST : Administration of MAP4343 in Antidepressant Non-Responders Patients Experiencing a Major Depressive Episode",
+    "sentence": "Positive HBs antigen or anti HCV antibody, or positive results for HIV 1 or 2 tests;"
+   }
+  ],
+  "prior_cancer": [
+   {
+    "nct_id": "NCT05762458",
+    "title": "The Study of Ammoxetine Hydrochloride Enteric-coated Tablets in Subjects With Depression",
+    "sentence": "Previous history of malignant tumor;"
+   },
+   {
+    "nct_id": "NCT05018013",
+    "title": "Study of Ammoxetine Hydrochloride Enteric-coated Tablets in Subjects With Depression",
+    "sentence": "10.Previous history of malignant tumor;"
+   },
+   {
+    "nct_id": "NCT06259526",
+    "title": "A Study of the Effectiveness and Safety of JS1-1-01 in Patients With Moderate to Severe Depression",
+    "sentence": "Accompanied by a history of malignant tumors (excluding cured skin basal cell carcinoma and cervical carcinoma in situ);"
+   },
+   {
+    "nct_id": "NCT04984512",
+    "title": "The Efficacy And Safety Of Mitizodone Phosphate Tablets In The Treatment of Patient With Major Depressive Disorder",
+    "sentence": "5. Current or history of cancer( except basal cell of the skin and preinvasive carcinoma of cervix uteri)."
+   },
+   {
+    "nct_id": "NCT03543410",
+    "title": "A Clinical Study to Test the Effectiveness of an Investigational Drug to Treat People That Have Major Depressive Episodes When They Have Bipolar 1 Depression",
+    "sentence": "Subject has a history of malignancy < 5 years prior to signing the informed consent, except for adequately treated basal cell or squamous cell skin cancer or in situ cervical cancer. Subjects with pituitary tumors of any duration are excluded."
+   }
+  ],
+  "brain_mets": [
+   {
+    "nct_id": "NCT03866252",
+    "title": "LSD Therapy for Persons Suffering From Major Depression",
+    "sentence": "Somatic disorders including central nervous system (CNS) involvement"
+   },
+   {
+    "nct_id": "NCT04509882",
+    "title": "Bear Bile Pill as add-on the Treatment of MDD",
+    "sentence": "Serious and instable body disease such as cerebrovascular disease, liver and kidney disease, disease of internal secretion (abnormal thyroid function), blood disease; any history of seizures or other organic brain diseases."
+   },
+   {
+    "nct_id": "NCT05063604",
+    "title": "Antidepressant Efficacy of Psychotherapy and Citalopram in Patients With Breast Cancer and Major Depression",
+    "sentence": "Metastatic brain disease."
+   },
+   {
+    "nct_id": "NCT04080752",
+    "title": "A Study of JNJ-61393215 in the Treatment of Depression",
+    "sentence": "Participant has organic brain disease or dementia or has known or suspected intellectual development disorder"
+   },
+   {
+    "nct_id": "NCT07745569",
+    "title": "Assessing of Behavioral Risk and Response to Electromagnetic and Psychedelic Therapies",
+    "sentence": "A prior history of other central nervous system disease or any history of seizures;"
+   }
+  ],
+  "performance": [],
+  "weight": [
+   {
+    "nct_id": "NCT06793397",
+    "title": "A Study of a Deuterated Psilocin Analog (CYB003) in Humans With Major Depressive Disorder",
+    "sentence": "Participant has a body mass index (BMI) of 40 kg/m2 or less (BMI ≤40 kg/m2), inclusive, at Screening."
+   },
+   {
+    "nct_id": "NCT07479550",
+    "title": "Study of Psilocybin Under Anesthesia Controlled by EEG",
+    "sentence": "Body mass index between 17-35 kg/m2."
+   },
+   {
+    "nct_id": "NCT07801703",
+    "title": "Behavioural Activation Therapy and Ketamine for Treatment-Resistant Depression",
+    "sentence": "Body mass index (BMI) ≥35"
+   },
+   {
+    "nct_id": "NCT03078322",
+    "title": "AV-101 as Adjunct Antidepressant Therapy in Patients With Major Depression",
+    "sentence": "Body mass index between 18 to 40 kg/m2."
+   },
+   {
+    "nct_id": "NCT06843187",
+    "title": "Lemborexant for the Treatment of Residual Insomnia in Major Depressive Disorder (MDD)",
+    "sentence": "Aged 18 to 70 (inclusive), with a self-reported body mass index (BMI) between 19 and 30 kg/m2 (inclusive);"
+   }
+  ],
+  "psychiatric": [
+   {
+    "nct_id": "NCT06524830",
+    "title": "A Study to Assess the Efficacy, Safety and Tolerability of VLS-01 Buccal Film, Compared to Placebo in Patients With Treatment Resistant Depression (ELUMINA)",
+    "sentence": "Has a diagnosis of recurrent moderate or severe MDD without psychotic features or single- episode MDD with duration greater than or equal to 3 months without psychotic features and is currently experiencing a major depressive episode."
+   },
+   {
+    "nct_id": "NCT06820723",
+    "title": "A Mechanistic Study to Assess a Single Dose of CYB003 in Participants With Depression and Anxiety",
+    "sentence": "Current or previously diagnosis of schizophrenia spectrum or other psychotic disorders, including schizophrenia, schizoaffective disorder, schizotypal disorder, schizophreniform disorder or brief psychotic disorder; current or previous history of bipolar disorder, or current personality disorder (as determined by MINI at Screening)."
+   },
+   {
+    "nct_id": "NCT05434156",
+    "title": "ELE-101 Safety & Tolerability Study in Healthy Participants and Patients With Depression",
+    "sentence": "Use of pharmacological compounds for psychiatric or neurological conditions acting on the CNS within 30 days or 5 half-lives (whichever is longer) prior to Screening."
+   },
+   {
+    "nct_id": "NCT05594667",
+    "title": "Effect of SSRIs on Response to Psilocybin Therapy",
+    "sentence": "Current or past history of schizophrenia, psychotic disorder (unless substance induced or due to a medical condition), bipolar disorder, delusional disorder, dissociative disorder, paranoid personality disorder, schizoaffective disorder, borderline personality disorder, anorexia nervosa, bulimia nervosa or substance abuse, as assessed by medical history"
+   },
+   {
+    "nct_id": "NCT06564818",
+    "title": "\"A Study of a Deuterated Psilocin Analog (CYB003) in Humans With Major Depressive Disorder\"",
+    "sentence": "Current or previously diagnosed schizophrenia spectrum or other psychotic disorders, including schizophrenia, schizoaffective disorder, schizotypal disorder, schizophreniform disorder, brief psychotic disorder, current or previous history of bipolar disorder, or current borderline personality disorder."
+   }
+  ],
+  "substance": [
+   {
+    "nct_id": "NCT06958692",
+    "title": "A Trial of Dextromethorphan and Bupropion Sustained-Release Tablets in Patients With Major Depressive Disorder",
+    "sentence": "3. Hospitalization in a psychiatric hospital during a current depressive episode 4. There is a clinically significant risk of suicide or self-harm and harm to others 5. Screening patients tested positive for substance abuse 6. In the investigator's judgment, there are any clinically significant oncology, hematology, or internal diseases that are not suitable for entry into the study Secretory/met…"
+   },
+   {
+    "nct_id": "NCT05973851",
+    "title": "The Effect of a Six Week Intensified Pharmacological Treatment for Major Depressive Disorder Compared to Treatment as Usual in Subjects Who Had a First-time Treatment Failure on Their First-line Treatment.",
+    "sentence": "Subject meets criteria for current substance use disorder, as confirmed by the Mini International Neuropsychiatric Interview (MINI v7.0.2). Nicotine dependency is allowed, as well as mild and moderate alcohol and/or cannabis use disorder (as defined by MINI v7.0.2). Severe alcohol and/or cannabis use disorder are not allowed."
+   },
+   {
+    "nct_id": "NCT06635135",
+    "title": "A Study of Aticaprant Plus an Antidepressant to Prevent Return of Depression Symptoms in Participants With Major Depressive Disorder Who Experience a Loss of Interest and Pleasure",
+    "sentence": "Has a history of moderate-to-severe substance use disorder including alcohol use disorder according to DSM-5 criteria within 6 months before screening"
+   },
+   {
+    "nct_id": "NCT06698666",
+    "title": "Efficacy of Statins Among Major Depressive Disorder",
+    "sentence": "lifetime SCID-I/P diagnosis of bipolar I or II disorder or alcohol dependence;"
+   },
+   {
+    "nct_id": "NCT04345471",
+    "title": "A Study of MD-120 in Patients With Depression",
+    "sentence": "Schizophrenia spectrum and other psychotic disorders Bipolar and related disorders Substance use disorders (exclusive of tobacco and caffeine)"
+   }
+  ],
+  "pregnancy": [
+   {
+    "nct_id": "NCT04853407",
+    "title": "A Study to Evaluate the Efficacy and Safety of Ansofaxine Hydrochloride Extended-release Tablets in the Treatment of Major Depressive Disorder (MDD)",
+    "sentence": "Pregnant or lactating women,women who have a planned pregnancy in the near future;"
+   },
+   {
+    "nct_id": "NCT06957704",
+    "title": "Evaluation of the Efficacy and Safety of Subcutaneous Ketamine in the Treatment of Depressive Episode With Suicidal Ideation and/or Behavior in Adolescents",
+    "sentence": "If female: pregnancy or breastfeeding."
+   },
+   {
+    "nct_id": "NCT02389816",
+    "title": "A Phase 3 Study of Lu AA21004 in Patients With Major Depressive Disorder",
+    "sentence": "If female, the participant is pregnant or lactating."
+   },
+   {
+    "nct_id": "NCT03968159",
+    "title": "Adjunctive Pimavanserin in Subjects With Major Depressive Disorder and Inadequate Response to Antidepressant Treatment",
+    "sentence": "If the subject is female, she must not be pregnant or breastfeeding. She must also be of non-childbearing potential OR must agree to use acceptable methods of contraception"
+   },
+   {
+    "nct_id": "NCT05002309",
+    "title": "Treatment Interrupts Depression Early",
+    "sentence": "Pregnancy or breastfeeding. If participants become pregnant or learn of pregnancies during the study, we will consult with Dr. Tanya Tulipan and jointly make the best decision for the participant with the option to either continue or end study treatment."
+   }
+  ],
+  "language": [
+   {
+    "nct_id": "NCT03726658",
+    "title": "Zelquistinel in the Treatment of Adults With Major Depressive Disorder",
+    "sentence": "Inability to speak, read, and understand the English language sufficiently to understand the nature of the study, to provide written informed consent, or to allow the completion of all study assessments."
+   },
+   {
+    "nct_id": "NCT07479550",
+    "title": "Study of Psilocybin Under Anesthesia Controlled by EEG",
+    "sentence": "Fluent in English;"
+   },
+   {
+    "nct_id": "NCT06168175",
+    "title": "Feasibility of Conducting a Clinical Trial Assessing Efficacy of Lactate as Adjunctive Therapy in Patients With Major Depressive Disorder",
+    "sentence": "Fluent in french"
+   },
+   {
+    "nct_id": "NCT07216404",
+    "title": "Psilocybin-Assisted Therapy for the Treatment of Major Depressive Disorder in Patients With Non-Small Cell Lung Cancer",
+    "sentence": "English-speaking"
+   },
+   {
+    "nct_id": "NCT07022405",
+    "title": "Stratified Pharmacological Approaches for Regulating Circuit-Level Effects",
+    "sentence": "Fluent and literate in English, with non-impaired intellectual abilities to ensure adequate comprehension of the task instructions."
+   }
+  ]
+ }
+}

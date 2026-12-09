@@ -1,0 +1,332 @@
+{
+ "data_date": "2026-12-08",
+ "seed": 2026,
+ "n_per_category": 5,
+ "categories": {
+  "age_upper": [
+   {
+    "nct_id": "NCT06519357",
+    "title": "A Single-center, Self-controlled, Prospective Case Series Pilot Study to Assess the Effect of Lamivudine (3TC) on Neurocognitive Impairment Biomarkers and Type-I IFN (Interferon)-Stimulated Genes in the Plasma of Patients With Mild Cognitive Impairment (MCI)",
+    "sentence": "maximumAge: 90 Years"
+   },
+   {
+    "nct_id": "NCT02860065",
+    "title": "CPC-201 Alzheimer's Disease Type Dementia: PET Study",
+    "sentence": "maximumAge: 79 Years"
+   },
+   {
+    "nct_id": "NCT07252440",
+    "title": "A Study to Evaluate the Efficacy and Safety of TTYP01 Tablets in Early Symptomatic Alzheimer's Disease",
+    "sentence": "maximumAge: 85 Years"
+   },
+   {
+    "nct_id": "NCT05143528",
+    "title": "Evaluating the Efficacy and Safety of Nilotinib BE in Subjects With Early Alzheimer's Disease",
+    "sentence": "maximumAge: 85 Years"
+   },
+   {
+    "nct_id": "NCT04445831",
+    "title": "A Study to Evaluate the Safety, Tolerability and Immunogenicity of Tau Targeted Vaccines in Participants With Early Alzheimer's Disease",
+    "sentence": "maximumAge: 75 Years"
+   }
+  ],
+  "kidney": [
+   {
+    "nct_id": "NCT06096090",
+    "title": "Phase II Clinical Trial of Interleukin-2 in AD",
+    "sentence": "Serum creatinine less than or equal to 1.5 mg/dL"
+   },
+   {
+    "nct_id": "NCT07477431",
+    "title": "Levetiracetam for Persons at Risk for Alzheimer's Disease",
+    "sentence": "Moderate-severe chronic kidney disease, chronic obstructive pulmonary disease, or congestive heart failure"
+   },
+   {
+    "nct_id": "NCT07172815",
+    "title": "PDE5 Inhibitor for Alzheimer's Disease",
+    "sentence": "Any contraindications to MRI scanning, including contraindications for the use of contrast agents, such as renal failure with the estimated glomerular filtration rate of less than 30 ml/minute or known allergy to gadolinium-based contrast agents."
+   },
+   {
+    "nct_id": "NCT07221344",
+    "title": "Trial of ARO-MAPT-SC in Healthy Participants and Participants With Early Alzheimer's Disease or Primary Tauopathies",
+    "sentence": "Clinically significant cardiac, liver, or renal disease"
+   },
+   {
+    "nct_id": "NCT02783573",
+    "title": "A Study of Lanabecestat (LY3314814) in Participants With Mild Alzheimer's Disease Dementia",
+    "sentence": "Calculated creatinine clearance <30 milliliters per minute (Cockcroft-Gault formula; Cockcroft and Gault 1976) at screening."
+   }
+  ],
+  "liver": [
+   {
+    "nct_id": "NCT06362707",
+    "title": "Fasudil Trial for Treatment of Early Alzheimer's Disease (FEAD)",
+    "sentence": "Moderate to severe hepatic impairment. Serum alanine transaminase (ALT) or aspartate transaminase levels ≥3 times ULN at screening or baseline"
+   },
+   {
+    "nct_id": "NCT02884492",
+    "title": "Imaging Tau in Alzheimer's Disease and Normal Aging",
+    "sentence": "History of liver disease or presence of impaired liver function based on laboratory tests at the screening visit."
+   },
+   {
+    "nct_id": "NCT03710642",
+    "title": "Prazosin for Agitation in Alzheimer's Disease",
+    "sentence": "Current unstable medical illness including delirium, worsening congestive heart failure, unstable angina, recent myocardial infarction (within the past 3 months), acute infectious disease, severe renal or hepatic failure, severe respiratory disease, metastatic cancer, or other conditions that, in the Site Principal Investigators opinion, could interfere with the analyses of safety and efficacy in…"
+   },
+   {
+    "nct_id": "NCT06850597",
+    "title": "Efficacy and Safety of Dimethyl Fumarate Among Patients with Mild Cognitive Impairment and Dementia Due to Alzheimer's Disease",
+    "sentence": "Liver failure (i.e. cirrhosis or active liver disease), diagnosed acute or chronic hepatitis regardless of cause."
+   },
+   {
+    "nct_id": "NCT03373604",
+    "title": "Imaging Tau in Alzheimer's Disease and Normal Aging",
+    "sentence": "History of liver disease or presence of impaired liver function based on laboratory tests at screening visit."
+   }
+  ],
+  "hiv": [
+   {
+    "nct_id": "NCT06647498",
+    "title": "A Study of a Potential Disease Modifying Treatment in Individuals at Risk for or With a Type of Early Onset AD Caused by a Genetic Mutation",
+    "sentence": "History of Human Immunodeficiency Virus (HIV) infection, history of Hepatitis B infection within the past year, history of Hepatitis C infection which has not been adequately treated, history of spirochete infection (e.g., syphilis, Lyme) of the CNS or history of other infection with high risk for interfering with participation or interpretation of the study in the opinion of the investigator."
+   },
+   {
+    "nct_id": "NCT03234686",
+    "title": "Deferiprone to Delay Dementia (The 3D Study)",
+    "sentence": "History of infection that could affect brain function (eg HIV and syphilis)"
+   },
+   {
+    "nct_id": "NCT04398147",
+    "title": "Phase I/II Clinical Trial of Recombinant Novel Coronavirus Vaccine (Adenovirus Type 5 Vector) in Canada",
+    "sentence": "Negative result of HIV, hepatitis B and C screening;"
+   },
+   {
+    "nct_id": "NCT05619692",
+    "title": "A Study to Evaluate the Effects of SAGE-718 in Participants With Mild Cognitive Impairment or Mild Dementia Due to Alzheimer's Disease (AD)",
+    "sentence": "Have a history, presence, and/or current evidence of serologic positive results for human immunodeficiency virus (HIV)-1 or HIV-2, or hepatitis B or C"
+   },
+   {
+    "nct_id": "NCT02925650",
+    "title": "Safety, Tolerability, PK and PD of Posiphen® in Subjects With Early Alzheimer's Disease",
+    "sentence": "Dementia other than AD, such as Acquired Immunodeficiency Syndrome (AIDS), Creutzfeldt-Jakob disease (CJD), Lewy Bodies dementia (LBD), Cerebrovascular dementia (CVD), Progressive Supranuclear Palsy (PSP), or normal pressure hydrocephalus (NPH)."
+   }
+  ],
+  "hepatitis": [
+   {
+    "nct_id": "NCT04373616",
+    "title": "A Study of ACI-24 in Adults With Down Syndrome",
+    "sentence": "Subjects with clinical or laboratory evidence of active Hepatitis B or C at screening."
+   },
+   {
+    "nct_id": "NCT05104463",
+    "title": "A Study of CST-2032 and CST-107 in Subjects With Mild Cognitive Impairment or Mild Dementia Due to Parkinson's or Alzheimer's Disease",
+    "sentence": "Positive screening test for human immunodeficiency virus (HIV), hepatitis C antibody (HCV Ab) or current hepatitis B infection (defined as positive for hepatitis B surface antigen [HBsAg] at Screening). Subjects with immunity to hepatitis B (defined as negative HbsAg and positive hepatitis B surface antibody [HbsAb]) are eligible to participate in the study."
+   },
+   {
+    "nct_id": "NCT05602727",
+    "title": "Efficacy and Safety of MK-1942 as an Adjunct Therapy in Participants With Mild to Moderate Alzheimer's Disease Dementia (MK-1942-008)",
+    "sentence": "Has liver disease, including but not limited to chronic viral hepatitis, non viral hepatitis, cirrhosis, malignancies, autoimmune liver diseases."
+   },
+   {
+    "nct_id": "NCT07579884",
+    "title": "To Evaluate the Safety and Efficacy of RP902 Tablets",
+    "sentence": "Positive hepatitis B surface antigen (HBsAg) and/or hepatitis B core antibody (HBcAb) with positive HBV-DNA copy number (above upper limit of normal range); positive hepatitis C virus antibody (HCV Ab) with positive HCV RNA; positive human immunodeficiency virus antibody (HIV Ab); positive Treponema pallidum antibody (TP Ab)."
+   },
+   {
+    "nct_id": "NCT03748706",
+    "title": "PTI-125 for Mild-to-moderate Alzheimer's Disease Patients",
+    "sentence": "Positive serum hepatitis B surface antigen (HBsAg) or positive hepatitis C virus (HCV) antibody test at screening"
+   }
+  ],
+  "prior_cancer": [
+   {
+    "nct_id": "NCT07724132",
+    "title": "An Evaluation of Treatments for Sustained Clinical Response (18 Months) in Symptomatic Alzheimer's Disease",
+    "sentence": "Malignancy (except if in complete remission) e.g. solid organ or haematological or melanoma"
+   },
+   {
+    "nct_id": "NCT03282916",
+    "title": "Anti-viral Therapy in Alzheimer's Disease",
+    "sentence": "Acute, severe, unstable medical illness. For cancer, patients with active illness or metastases in the last 12 months will be excluded, but past history of successfully treated cancer will not lead to exclusion. Physician Evaluation"
+   },
+   {
+    "nct_id": "NCT03069014",
+    "title": "Study of LM11A-31-BHS in Mild-moderate AD Patients",
+    "sentence": "Malignancies within the last five years except skin malignancies (other than melanoma) or indolent prostate cancer"
+   },
+   {
+    "nct_id": "NCT04491006",
+    "title": "A Study of ATH-1017 in Mild to Moderate Alzheimer's Disease",
+    "sentence": "Malignant tumor within 3 years before Screening"
+   },
+   {
+    "nct_id": "NCT05531526",
+    "title": "Phase 3, Double-blind, Randomized, Placebo-controlled Trial to Evaluate the Efficacy and Safety of AR1001 in Participants With Early Alzheimer's Disease (Polaris-AD)",
+    "sentence": "Participants who have history of cancer or malignant tumor within 5 years prior to screening with the exception of:"
+   }
+  ],
+  "brain_mets": [
+   {
+    "nct_id": "NCT04079803",
+    "title": "PTI-125 for Mild-to-moderate Alzheimer's Disease Patients",
+    "sentence": "Specific degenerative Central Nervous System disease diagnosis other than Alzheimer's disease (eg, Huntington's disease, Creutzfeld-Jacob disease, Down's syndrome, Frontotemporal Dementia, Parkinson's disease)"
+   },
+   {
+    "nct_id": "NCT04388254",
+    "title": "Simufilam (PTI-125), 100 mg, for Mild-to-moderate Alzheimer's Disease Patients",
+    "sentence": "Specific degenerative CNS disease diagnosis other than AD (e.g., Huntington's disease, Creutzfeld-Jacob disease, Down's syndrome, Frontotemporal Dementia, Parkinson's disease)"
+   },
+   {
+    "nct_id": "NCT06862960",
+    "title": "Ozanimod in Patients With Alzheimer's Disease",
+    "sentence": "Has diagnosis of a clinically relevant central nervous system (CNS) disease other than AD dementia or other condition that negatively impacts cognition or cognitive status chronically."
+   },
+   {
+    "nct_id": "NCT02913664",
+    "title": "Risk Reduction for Alzheimer's Disease",
+    "sentence": "Clinically documented history of stroke, focal neurological signs or other major cerebrovascular diseases based on clinical judgment or MRI/CT scans such as evidence of infection, infarction or other brain lesions."
+   },
+   {
+    "nct_id": "NCT05303701",
+    "title": "GV1001 Subcutaneous for the Treatment of Moderate to Severe Alzheimer's Disease(AD)",
+    "sentence": "Subjects with other central nervous system diseases that can cause the impairment of cognitive function (cerebrovascular disease including cerebrovascular dementia, Parkinsonism, Huntington's disease, subdural hematoma, normal pressure hydrocephalus, brain tumor, Creutzfeldt-Jakob disease, etc.)"
+   }
+  ],
+  "performance": [],
+  "weight": [
+   {
+    "nct_id": "NCT07612150",
+    "title": "A Study to Evaluate the Safety, Tolerability, and Efficacy of TML-6 in Participants With Early Alzheimer's Disease",
+    "sentence": "Body mass index 17 to 35 kilograms per square meter (kg/m^2) at screening."
+   },
+   {
+    "nct_id": "NCT03116126",
+    "title": "Noradrenergic Add-on Therapy With Guanfacine",
+    "sentence": "Weight less than 45kg"
+   },
+   {
+    "nct_id": "NCT05026177",
+    "title": "Simufilam 50 mg or 100 mg for Mild-to-Moderate Alzheimer's Disease",
+    "sentence": "Body mass index < 18.5 or > 37.5."
+   },
+   {
+    "nct_id": "NCT05307692",
+    "title": "A Study of Seltorexant in Participants With Probable Alzheimer's Disease",
+    "sentence": "Body Mass Index (BMI) within the range 18-40 kilograms per square meter (kg/m^2) (inclusive)"
+   },
+   {
+    "nct_id": "NCT06125951",
+    "title": "Effect of 10 mg Xanamem on Dementia Due to Alzheimer's Disease",
+    "sentence": "Has a body mass index or body weight that will interfere with participation in the trial, including inadequate venous access to complete the trial assessments, to be determined at the discretion of the Investigator."
+   }
+  ],
+  "psychiatric": [
+   {
+    "nct_id": "NCT06630390",
+    "title": "Daridorexant to Prevent Delirium After Heart Surgery",
+    "sentence": "Psychotic disorder"
+   },
+   {
+    "nct_id": "NCT05256134",
+    "title": "A Study to Evaluate the Efficacy and Safety of Gantenerumab in Participants at Risk for or at the Earliest Stages of Alzheimer's Disease (AD)",
+    "sentence": "History of major depression, schizophrenia, schizoaffective disorder, or bipolar disorder."
+   },
+   {
+    "nct_id": "NCT07756294",
+    "title": "Restoring Vascular and Insulin Function To Augment Anti-Amyloid Therapy in Alzheimer's Disease",
+    "sentence": "Current evidence or history in past two years of head injury with loss of consciousness, any major psychiatric disorder including psychosis, unstable major depressive disorder, bipolar disorder"
+   },
+   {
+    "nct_id": "NCT05478031",
+    "title": "A Phase 2a Study to Investigate REM0046127 in Mild to Moderate Alzheimer's Disease",
+    "sentence": "Current presence of a clinically significant major psychiatric disorder according to the criteria of the DSM-IV, or symptom that could affect the subject's ability to complete the study"
+   },
+   {
+    "nct_id": "NCT03634007",
+    "title": "Gene Therapy for APOE4 Homozygote of Alzheimer's Disease",
+    "sentence": "Presence of other significant medical, psychiatric, or neurological conditions may disqualify the participant from participation in this study, particularly those which would create an unacceptable risk of receiving the LX1001-01 vector, for example, malignancy, heart failure, liver or renal failure, or HIV positive."
+   }
+  ],
+  "substance": [
+   {
+    "nct_id": "NCT04524351",
+    "title": "Posiphen® Dose-Finding, Biomarker Study in Early Alzheimer's and Parkinson's Patients",
+    "sentence": "Alcohol / Substance use disorder, moderate to severe, in the last 5 years according to the most current version DSM."
+   },
+   {
+    "nct_id": "NCT03282916",
+    "title": "Anti-viral Therapy in Alzheimer's Disease",
+    "sentence": "Current or recent (past 6 months) alcohol or substance use disorder (DSM-5 criteria). Physician Evaluation"
+   },
+   {
+    "nct_id": "NCT02380573",
+    "title": "Effects of Methylene Blue in Healthy Aging, Mild Cognitive Impairment and Alzheimer's Disease",
+    "sentence": "Alcohol and/or drug abuse"
+   },
+   {
+    "nct_id": "NCT03649724",
+    "title": "The LUCINDA Trial: LeUprolide Plus Cholinesterase Inhibition to Reduce Neurological Decline in Alzheimer's",
+    "sentence": "Current substance abuse in accord with DSM V criteria"
+   },
+   {
+    "nct_id": "NCT05323812",
+    "title": "ASURE: Alzheimer Study Using oRal Edaravone",
+    "sentence": "Current substance or alcohol dependence."
+   }
+  ],
+  "pregnancy": [
+   {
+    "nct_id": "NCT07200622",
+    "title": "Oral Semaglutide in Patients With Alzheimer's Disease",
+    "sentence": "Women of childbearing potential. Women who could become pregnant will be required to use adequate contraception throughout the trial. Please see appendix A for more information. All women of childbearing potential will take a pregnancy test before the PET scan."
+   },
+   {
+    "nct_id": "NCT05374278",
+    "title": "First-in-Human Evaluation of an Astrocytic Glutamate Transporter (EAAT2) PET Tracer in Dementia",
+    "sentence": "Participants who are pregnant (female patients of childbearing age will be tested prior to injection of tracer- positive test excludes from the study)"
+   },
+   {
+    "nct_id": "NCT06723015",
+    "title": "Tau PET Outcomes With Anti-amyloid Immunotherapies",
+    "sentence": "Women who are pregnant or cannot stop breast feeding for 24 hours."
+   },
+   {
+    "nct_id": "NCT05822362",
+    "title": "CBD for Individuals at Risk for Alzheimer's Disease",
+    "sentence": "Pregnant at the time of study enrollment or unwilling to use contraception through the duration of the study (if not yet post-menopausal)"
+   },
+   {
+    "nct_id": "NCT05670912",
+    "title": "Efficacy and Safety of Wei Li Bai Capsules in the Treatment of Alzheimer's Disease",
+    "sentence": "Female subjects with positive pregnancy test or lactation and subjects unable to take effective contraceptive measures or have family planning;"
+   }
+  ],
+  "language": [
+   {
+    "nct_id": "NCT05267535",
+    "title": "Piromelatine 20 mg in Participants With Mild Dementia Due to Alzheimer's Disease",
+    "sentence": "Participant and study partner have the ability to read and write in English or Spanish and have hearing, vision, and physical abilities adequate to perform assessments (corrective aids allowed)."
+   },
+   {
+    "nct_id": "NCT03801642",
+    "title": "Dapagliflozin In Alzheimer's Disease",
+    "sentence": "Speaks English as his/her primary language."
+   },
+   {
+    "nct_id": "NCT05468073",
+    "title": "Therapeutic Evaluation of Low-dose IL-2-based Immunomodulatory Approach in Patients With Early AD",
+    "sentence": "The patient has to have a French social security number and be fluent and literate in French."
+   },
+   {
+    "nct_id": "NCT05574400",
+    "title": "The Caffeine, Postoperative Delirium, and Change in Outcomes After Surgery (CAPACHINOS-2) Study",
+    "sentence": "Non-English speaking"
+   },
+   {
+    "nct_id": "NCT04436081",
+    "title": "Effects of THC-Free CBD Oil on Agitation in Patients With Alzheimer's Disease",
+    "sentence": "Participants and their informal caregivers must be fluent in English (includes reading, writing, and speech) and able to give informed consent."
+   }
+  ]
+ }
+}

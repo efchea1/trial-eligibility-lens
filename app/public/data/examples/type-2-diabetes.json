@@ -1,0 +1,358 @@
+{
+ "data_date": "2026-12-08",
+ "seed": 2026,
+ "n_per_category": 5,
+ "categories": {
+  "age_upper": [
+   {
+    "nct_id": "NCT05594563",
+    "title": "TArgeting Type 1 Diabetes Using POLyamines (TADPOL)",
+    "sentence": "maximumAge: 40 Years"
+   },
+   {
+    "nct_id": "NCT02346669",
+    "title": "Fecal Microbiota Transplantation for Diabetes Mellitus Type II in Obese Patients",
+    "sentence": "maximumAge: 65 Years"
+   },
+   {
+    "nct_id": "NCT07929350",
+    "title": "Fuling Yunhua Granules and Dihuang Baoyuan Granules in Adults With Type 2 Diabetes and Inadequate Glycemic Control on Metformin Therapy",
+    "sentence": "maximumAge: 70 Years"
+   },
+   {
+    "nct_id": "NCT03130426",
+    "title": "Remission Evaluation of a Metabolic Intervention for Type 2 Diabetes With IGlarLixi",
+    "sentence": "maximumAge: 80 Years"
+   },
+   {
+    "nct_id": "NCT05998525",
+    "title": "Dapagliflozin Effects on Coronary Calcium and Epicardial Fat Assessed by Cardiotomography",
+    "sentence": "maximumAge: 75 Years"
+   }
+  ],
+  "kidney": [
+   {
+    "nct_id": "NCT05938712",
+    "title": "The Efficacy, Mechanism & Safety of Sodium Glucose Co-Transporter-2 Inhibitor & Glucagon-Like Peptide 1 Receptor Agonist Combination Therapy in Kidney Transplant Recipients",
+    "sentence": "Estimated glomerular filtration rate [eGFR] ≥20 ml/min/1.73m2"
+   },
+   {
+    "nct_id": "NCT05751720",
+    "title": "Effect on Non-Alcoholic Fatty Liver Disease in Patients With Type 2 Diabetes Mellitus With Gastric Inhibitory Polypeptide/Glucagon Like Peptide-1 Analogue",
+    "sentence": "eGFR < 30"
+   },
+   {
+    "nct_id": "NCT07776509",
+    "title": "A Study to Evaluate Effect of AZD6234 as an Adjunct to Incretin-based Therapies in Adult Participants With Obesity or Overweight With Weight-related Comorbidity With or Without Type 2 Diabetes Mellitus",
+    "sentence": "BMI ≥ 30 kg/m2 OR BMI ≥ 27 kg/m2 with at least one of the following weight-related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence"
+   },
+   {
+    "nct_id": "NCT03130426",
+    "title": "Remission Evaluation of a Metabolic Intervention for Type 2 Diabetes With IGlarLixi",
+    "sentence": "history of end-stage renal disease or renal dysfunction as evidenced by eGFR<45 mL/min/1.73 m2 by MDRD formula;"
+   },
+   {
+    "nct_id": "NCT02325466",
+    "title": "Comparative Efficacy of Ticagrelor Versus Aspirin on Blood Viscosity in Peripheral Artery Disease Patients With Type 2 Diabetes",
+    "sentence": "Subject has history of severe liver disease, obstructive liver disease such as primary biliary cirrhosis or end-stage renal disease (eGFR <30 mL/min/m2)"
+   }
+  ],
+  "liver": [
+   {
+    "nct_id": "NCT02863419",
+    "title": "Efficacy and Safety of Oral Semaglutide Versus Liraglutide and Versus Placebo in Subjects With Type 2 Diabetes Mellitus",
+    "sentence": "Subjects with ALT (alanine aminotransferase) above 2.5 × upper normal limit (UNL)"
+   },
+   {
+    "nct_id": "NCT03467932",
+    "title": "A Study to Evaluate the Efficacy and Safety of ORMD-0801 (Oral Insulin) in Patients With Type 2 Diabetes Mellitus",
+    "sentence": "Elevated liver enzymes (alanine transaminase (ALT), alanine aminotransferase (AST), alkaline phosphatase) >2X the upper limit of normal."
+   },
+   {
+    "nct_id": "NCT02492763",
+    "title": "A Preliminary Study of the Efficacy and Safety of MK-8521 for Type 2 Diabetes (MK-8521-004)",
+    "sentence": "Has a medical history of active liver disease (other than non-alcoholic hepatic steatosis), including chronic hepatitis B or C (assessed by medical history), primary biliary cirrhosis, or active symptomatic gallbladder disease"
+   },
+   {
+    "nct_id": "NCT04255433",
+    "title": "A Study of Tirzepatide (LY3298176) Compared With Dulaglutide on Major Cardiovascular Events in Participants With Type 2 Diabetes",
+    "sentence": "Have acute or chronic hepatitis, signs or symptoms of any other liver disease, an alanine aminotransferase (ALT) level ≥3 times the upper limit of normal (ULN) for the reference range, as determined by the central laboratory (Note: Patients with nonalcoholic fatty liver disease are eligible to participate if their ALT level is <3 times the ULN for the reference range)"
+   },
+   {
+    "nct_id": "NCT07241897",
+    "title": "DPP4 Inhibitor Intervention on Post-stroke Cognitive Impairment in Ischemic Stroke Patients With Type 2 Diabetes",
+    "sentence": "Moderate or severe liver or kidney dysfunction."
+   }
+  ],
+  "hiv": [
+   {
+    "nct_id": "NCT06900075",
+    "title": "Efficacy and Safety of Efsubaglutide Alfa Injection 3 Mg Q2W in T2D Patients",
+    "sentence": "Presence of the following serological abnormalities at screening: a. Positive HIV antibody; b. Positive hepatitis C antibody (HCV-Ab); c. Positive syphilis-specific antibody; d. Positive hepatitis B surface antigen (HBsAg) and/or hepatitis B core antibody (HBcAb); if either test is positive, HBV-DNA quantification must be performed, and subjects with results ≥ the lower limit of detection are exc…"
+   },
+   {
+    "nct_id": "NCT02064881",
+    "title": "Efficacy Study of Metformin Glycinate on Postprandial Lipemia",
+    "sentence": "Patients with any other chronic disease, for example: HIV, rheumatic diseases."
+   },
+   {
+    "nct_id": "NCT02856113",
+    "title": "Phase 3 Alogliptin Pediatric Study",
+    "sentence": "Has a documented history of infection with human immunodeficiency virus or chronic active viral hepatitis."
+   },
+   {
+    "nct_id": "NCT04899271",
+    "title": "A Study to Assess Efficacy/Safety of Ladarixin in Type 1 Diabetes Patients With Preserved ß-cell Function at Baseline.",
+    "sentence": "Hepatitis A (IgM), hepatitis B (not due to immunization), hepatitis C and HIV positive serologic status Serologic evidence of current infectious liver disease (hepatitis A, B, or C), including anti hepatitis A virus (immunoglobulin M), hepatitis B surface antigen, or anti hepatitis C virus and HIV;"
+   },
+   {
+    "nct_id": "NCT07216391",
+    "title": "Platform Trial to Delay Stage 3 Diabetes: Comparing Teplizumab With ATG",
+    "sentence": "Evidence of current or past HIV or Hepatitis B or current Hepatitis C infection."
+   }
+  ],
+  "hepatitis": [
+   {
+    "nct_id": "NCT03344692",
+    "title": "Effect of Alirocumab on Postprandial Hyperlipemia in Patients With Type 2 Diabetes",
+    "sentence": "Known history of positive test for HIV, hepatitis C or chronic hepatitis B"
+   },
+   {
+    "nct_id": "NCT02444910",
+    "title": "Effects of KDT501 on Metabolic Features in Insulin Resistant Subjects",
+    "sentence": "Active Hepatitis B or C infection requiring therapy within the past 6 months"
+   },
+   {
+    "nct_id": "NCT07046273",
+    "title": "Phase III Clinical Study on the Efficacy and Safety of Semaglutide and Ozempic® in Patients With Type 2 Diabetes",
+    "sentence": "Liver function impairment: ALT or AST ≥ 5 times the upper limit of normal, or total bilirubin ≥ 2 times the upper limit of normal; Renal function impairment: glomerular filtration rate (eGFR, CKD-EPI formula) < 45mL/min/1.73m2; Fasting triglyceride (TG) ≥ 5.7mmol/L after stable medication; Calcitonin ≥ 50ng/L; Hemoglobin ≤ 100g/L; Thyrotropin (TSH) > 6mIU/L after stable medication; Blood amylase…"
+   },
+   {
+    "nct_id": "NCT04227769",
+    "title": "IL-1-receptor Antagonist During Cephalic Phase of Insulin Secretion in Health and Type 2 Diabetes",
+    "sentence": "Known active or recurrent hepatic disorder (including cirrhosis, hepatitis B and hepatitis C, or confirmed ALAT/ASAT levels > 3 times ULN or total bilirubin > 2 times ULN),"
+   },
+   {
+    "nct_id": "NCT04516759",
+    "title": "AZD1656 in Diabetic Patients Hospitalised With Suspected or Confirmed COVID-19",
+    "sentence": "Known history of HIV, hepatitis C or unresolved hepatitis B or severe liver disease."
+   }
+  ],
+  "prior_cancer": [
+   {
+    "nct_id": "NCT05268926",
+    "title": "TreatIng Microalbuminuria Over 24 Weeks in Subjects With or Without Type 2 Diabetes or HYpertension",
+    "sentence": "Active malignancy aside from treated squamous cell or basal cell carcinoma of the skin."
+   },
+   {
+    "nct_id": "NCT06071975",
+    "title": "Long Term Efficacy and Tolerability of AP707 in Patients With Chronic Pain Due to Diabetic Polyneuropathy",
+    "sentence": "Active malignant tumor disease, tumor pain, or other dominant severe pain other than that of the study indication"
+   },
+   {
+    "nct_id": "NCT06964087",
+    "title": "Pharmacokinetic and Early Efficacy of OPT101 in Patients With Type 1 Diabetes Mellitus",
+    "sentence": "1. Current malignancy or history of malignancy other than basal cell carcinoma or squamous cell carcinoma in situ."
+   },
+   {
+    "nct_id": "NCT02405260",
+    "title": "Add Glucokinase Activator to Target A1c",
+    "sentence": "History of MEN-2 or family history of medullary thyroid cancer."
+   },
+   {
+    "nct_id": "NCT07659574",
+    "title": "Phase III Study of UBT251 Injection in Patients With Type 2 Diabetes Mellitus With Inadequate Glycemic Control on Diet and Exercise Alone（UNIGUIDE-1）",
+    "sentence": "History of malignancy; 4.Blood loss ≥400 mL (including trauma, blood draw, blood donation) within 3 months before screening, or receipt of blood or blood component transfusion; 5.Lactating women or pregnant women;"
+   }
+  ],
+  "brain_mets": [
+   {
+    "nct_id": "NCT05824975",
+    "title": "A Study to Evaluate the Safety and Therapeutic Activity of GI-102 As a Single Agent and in Combination with Conventional Anti-cancer Drugs, Pembrolizumab or Trastuzumab Deruxtecan(T-DXd) in Patients with Advanced Solid Tumors (KEYNOTE-G08)",
+    "sentence": "Has known active CNS metastases and/or carcinomatous meningitis."
+   },
+   {
+    "nct_id": "NCT02526524",
+    "title": "Dose-Ranging Study to Evaluate the Glycemic Effects, Safety, and Tolerability of Metformin Delayed Release in Subjects With T2DM",
+    "sentence": "Central nervous system diseases"
+   },
+   {
+    "nct_id": "NCT02943486",
+    "title": "Mesenchymal Stromal Cell Derivatives in the Treatment of Chronic Diabetic Foot Ulcers Type 1 and 2",
+    "sentence": "Previous or current diagnoses with one of the following: cancer, symptomatic coronary artery disease, brain disease, kidney failure, blood disorders"
+   },
+   {
+    "nct_id": "NCT05267626",
+    "title": "Study of AU-007, A Monoclonal Antibody That Binds to IL-2 and Inhibits IL-2Rα Binding, in Patients With Unresectable Locally Advanced or Metastatic Cancer",
+    "sentence": "No concurrent treatment for CNS disease (e.g., surgery, radiation, corticosteroids ≥ 10 mg prednisone/day or equivalent)"
+   },
+   {
+    "nct_id": "NCT04854512",
+    "title": "Investigational Study of Delayed Release Metformin",
+    "sentence": "History or presence of inflammatory bowel disease or other severe gastrointestinal disease, particularly those that may impact gastric emptying, such as gastroparesis and pyloric stenosis ii. Prior or expected surgical gastrointestinal procedure that may impact the gut hormonal response to study medication such as gastric bypass surgery or gastric banding surgery iii. Active diagnosis of pancreat…"
+   }
+  ],
+  "performance": [
+   {
+    "nct_id": "NCT02535078",
+    "title": "Phase 1b/2 Study of the Combination of IMCgp100 With Durvalumab and/or Tremelimumab in Advanced Cutaneous Melanoma",
+    "sentence": "Eastern Cooperative Oncology Group (ECOG) Performance Status of 0 or 1"
+   },
+   {
+    "nct_id": "NCT03993379",
+    "title": "PROCLAIM: CX-072-002: Study of PD-L1 Probody Therapeutic CX-072 in Combination With Other Anticancer Therapy in Adults With Solid Tumors",
+    "sentence": "Eastern Cooperative Oncology Group (ECOG) performance status of ≤1"
+   },
+   {
+    "nct_id": "NCT07748208",
+    "title": "A Study Evaluating the Safety of Inavolisib and Fulvestrant With or Without Palbociclib in Participants With Advanced Breast Cancer (ABC) and Type 2 Diabetes",
+    "sentence": "Eastern Cooperative Oncology Group (ECOG) Performance Status of 0-1"
+   },
+   {
+    "nct_id": "NCT03639714",
+    "title": "A Study of a Personalized Neoantigen Cancer Vaccine",
+    "sentence": "ECOG Performance Status 0 or 1"
+   },
+   {
+    "nct_id": "NCT02444910",
+    "title": "Effects of KDT501 on Metabolic Features in Insulin Resistant Subjects",
+    "sentence": "World Health Organization (WHO) performance status 0-1"
+   }
+  ],
+  "weight": [
+   {
+    "nct_id": "NCT03152552",
+    "title": "A Dose Finding Study to Assess the Effect of LIK066 Compared to Placebo or Empagliflozin in Patients With Type 2 Diabetes Mellitus and Heart Failure",
+    "sentence": "BMI ≥ 22kg/m^2"
+   },
+   {
+    "nct_id": "NCT04564846",
+    "title": "A Study to Evaluate the Effect of ORMD-0801 in Patients With Type 2 Diabetes Mellitus",
+    "sentence": "Body mass index (BMI) of up to 35 kg/m2 at Screening and stable weight, with no more than 5 kg gain or loss in the 3 months prior to Screening."
+   },
+   {
+    "nct_id": "NCT07859813",
+    "title": "A Trial to Evaluate the Efficacy and Safety of ARO-INHBE in Adults With Metabolic Dysfunction-Associated Steatohepatitis",
+    "sentence": "BMI between 30.0 to 50.0 kilograms (kg)/square meter (m^2) (inclusive) with body weight ≤159 kg at Screening"
+   },
+   {
+    "nct_id": "NCT02889510",
+    "title": "Study to Assess the Efficacy of Liraglutide in Patients With Type 2 Diabetes Mellitus",
+    "sentence": "BMI between 30 and 40 kg / m2."
+   },
+   {
+    "nct_id": "NCT03938740",
+    "title": "Comparison of Different Insulin Dosing Algorithms Using Hepatic Directed Vesicle-Insulin Lispro and Insulin Degludec",
+    "sentence": "Has at Screening a BMI ≥18.0 kg/m2 and ≤33.0 kg/m2."
+   }
+  ],
+  "psychiatric": [
+   {
+    "nct_id": "NCT05966272",
+    "title": "Efficacy and Safety of HRS9531 Injection in Type 2 Diabetes Subjects",
+    "sentence": "Present or suspected depression, bipolar disorder, suicidal tendencies, schizophrenia, or other more serious mental illness."
+   },
+   {
+    "nct_id": "NCT05751720",
+    "title": "Effect on Non-Alcoholic Fatty Liver Disease in Patients With Type 2 Diabetes Mellitus With Gastric Inhibitory Polypeptide/Glucagon Like Peptide-1 Analogue",
+    "sentence": "Taking steroids, antipsychotics or progesterone preparations"
+   },
+   {
+    "nct_id": "NCT04616014",
+    "title": "A Study of Oral Insulin to Reduce Liver Fat Content in Type 2 Diabetes Patients With Nonalcoholic Steatohepatitis (NASH)",
+    "sentence": "Known history or presence of clinically significant, cardiovascular, gastrointestinal, metabolic (other than diabetes mellitus), neurologic, pulmonary, endocrine, psychiatric, neoplastic disorder or nephrotic syndrome."
+   },
+   {
+    "nct_id": "NCT07064486",
+    "title": "A Study of BGM0504 in Participants With Type 2 Diabetes in Indonesia",
+    "sentence": "Have a serious mental illness or speech impediment and be unable to fully understand the study;"
+   },
+   {
+    "nct_id": "NCT03279263",
+    "title": "An Add-on Study of MLR-1023 in Adults With Uncontrolled Type 2 Diabetes on Metformin Therapy",
+    "sentence": "Known recreational substance use or psychiatric illness that, in the opinion of the Investigator, may impact the safety of the subject or the study objectives (eg, cannot comply with scheduled study visits)."
+   }
+  ],
+  "substance": [
+   {
+    "nct_id": "NCT05296044",
+    "title": "To Evaluate the Efficacy and Safety of JT-003 add-on in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Metformin and Dapagliflozin",
+    "sentence": "Those with history of alcohol or drug abuse within 1 years"
+   },
+   {
+    "nct_id": "NCT02586155",
+    "title": "Effect of RVX000222 on Time to Major Adverse Cardiovascular Events in High-Risk T2DM Subjects With CAD",
+    "sentence": "History/evidence of drug/alcohol abuse w/in 12 mos of Visit 1"
+   },
+   {
+    "nct_id": "NCT07724340",
+    "title": "A Study to Assess the Efficacy, Safety and Tolerability of AT673 Co-administered With Semaglutide in Adult Participants With Type 2 Diabetes (T2D) and Overweight or Obesity",
+    "sentence": "Participant has a recent history of illicit substance use (< 3 months) or in the opinion of the Investigator suspicion of current illicit substance use."
+   },
+   {
+    "nct_id": "NCT03986073",
+    "title": "Study of TQ-F3083 Capsules in Subjects With Type 2 Diabetes Mellitus",
+    "sentence": "Has alcohol abuse history within 6 months before screening;"
+   },
+   {
+    "nct_id": "NCT07064486",
+    "title": "A Study of BGM0504 in Participants With Type 2 Diabetes in Indonesia",
+    "sentence": "Suspected or confirmed history of alcohol or drug abuse;"
+   }
+  ],
+  "pregnancy": [
+   {
+    "nct_id": "NCT04150107",
+    "title": "A Study to Compare ORMD-0801 Once Daily to ORMD-0801 Three Times Daily in Subjects With Type 1 Diabetes",
+    "sentence": "Females of childbearing potential must have a negative serum pregnancy test result at Screening."
+   },
+   {
+    "nct_id": "NCT03353350",
+    "title": "Efficacy and Safety of Efpeglenatide Versus Placebo in Patients With Type 2 Diabetes Mellitus Inadequately Controlled With Diet and Exercise",
+    "sentence": "Pregnant (demonstrated by serum pregnancy test at Screening) or breast-feeding women."
+   },
+   {
+    "nct_id": "NCT03974139",
+    "title": "Impact of Metformin on Leptin Transport in Cerebrospinal Fluid of Obese Patients",
+    "sentence": "Pregnant or breastfeeding woman"
+   },
+   {
+    "nct_id": "NCT02752412",
+    "title": "Efficacy and Safety of LixiLan Versus Insulin Glargine Alone Both With Metformin in Japanese With Type 2 Diabetes Mellitus Inadequately Controlled on Basal Insulin and Oral Antidiabetic Drugs",
+    "sentence": "Pregnancy or lactation, women of childbearing potential with no effective contraceptive method."
+   },
+   {
+    "nct_id": "NCT04516759",
+    "title": "AZD1656 in Diabetic Patients Hospitalised With Suspected or Confirmed COVID-19",
+    "sentence": "Pregnant or breast feeding."
+   }
+  ],
+  "language": [
+   {
+    "nct_id": "NCT03389100",
+    "title": "Tau PET Imaging in the Northern Manhattan Study of Metabolism and Mind.",
+    "sentence": "Fluent in English and/or Spanish."
+   },
+   {
+    "nct_id": "NCT03895437",
+    "title": "Diabetes Autoimmunity Withdrawn In New Onset and In Established Patients",
+    "sentence": "Subjects who are not fluent in the English language."
+   },
+   {
+    "nct_id": "NCT05098327",
+    "title": "Pioglitazone and Insulin Resistance in ADT",
+    "sentence": "5. Hemoglobin > 11 g/dL, Creatinine < 1.5x ULN and liver function tests < 2x ULN 6. Participant must be able to read, write, and understand the English language and be able to provide written consent 7. Participant must understand the investigational nature of this study and sign an Independent Ethics Committee/Institutional Review Board approved written informed consent form prior to receiving a…"
+   },
+   {
+    "nct_id": "NCT04007107",
+    "title": "A Study Comparing the Injection Site Pain Experience After the Injection of 2 Different Solutions of Semaglutide With 2 Different Injection Pens, a Compound for the Treatment of Type 2 Diabetes and Obesity",
+    "sentence": "Subject is not able to understand and read English or Dutch, or subject is not able to understand and comply with the study requirements."
+   },
+   {
+    "nct_id": "NCT02856113",
+    "title": "Phase 3 Alogliptin Pediatric Study",
+    "sentence": "The participant and/or his/her legal representative (that is, parents or legal guardians) is unable to understand verbal or written English, or any other language for which a certified translation of the approved informed consent/assent is available."
+   }
+  ]
+ }
+}

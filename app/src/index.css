@@ -134,6 +134,97 @@ tbody th {
   margin-top: 0.25rem;
 }
 
+.results tbody th {
+  padding-left: 0.25rem;
+}
+
+.toggle {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0.1rem 0.25rem;
+  text-align: left;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 0.4rem;
+  align-items: baseline;
+}
+
+.toggle:hover {
+  text-decoration: underline;
+}
+
+.toggle:focus-visible {
+  outline: 2px solid #2563eb;
+  border-radius: 3px;
+}
+
+.chev {
+  color: #777;
+  width: 0.8rem;
+}
+
+.results tbody.open > tr:first-child > * {
+  border-bottom: 0;
+  background: #f4f6fb;
+}
+
+.detail > td {
+  background: #f4f6fb;
+  padding: 0.25rem 1rem 1rem;
+}
+
+.breakdowns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 0.75rem 1.25rem;
+}
+
+table.mini {
+  font-size: 0.8125rem;
+  background: transparent;
+}
+
+table.mini caption {
+  font-weight: 600;
+  color: #333;
+  padding: 0.5rem 0 0.25rem;
+}
+
+table.mini th,
+table.mini td {
+  padding: 0.2rem 0.4rem;
+  border-bottom: 1px solid #e3e6ee;
+}
+
+table.mini thead th {
+  font-size: 0.75rem;
+  border-bottom: 1px solid #ccd;
+}
+
+.examples h3 {
+  font-size: 0.9375rem;
+  margin: 1rem 0 0;
+}
+
+.examples ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.examples li {
+  margin-top: 0.6rem;
+}
+
+.examples blockquote {
+  margin: 0 0 0.15rem;
+  padding-left: 0.6rem;
+  border-left: 3px solid #c7cde0;
+}
+
 .nowrap {
   white-space: nowrap;
 }

@@ -1,0 +1,358 @@
+{
+ "data_date": "2026-12-08",
+ "seed": 2026,
+ "n_per_category": 5,
+ "categories": {
+  "age_upper": [
+   {
+    "nct_id": "NCT04333004",
+    "title": "Analysis of Gut Microbiota in Patients With Brain Metastasis of Non-small Cell Lung Cancer Treated by Pembrolizumab Combined With Chemotherapy",
+    "sentence": "maximumAge: 70 Years"
+   },
+   {
+    "nct_id": "NCT04032847",
+    "title": "ATL001 in Patients With Advanced Unresectable or Metastatic NSCLC",
+    "sentence": "maximumAge: 75 Years"
+   },
+   {
+    "nct_id": "NCT06437509",
+    "title": "A Study of BL-B01D1+PD-1 Monoclonal Antibody in Patients With Extensive-stage Small Cell Lung Cancer",
+    "sentence": "maximumAge: 75 Years"
+   },
+   {
+    "nct_id": "NCT07261098",
+    "title": "The Efficacy and Safety of ARNI on the Outcome of Advanced Lung Cancer With Concurrent Hypertension",
+    "sentence": "maximumAge: 80 Years"
+   },
+   {
+    "nct_id": "NCT04997382",
+    "title": "Chemotherapy Combined with ICIs in First-line Alectinib Failed Patients with ALK-rearranged NSCLC",
+    "sentence": "maximumAge: 75 Years"
+   }
+  ],
+  "kidney": [
+   {
+    "nct_id": "NCT04486287",
+    "title": "Sintilimab After Stereotactic Ablation Brachytherapy for Refractory Oligometastatic Non-Small Cell Lung Cancer",
+    "sentence": "9.Adequate renal function, defined as: serum creatinine ≤ 1.5 x ULN or calculated creatinine-clearance ≥ 60 ml/min (Cockcroft-Gault). Urine protein less than 2+ by urinalysis or 24-hour urinary protein quantity < 1g."
+   },
+   {
+    "nct_id": "NCT03965689",
+    "title": "Testing the Combination of MLN4924 (Pevonedistat), Carboplatin, and Paclitaxel in Patients With Advanced Non-small Cell Lung Cancer (NSCLC) Who Have Previously Been Treated With Immunotherapy",
+    "sentence": "Glomerular filtration rate (GFR) > 30 mL/min/1.73 m^2."
+   },
+   {
+    "nct_id": "NCT05930665",
+    "title": "Study of Cadonilimab Combined With Bevacizumab and Standard Chemotherapy as First Line Therapy in Unresectable Pleural Mesothelioma",
+    "sentence": "Adequate haematological, renal and liver function."
+   },
+   {
+    "nct_id": "NCT02495636",
+    "title": "Phase 2 Study of MPDL3280A Combined With CDX-1401 in NY-ESO 1 (+) IIIB, IV or Recurrent Non-Small Cell Lung Cancer",
+    "sentence": "Serum creatinine ≤1.5 xULN or creatinine clearance ≥50 mL/min"
+   },
+   {
+    "nct_id": "NCT05989542",
+    "title": "A Confirmatory Clinical Study in NSCLC Patients With MET Exon 14 Mutation (KUNPENG-2)",
+    "sentence": "Creatinine clearance (Ccr) >50 mL/min, with Ccr using the Cockcroft-Gault formula: (140 - age[yr]) × body weight (kg) × 1.23 × (0.85, if female)/serum creatinine (μmol/L)"
+   }
+  ],
+  "liver": [
+   {
+    "nct_id": "NCT06714708",
+    "title": "Low Dose Radiotherapy Combined With Sintilimab and Chemotherapy as Neoadjuvant Therapy for Stage II-III NSCLC",
+    "sentence": "12. Possess sufficient organ and bone marrow function, with laboratory test values meeting the following requirements within 7 days prior to enrollment (no blood components, cell growth factors, albumin, or other intravenous or subcutaneous drugs for correcting hematological or liver and kidney dysfunction are allowed within 14 days prior to obtaining laboratory tests), as follows: Hematological…"
+   },
+   {
+    "nct_id": "NCT03496766",
+    "title": "Tipifarnib in Advanced Squamous NSCLC With Oncogen HRAS MutAtionS",
+    "sentence": "8. ECOG (Eastern cooperative oncology group) performance status of 0 or 1. 9. Acceptable liver function:"
+   },
+   {
+    "nct_id": "NCT05311709",
+    "title": "Sotorasib in Advanced KRASG12C-mutated Non-small Cell Lung Cancer Patients With Comorbidities",
+    "sentence": "Alanine aminotransferase (ALT) < 2.5 times the upper limit of normal (ULN) if no demonstrable liver metastases or < 5 times ULN in the presence of liver metastases"
+   },
+   {
+    "nct_id": "NCT05567055",
+    "title": "Central Nervous System Efficacy of Capmatinib in NSCLC With Brain Metastases With cfDNA Positive MET Alterations",
+    "sentence": "Total bilirubin (TBIL) ≤ 1.5 x ULN (upper limit of normal)"
+   },
+   {
+    "nct_id": "NCT07035392",
+    "title": "Adebrelimab + Chemotherapy as Neoadjuvant Therapy for Resectable NSCLC",
+    "sentence": "Platelet count ≥ 100 × 109/L; Total bilirubin ≤ 1.5 times the upper limit of normal value;"
+   }
+  ],
+  "hiv": [
+   {
+    "nct_id": "NCT06219174",
+    "title": "Targeting ODC as an Immunotherapeutic Target in STK11 (LKB1) Pathway-Deficient NSCLC (DFMO)",
+    "sentence": "Patients that have a known history of Human Immunodeficiency Virus (HIV) (HIV 1/2 antibodies)."
+   },
+   {
+    "nct_id": "NCT06663098",
+    "title": "Atezolizumab and Rechallenge Chemotherapy in Relapsed Patients With Extensive-stage Small Cell Lung Cancer (ES-SCLC).",
+    "sentence": "Negative HIV test at screening {with the following exception: patients with a positive HIV test at screening are eligible provided they are stable on anti-retroviral therapy, have a CD4 count ≥ 200/μL, and have an undetectable viral load}"
+   },
+   {
+    "nct_id": "NCT07968376",
+    "title": "Intervention Measures",
+    "sentence": "Baseline human immunodeficiency virus antibody (HIV-Ab) positive, acute or chronic active hepatitis B (defined as HBsAg and/or HBcAb positive and HBV-DNA copy number higher than 2500 copies/ml or 500 IU/ml), or acute or chronic active hepatitis C (HCV antibody positive, and HCV-RNA higher than the detection limit of the analytical method), or active pulmonary tuberculosis."
+   },
+   {
+    "nct_id": "NCT02705820",
+    "title": "Switch Maintenance Pembrolizumab in Patients With NSCLC After First Line Platinum Doublet Chemotherapy",
+    "sentence": "Has a known history of Human Immunodeficiency Virus (HIV) (HIV 1/2 antibodies)."
+   },
+   {
+    "nct_id": "NCT05015608",
+    "title": "Study on Savolitinib Combined With Osimertinib in Treatment of Advanced NSCLC With MET Amplification",
+    "sentence": "Clinically significant active infection, including but not limited to tuberculosis, human immunodeficiency virus (HIV) infection (positive HIV1/2 antibody);"
+   }
+  ],
+  "hepatitis": [
+   {
+    "nct_id": "NCT04395677",
+    "title": "A Study of AB-106 in Subjects With Advanced NSCLC Harboring ROS1 Fusion Gene",
+    "sentence": "Clinically active viral disease with positivity of serum HIV, HBV, HCV, RPR testing"
+   },
+   {
+    "nct_id": "NCT04660097",
+    "title": "Anlotinib Plus Durvalumab-Platinum-Etoposide in First-line Treatment Extensive Small-cell Lung Cancer",
+    "sentence": "A history of autoimmune diseases, idiopathic pulmonary fibrosis, organized pneumonia, HIV positive, active hepatitis B, radiographic findings of tumor infiltration of the large vessels in the chest and significant pulmonary cavitation lesions, a previous history of hypertensive crisis or hypertensive encephalopathy."
+   },
+   {
+    "nct_id": "NCT04840758",
+    "title": "Stereotactic Ablation Radiotherapy Combined With Sintilimab in Early Inoperable Synchronous Multiple Primary Lung Cancer",
+    "sentence": "Active hepatitis B (positive detection of hepatitis B virus surface antigen [HBsAg] in the screening period, and detection of HBV-DNA detection value higher than the upper limit of the normal value of the laboratory in the research center) or hepatitis C (in the screening period, hepatitis C virus surface antibody [ HCsAb] positive, HCV-RNA positive)."
+   },
+   {
+    "nct_id": "NCT03425006",
+    "title": "Pembrolizumab and Itacitinib (INCB039110) for Non-Small Cell Lung Cancer",
+    "sentence": "16. Known active Hepatitis B (e.g., HBsAg positive or HBV DNA detectable) or Hepatitis C (e.g., HCV RNA [qualitative] is detected)."
+   },
+   {
+    "nct_id": "NCT03088540",
+    "title": "Study of REGN 2810 Compared to Platinum-Based Chemotherapies in Participants With Metastatic Non-Small Cell Lung Cancer (NSCLC)",
+    "sentence": "Uncontrolled infection with hepatitis B or hepatitis C or human immunodeficiency virus (HIV) or diagnosis of immunodeficiency"
+   }
+  ],
+  "prior_cancer": [
+   {
+    "nct_id": "NCT03417882",
+    "title": "GRN-1201 With Pembrolizumab in Subjects With Metastatic PD-L1+ NSCLC",
+    "sentence": "Has a known additional malignancy that is progressing or requires systemic treatment. Exceptions include basal cell carcinoma of the skin, squamous cell carcinoma of the skin that has undergone potentially curative therapy or in situ cervical cancer."
+   },
+   {
+    "nct_id": "NCT02504489",
+    "title": "Docetaxel + Plinabulin Compared to Docetaxel + Placebo in Patients With Advanced NSCLC",
+    "sentence": "Second malignancy unless in remission for >5 years. (Non-melanoma skin cancer or carcinoma in situ of the cervix treated with curative intent is not exclusionary)."
+   },
+   {
+    "nct_id": "NCT05588388",
+    "title": "Study of Bevacizumab in Combination With Chemoimmunotherapy and Atezolizumab in Patients With Extensive Stage Small Cell Lung Cancer and Liver Metastases",
+    "sentence": "History of malignancy other than SCLC within 3 years prior to screening, with the exception of malignancies with a negligible risk of metastasis or death (e.g., 5-year OS rate greater-than 90%), such as adequately treated carcinoma in situ of the cervix, non-melanoma skin carcinoma, localized prostate cancer, ductal carcinoma in situ, or Stage I uterine cancer treated surgically with curative int…"
+   },
+   {
+    "nct_id": "NCT07153770",
+    "title": "Bozitinib Combined With Chemotherapy as Radical Treatment for Stage IIA-IIIC MET-Altered Non-Small Cell Lung Cancer",
+    "sentence": "Diagnosis of any malignancy other than NSCLC within 5 years prior to study treatment initiation (excluding completely resected basal cell carcinoma or squamous cell carcinoma of the skin, in situ carcinoma, or completely resected papillary thyroid carcinoma)."
+   },
+   {
+    "nct_id": "NCT04619563",
+    "title": "A Trial of Anlotinib Combined With Docetaxel in EGFR Mutations Advanced Non Small Cell Lung Cancer Patients",
+    "sentence": "Other active malignancies that require simultaneous treatment;"
+   }
+  ],
+  "brain_mets": [
+   {
+    "nct_id": "NCT04908956",
+    "title": "Osimertinib and Locally Ablative Radiotherapy in Patients With Synchronous Oligo-metastatic EGFR Mutant NSCLC (STEREO)",
+    "sentence": "Brain metastases not amenable for radiosurgery or neurosurgery"
+   },
+   {
+    "nct_id": "NCT03406715",
+    "title": "Combination Immunotherapy-Ipilimumab-Nivolumab-Dendritic Cell p53 Vac - Patients With Small Cell Lung Cancer (SCLC)",
+    "sentence": "Has known active central nervous system (CNS) metastases and/or carcinomatous meningitis. Patients with previously treated brain metastases may participate provided they are stable (without evidence of progression by imaging for at least 2 weeks prior to the first dose of trial treatment and any neurologic symptoms have returned to baseline), have no evidence of new or enlarging brain metastases,…"
+   },
+   {
+    "nct_id": "NCT07442565",
+    "title": "SYS6010 Versus Docetaxel for Previously Treated EGFR Wild-type NSCLC: Phase Ⅲ",
+    "sentence": "Patients with: Leptomeningeal metastasis, brainstem metastasis, spinal cord metastasis and/or compression, or active CNS metastases."
+   },
+   {
+    "nct_id": "NCT02788058",
+    "title": "A Study of Hypofractionated Radiotherapy for Limited Metastatic NSCLC Harboring Sensitizing EGFR Mutations After First Line TKI Therapy",
+    "sentence": "Brain parenchyma or leptomeningeal disease;"
+   },
+   {
+    "nct_id": "NCT03254004",
+    "title": "Postoperative Pembrolizumab for the Patients Who Have Solid Predominant or Micropapillary Lung Adenocarcinoma With Pathologic Stage I and Primary Tumor Than 4 cm",
+    "sentence": "Has known active central nervous system (CNS) metastases and/or carcinomatous meningitis."
+   }
+  ],
+  "performance": [
+   {
+    "nct_id": "NCT07629960",
+    "title": "A First-in-Human Trial of BLU-924 (SAR449336) in Advanced Solid Tumors Harboring KRAS Mutations",
+    "sentence": "Eastern Cooperative Oncology Group (ECOG) performance status (PS) 0-1."
+   },
+   {
+    "nct_id": "NCT06734182",
+    "title": "Neoadjuvant Envafolimab Plus Disitamab Vedotin and Carboplatin in Resectable HER2-Mutant Non-Small-Cell Lung Cancer",
+    "sentence": "ECOG score 0-1;"
+   },
+   {
+    "nct_id": "NCT05161533",
+    "title": "Hypofractionated Radiation Therapy After Durvalumab and Chemotherapy for the Treatment of Stage IV Extensive Stage Small Cell Lung Cancer, CASPIAN-RT Trial",
+    "sentence": "Eastern Cooperative Oncology Group (ECOG) performance-status score of 0-1 at enrollment"
+   },
+   {
+    "nct_id": "NCT07287995",
+    "title": "A Study of ASP2998 Given by Itself and Given With Standard Therapies in People With Solid Tumors",
+    "sentence": "Participant has an Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1."
+   },
+   {
+    "nct_id": "NCT07896005",
+    "title": "A Study of SHR-A1811 Combined With Adebrelimab for the First-line HER2-overexpressing Non-squamous Non-small Cell Lung Cancer",
+    "sentence": "ECOG score of 0 or 1."
+   }
+  ],
+  "weight": [
+   {
+    "nct_id": "NCT05989542",
+    "title": "A Confirmatory Clinical Study in NSCLC Patients With MET Exon 14 Mutation (KUNPENG-2)",
+    "sentence": "Creatinine clearance (Ccr) >50 mL/min, with Ccr using the Cockcroft-Gault formula: (140 - age[yr]) × body weight (kg) × 1.23 × (0.85, if female)/serum creatinine (μmol/L)"
+   },
+   {
+    "nct_id": "NCT04105270",
+    "title": "RMT in Combination With Durvalumab + Chemo in Untreated Adenocarcinoma NSCLC. A Randomized Double Blind Phase II Trial",
+    "sentence": "Body weight of >30 kg"
+   },
+   {
+    "nct_id": "NCT04316013",
+    "title": "Volatile Anaesthesia and Perioperative Outcomes Related to Cancer: the VAPOR-C Trial",
+    "sentence": "Patient with an actual body weight less than 45kg"
+   },
+   {
+    "nct_id": "NCT07554339",
+    "title": "A Clinical Trial of Calderasib (MK-1084) and Durvalumab in People With Non-Small Cell Lung Cancer (MK-1084-015/KANDLELIT-015)",
+    "sentence": "Has a body weight ≥35 kg."
+   },
+   {
+    "nct_id": "NCT04262388",
+    "title": "A Multi-Cancer, Multi-State, Platform Study of Durvalumab (MEDI4736) and Oleclumab (MEDI9447) in Pancreatic Adenocarcinoma, Non-Small Cell Lung Cancer and Squamous Cell Carcinoma of the Head and Neck to Correlate Clinical, Molecular and Immunologic Parameters With DNA Methylation",
+    "sentence": "Weight ≥ 35 kg"
+   }
+  ],
+  "psychiatric": [
+   {
+    "nct_id": "NCT04397003",
+    "title": "Personalized Neoantigen Vaccine in Combination With Durvalumab (MEDI4736) in Extensive Stage Small Cell Lung Cancer",
+    "sentence": "psychiatric illness or social situations that would limit compliance with study requirements, substantially increase the risk of incurring AEs, or compromise the ability of the patient to give written informed consent."
+   },
+   {
+    "nct_id": "NCT04802174",
+    "title": "Lurbinectedin With Berzosertib, an ATR Kinase Inhibitor in Small Cell Cancers and High-Grade Neuroendocrine Cancers",
+    "sentence": "Evidence of severe or uncontrolled systemic disease, or any concurrent condition, which could compromise participation in the study, including, but not limited to, active or uncontrolled infection, immune deficiencies, Hepatitis B, Hepatitis C, uncontrolled diabetes, uncontrolled hypertension, symptomatic congestive heart failure, unstable angina pectoris, myocardial infarction within the past 6…"
+   },
+   {
+    "nct_id": "NCT03684967",
+    "title": "Study of Fruquintinib (HMPL-013) in High Risk Patients With Advanced NSCLC",
+    "sentence": "Patients with serious psychological or psychiatric disorders which may affect subject compliance in this clinical study"
+   },
+   {
+    "nct_id": "NCT07691515",
+    "title": "Intraarterial Therapies Plus Tislelizumab Plus Lenvatinib Versus Tislelizumab Plus Gemcitabine-Cisplatin in Unresectable Intrahepatic Cholangiocarcinoma",
+    "sentence": "Psychiatric illness that may affect the informed consent process; Inability to take oral medications; Participation in another drug clinical trial within 12 months before enrollment."
+   },
+   {
+    "nct_id": "NCT05034133",
+    "title": "Durvalumab With Chemotherapy Followed by Sequential Radiotherapy for Limited Stage Small Cell Lung Cancer",
+    "sentence": "Uncontrolled illness, including but not limited to, ongoing or active infection, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, interstitial lung disease, serious chronic gastrointestinal conditions associated with diarrhea, or psychiatric illness/social situations that would limit compliance with study requirement, substantially inc…"
+   }
+  ],
+  "substance": [
+   {
+    "nct_id": "NCT07076095",
+    "title": "A Phase II/III Study of IBB0979 in Combination With Topotecan Versus Topotecan in Relapsed Small Cell Lung Cancer",
+    "sentence": "Known alcohol or drug dependence."
+   },
+   {
+    "nct_id": "NCT04380636",
+    "title": "Study of Pembrolizumab With Concurrent Chemoradiation Therapy Followed by Pembrolizumab With or Without Olaparib in Stage III Non-Small Cell Lung Cancer (NSCLC) (MK-7339-012/KEYLYNK-012)",
+    "sentence": "Has a known psychiatric or substance abuse disorder that would interfere with the participant's ability to cooperate with the requirements of the study"
+   },
+   {
+    "nct_id": "NCT03562871",
+    "title": "IO102 With Pembrolizumab, With or Without Chemotherapy, as First-line Treatment of Metastatic NSCLC",
+    "sentence": "Has known psychiatric or substance abuse disorders that would interfere with cooperating with the requirements of the trial."
+   },
+   {
+    "nct_id": "NCT06205706",
+    "title": "BI-1910 as a Single Agent and in Combination With Pembrolizumab for the Treatment of Advanced Solid Tumors",
+    "sentence": "Has a known psychiatric or substance abuse disorder that would interfere with the subject's ability to cooperate with the requirements of the trial."
+   },
+   {
+    "nct_id": "NCT03439215",
+    "title": "PF-06463922 for Crizotinib Pretreated ROS1 Positive Non-small-cell Lung Cancer",
+    "sentence": "1. No ROS1 rearrangement 2. No previous therapy with crizotinib; 3. No evidence of crizotinib failure; 4. No post-crizotinib tumor tissue available; 5. Absence of any measurable lesions; 6. No previous chemotherapy; 7. Concomitant radiotherapy or chemotherapy; 8. Symptomatic brain metastases; 9. Diagnosis of any other malignancy during the last 5 years, except for in situ carcinoma of cervix uter…"
+   }
+  ],
+  "pregnancy": [
+   {
+    "nct_id": "NCT04124731",
+    "title": "Combination Therapy of Sintilimab and Anlotinib as a First-line Treatment in Advanced NSCLC (SUNRISE)",
+    "sentence": "12. Adequate hematologic and organ function defined by the following laboratory results obtained within 14 days prior to randomization: 13. For female patients of childbearing age, a urine or serum pregnancy test should be administered within 3 days prior to the first study drug administration (day 1 of cycle 1) and results should be negative. If a urine pregnancy test does not confirm a negative…"
+   },
+   {
+    "nct_id": "NCT04836728",
+    "title": "Phase II Study of Chemotherapy and PD-1 Inhibitor Combination With Autologous CIK Cell Immunotherapy to Treat Lung Cancer",
+    "sentence": "For women of childbearing potential: Negative urine/serum pregnancy test within 3 days prior to first dose (Cycle 1 Day 1). Non-childbearing potential is defined as ≥1 year post-menopause, surgically sterilized, or hysterectomy."
+   },
+   {
+    "nct_id": "NCT06909383",
+    "title": "Nanocrystalline Megestrol Acetate for the Treatment of Anorexia-Cachexia Syndrome in Extensive-Stage Small Cell Lung Cancer: A Prospective, Open-Label, Single-Arm Phase II Clinical Study",
+    "sentence": "Women who are pregnant, lactating, or planning to become pregnant during the study period;"
+   },
+   {
+    "nct_id": "NCT05281406",
+    "title": "Additional Chemotherapy for EGFRm Patients with the Continued Presence of Plasma CtDNA EGFRm At Week 3 After Start of Osimertinib 1st-line Treatment (PACE-LUNG)",
+    "sentence": "Female subjects of childbearing potential (WOCBP) should be using highly effective contraceptive measures and must have a negative urine or serum pregnancy test within 7 days prior to start of study treatment and must not be breast-feeding prior to start of trial. Further information in Appendix 20.7 (Definition of Women of Childbearing Potential and Acceptable Contraceptive Methods)"
+   },
+   {
+    "nct_id": "NCT06515990",
+    "title": "A Study of DM005 in Patients With Advanced Solid Tumors",
+    "sentence": "Females who are pregnant or lactating or who intend to become pregnant during participation in the study."
+   }
+  ],
+  "language": [
+   {
+    "nct_id": "NCT04063215",
+    "title": "A Clinical Trial to Determine the Safety and Efficacy of Hope Biosciences Autologous Mesenchymal Stem Cell Therapy for the Treatment of Traumatic Brain Injury and Hypoxic-Ischemic Encephalopathy",
+    "sentence": "ability to speak English or Spanish *required for validated neurocognitive outcome testing) -"
+   },
+   {
+    "nct_id": "NCT07224971",
+    "title": "Impact of Circadian Rhythm on Immunotherapy",
+    "sentence": "Able to read and write in English."
+   },
+   {
+    "nct_id": "NCT05840770",
+    "title": "Cemiplimab for the Treatment of Untreated Brain Metastases From PD-L1 >= 50% Non-Small Cell Lung Cancer",
+    "sentence": "Ability to read and understand English for questionnaires"
+   },
+   {
+    "nct_id": "NCT05781308",
+    "title": "Combination of Paclitaxel-bevacizumab ± Atezolizumab in Patients With Advanced NSCLC Progressing After Immunotherapy & Chemotherapy",
+    "sentence": "Inability to understand the local language (French)."
+   },
+   {
+    "nct_id": "NCT07962617",
+    "title": "HIGH-DOSE TARGETED RADIATION FOLLOWED BY CHEMOIMMUNOTHERAPY FOR ADVANCED BILE-DUCT CANCER IN HOUSTON'S SAFETY-NET POPULATION",
+    "sentence": "Able to understand and sign informed consent in English or Spanish"
+   }
+  ]
+ }
+}

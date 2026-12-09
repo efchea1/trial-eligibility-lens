@@ -1,14 +1,13 @@
 import { useEffect, useState } from 'react'
 import { Accuracy, type AccuracyInfo } from './Accuracy'
-
-type Estimate = { k: number; n: number; pct: number; ci95: [number, number] }
+import { ResultsTable, type Category, type Row } from './ResultsTable'
 
 type Summary = {
   condition: string
   n_trials: number
   refreshed: string
   scope: string
-  categories: Record<string, { label: string; overall: Estimate }>
+  categories: Record<string, Category>
 }
 
 type Condition = {
@@ -93,7 +92,7 @@ function App() {
     window.location.hash = slug
   }
 
-  const rows = summary
+  const rows: Row[] = summary
     ? Object.entries(summary.categories)
         .filter(([key]) => !condition.hidden.includes(key))
         .map(([key, c]) => ({ key, label: c.label, ...c.overall }))
@@ -146,29 +145,13 @@ function App() {
 
         {summary && (
           <>
-            <table>
-              <caption>
-                Share of {summary.n_trials.toLocaleString()} trials that exclude each group
-              </caption>
-              <thead>
-                <tr>
-                  <th scope="col">Excluded group</th>
-                  <th scope="col" className="num">Trials excluding</th>
-                  <th scope="col" className="num">95% CI</th>
-                </tr>
-              </thead>
-              <tbody>
-                {rows.map((r) => (
-                  <tr key={r.key}>
-                    <th scope="row">{r.label}</th>
-                    <td className="num">{r.pct.toFixed(1)}%</td>
-                    <td className="num ci">
-                      {r.ci95[0].toFixed(1)}–{r.ci95[1].toFixed(1)}%
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+            <ResultsTable
+              key={condition.slug}
+              slug={condition.slug}
+              nTrials={summary.n_trials}
+              rows={rows}
+              categories={summary.categories}
+            />
             {condition.note && <p className="note condition-note">{condition.note}</p>}
             {condition.validation && (
               <Accuracy
