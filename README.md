@@ -1,12 +1,16 @@
 # LeftOut
 
+**Live app: https://leftout.amplify.app/**
+
 **See who clinical trials shut out, and whether you are one of them.**
 
 Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hackathon · Apache 2.0
 
 > **Status (December 8, 2026):** the data pipeline works and has been run on
-> lung cancer trials. The web app on AWS Amplify is not built yet. All numbers
-> below are **preliminary and not yet validated** against hand labels.
+> lung cancer, heart failure, type 2 diabetes, Alzheimer's disease and
+> depression trials. The web app is live on AWS Amplify Hosting at the link
+> above. All numbers are **preliminary and not yet validated** against hand
+> labels.
 
 ---
 

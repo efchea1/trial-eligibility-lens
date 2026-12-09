@@ -10,24 +10,71 @@ type Summary = {
   categories: Record<string, { label: string; overall: Estimate }>
 }
 
-const DATA_URL = '/data/lung-cancer.json'
+type Condition = {
+  slug: string
+  name: string
+  /** Category keys not shown for this condition. */
+  hidden: string[]
+  note?: string
+}
+
+/** Rows that only make sense for cancer trials. */
+const ONCOLOGY_ONLY = ['brain_mets', 'performance']
+
+const CONDITIONS: Condition[] = [
+  { slug: 'lung-cancer', name: 'Lung cancer', hidden: [] },
+  { slug: 'heart-failure', name: 'Heart failure', hidden: ONCOLOGY_ONLY },
+  { slug: 'type-2-diabetes', name: 'Type 2 diabetes', hidden: ONCOLOGY_ONLY },
+  { slug: 'alzheimers', name: "Alzheimer's disease", hidden: ONCOLOGY_ONLY },
+  {
+    slug: 'depression',
+    name: 'Depression',
+    hidden: [...ONCOLOGY_ONLY, 'psychiatric'],
+    note:
+      'Psychiatric history is not shown for depression. In these trials, psychiatric rules mix two things the classifier cannot yet tell apart: rules that define who the trial is for, and rules that exclude people with other conditions such as bipolar disorder or psychosis.',
+  },
+]
+
+function conditionFromHash(): Condition {
+  const slug = window.location.hash.replace(/^#/, '')
+  return CONDITIONS.find((c) => c.slug === slug) ?? CONDITIONS[0]
+}
 
 function App() {
+  const [condition, setCondition] = useState<Condition>(conditionFromHash)
   const [summary, setSummary] = useState<Summary | null>(null)
   const [error, setError] = useState<string | null>(null)
 
+  // Keep the selection in step with the URL, including back/forward.
   useEffect(() => {
-    fetch(DATA_URL)
+    const onHash = () => setCondition(conditionFromHash())
+    window.addEventListener('hashchange', onHash)
+    return () => window.removeEventListener('hashchange', onHash)
+  }, [])
+
+  useEffect(() => {
+    let current = true
+    setSummary(null)
+    setError(null)
+    fetch(`/data/${condition.slug}.json`)
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`)
         return res.json() as Promise<Summary>
       })
-      .then(setSummary)
-      .catch((err: Error) => setError(err.message))
-  }, [])
+      .then((data) => current && setSummary(data))
+      .catch((err: Error) => current && setError(err.message))
+    return () => {
+      current = false
+    }
+  }, [condition])
+
+  const choose = (slug: string) => {
+    window.location.hash = slug
+  }
 
   const rows = summary
     ? Object.entries(summary.categories)
+        .filter(([key]) => !condition.hidden.includes(key))
         .map(([key, c]) => ({ key, label: c.label, ...c.overall }))
         .sort((a, b) => b.pct - a.pct)
     : []
@@ -46,40 +93,59 @@ function App() {
         automated classifier whose accuracy has not been checked yet. Do not cite them.
       </p>
 
-      {error && <p className="error">Could not load the data ({error}).</p>}
-      {!summary && !error && <p>Loading…</p>}
+      <div className="picker">
+        <label htmlFor="condition">Condition</label>
+        <select
+          id="condition"
+          value={condition.slug}
+          onChange={(e) => choose(e.target.value)}
+        >
+          {CONDITIONS.map((c) => (
+            <option key={c.slug} value={c.slug}>
+              {c.name}
+            </option>
+          ))}
+        </select>
+      </div>
 
-      {summary && (
-        <section>
-          <h2>Lung cancer trials</h2>
-          <table>
-            <caption>
-              Share of {summary.n_trials.toLocaleString()} trials that exclude each group
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">Excluded group</th>
-                <th scope="col" className="num">Trials excluding</th>
-                <th scope="col" className="num">95% CI</th>
-              </tr>
-            </thead>
-            <tbody>
-              {rows.map((r) => (
-                <tr key={r.key}>
-                  <th scope="row">{r.label}</th>
-                  <td className="num">{r.pct.toFixed(1)}%</td>
-                  <td className="num ci">
-                    {r.ci95[0].toFixed(1)}–{r.ci95[1].toFixed(1)}%
-                  </td>
+      <section aria-live="polite">
+        <h2>{condition.name} trials</h2>
+
+        {error && <p className="error">Could not load the data ({error}).</p>}
+        {!summary && !error && <p>Loading…</p>}
+
+        {summary && (
+          <>
+            <table>
+              <caption>
+                Share of {summary.n_trials.toLocaleString()} trials that exclude each group
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Excluded group</th>
+                  <th scope="col" className="num">Trials excluding</th>
+                  <th scope="col" className="num">95% CI</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-          <p className="note">
-            Scope: {summary.scope}. Source: ClinicalTrials.gov, refreshed {summary.refreshed}.
-          </p>
-        </section>
-      )}
+              </thead>
+              <tbody>
+                {rows.map((r) => (
+                  <tr key={r.key}>
+                    <th scope="row">{r.label}</th>
+                    <td className="num">{r.pct.toFixed(1)}%</td>
+                    <td className="num ci">
+                      {r.ci95[0].toFixed(1)}–{r.ci95[1].toFixed(1)}%
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            {condition.note && <p className="note condition-note">{condition.note}</p>}
+            <p className="note">
+              Scope: {summary.scope}. Source: ClinicalTrials.gov, refreshed {summary.refreshed}.
+            </p>
+          </>
+        )}
+      </section>
     </main>
   )
 }
