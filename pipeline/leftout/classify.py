@@ -40,14 +40,23 @@ PATTERNS: dict[str, list[re.Pattern]] = {
     "kidney": [
         re.compile(r"\beGFR\b|\bGFR\b|\bCrCl\b|\bCLcr\b|\bCrCL\b"),  # case-sensitive: never match EGFR (the gene)
         re.compile(r"creatinine|glomerular|dialysis|"
-                   r"(renal|kidney)\s+(function|insufficiency|impairment|failure|disease|dysfunction)", I),
-        re.compile(r"adequate\s+(?:\w+[\s,]+){0,6}?(organ|end[- ]organ|renal|kidney)\s+function", I),
+                   r"(renal|kidney)\s+(?:(?:and|or|/|,)\s*(?:hepatic|liver)\s+)?"  # "kidney and liver dysfunction"
+                   r"(function|insufficiency|impairment|failure|disease|dysfunction)", I),
+        # Generic "adequate organ function" names no organ: it counts only when the
+        # item itself names the kidney, e.g. "adequate organ function (renal/hepatic)".
+        re.compile(r"adequate\s+(?:\w+[\s,]+){0,6}?(renal|kidney)\s+function", I),
+        re.compile(r"organ\s+function[^.;]{0,60}?\b(renal|kidney)\b", I),
+        # Proteinuria criteria. Untested for false flags: every trial in the
+        # lung-cancer sample that mentions urine protein is labelled kidney = 1.
+        re.compile(r"proteinuria|albuminuria|urine\s+protein|urinary\s+protein|\bUPCR\b|\bUACR\b", I),
     ],
     "liver": [
         re.compile(r"bilirubin|transaminase|aminotransferase|\bSGOT\b|\bSGPT\b|cirrhosis|child[- ]pugh|"
-                   r"(hepatic|liver)\s+(function|impairment|insufficiency|failure|dysfunction|disease)", I),
+                   r"(hepatic|liver)\s+(?:(?:and|or|/|,)\s*(?:renal|kidney)\s+)?"  # "liver and kidney dysfunction"
+                   r"(function|impairment|insufficiency|failure|dysfunction|disease)", I),
         re.compile(r"\b(AST|ALT)\b"),
-        re.compile(r"adequate\s+(?:\w+[\s,]+){0,6}?(organ|end[- ]organ|hepatic|liver)\s+function", I),
+        re.compile(r"adequate\s+(?:\w+[\s,]+){0,6}?(hepatic|liver)\s+function", I),
+        re.compile(r"organ\s+function[^.;]{0,60}?\b(hepatic|liver)\b", I),
     ],
     "hiv": [re.compile(r"\bHIV\b|human immunodeficiency virus", I), re.compile(r"\bAIDS\b")],
     "hepatitis": [re.compile(r"hepatitis\s*(B|C)\b|\bHBV\b|\bHCV\b|HBsAg|\bHBcAb|viral hepatitis", I)],
@@ -63,10 +72,11 @@ PATTERNS: dict[str, list[re.Pattern]] = {
     ],
     "brain_mets": [
         re.compile(r"(brain|CNS|central nervous system|cerebral|intracranial|leptomeningeal)\s+"
+                   r"(?:\(CNS\)\s+)?"  # "central nervous system (CNS) metastases"
                    r"(metasta|involvement|lesion|disease|mets\b|carcinomatosis)", I),
-        re.compile(r"metasta\w*\s+(to|in|of)\s+the\s+(brain|central nervous system|CNS)", I),
+        re.compile(r"metasta\w*\s+(to|in|of)\s+(?:the\s+)?(brain|central nervous system|CNS)", I),
     ],
-    "performance": [re.compile(r"\bECOG\b|eastern cooperative|karnofsky|\bKPS\b|performance status|\bWHO PS\b", I)],
+    "performance": [re.compile(r"\bECOG\b|\bECGO\b|eastern cooperative|karnofsky|\bKPS\b|performance status|\bWHO PS\b", I)],
     "weight": [re.compile(r"\bBMI\b|body mass index|body weight|\bweigh(s|t|ing)?\b\s*(of\s*)?(>|<|≥|≤|more|less|over|under|at least)", I)],
     "psychiatric": [re.compile(r"psychiatric|mental (illness|disorder|health (condition|disorder))|"
                                r"schizophreni|bipolar|psychos[ie]s|psychotic|suicid", I)],
@@ -95,11 +105,12 @@ RENAL_NUM = re.compile(r"(\d+(?:\.\d+)?)\s*(?:mL|ml)\s*/\s*min", I)
 LAB_NUM = re.compile(r"\d+(?:\.\d+)?\s*(?:mg/dL|mg/dl|µmol/L|umol/L|μmol/L|mmol/L)", I)
 CLEARANCE = re.compile(r"(?i:creatinine clearance|glomerular)|\bCrCl\b|\bCLcr\b|\bCrCL\b|\beGFR\b|\bGFR\b")
 
-ECOG_RANGE = re.compile(r"(?:ECOG|performance status|\bPS\b)[^.;]{0,40}?\b([0-4])\s*(?:-|–|to|or|and|,)\s*([0-4])(?:\s*,?\s*(?:or|and)?\s*([0-4])\b)?", I)
-ECOG_LE = re.compile(r"(?:ECOG|performance status|\bPS\b)[^.;]{0,30}?(?:≤|<=|=<|less than or equal to|of at most)\s*([0-4])", I)
-ECOG_LT = re.compile(r"(?:ECOG|performance status|\bPS\b)[^.;]{0,30}?(?:<|less than)\s*([0-4])", I)
-ECOG_GE = re.compile(r"(?:ECOG|performance status|\bPS\b)[^.;]{0,30}?(?:≥|>=|=>|greater than or equal to|of at least)\s*([0-4])", I)
-ECOG_GT = re.compile(r"(?:ECOG|performance status|\bPS\b)[^.;]{0,30}?(?:>|greater than)\s*([0-4])", I)
+_PS = r"(?:ECOG|ECGO|performance status|\bPS\b)"  # ECGO: common transposition in registry text
+ECOG_RANGE = re.compile(_PS + r"[^.;]{0,40}?\b([0-4])\s*(?:-|–|to|or|and|,)\s*([0-4])(?:\s*,?\s*(?:or|and)?\s*([0-4])\b)?", I)
+ECOG_LE = re.compile(_PS + r"[^.;]{0,30}?(?:≤|<=|=<|less than or equal to|of at most)\s*([0-4])", I)
+ECOG_LT = re.compile(_PS + r"[^.;]{0,30}?(?:<|less than)\s*([0-4])", I)
+ECOG_GE = re.compile(_PS + r"[^.;]{0,30}?(?:≥|>=|=>|greater than or equal to|of at least)\s*([0-4])", I)
+ECOG_GT = re.compile(_PS + r"[^.;]{0,30}?(?:>|greater than)\s*([0-4])", I)
 KPS_GE = re.compile(r"(?:karnofsky|\bKPS\b)[^.;]{0,30}?(?:≥|>=|of at least|greater than or equal to)\s*(\d{2,3})", I)
 
 AGE_TEXT_UPPER = re.compile(r"\b(?:age|aged)\s*(?:>|≥|>=|over|older than|above)\s*(\d{2})|"

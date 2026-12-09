@@ -1,0 +1,3 @@
+# Store CSVs byte-for-byte: rows end in CRLF but multi-line criteria cells
+# contain bare LF, so line-ending conversion would alter cell text.
+*.csv -text
