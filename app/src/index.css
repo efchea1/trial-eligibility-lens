@@ -105,6 +105,35 @@ tbody th {
   color: #555;
 }
 
+.accuracy {
+  margin-top: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  padding: 0.75rem 1rem;
+}
+
+.accuracy summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.accuracy > p {
+  font-size: 0.9375rem;
+}
+
+.accuracy table {
+  font-size: 0.9375rem;
+}
+
+.accuracy ul.note {
+  padding-left: 1.25rem;
+}
+
+.accuracy li + li {
+  margin-top: 0.25rem;
+}
+
 .nowrap {
   white-space: nowrap;
 }

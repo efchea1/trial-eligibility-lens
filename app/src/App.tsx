@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Accuracy, type AccuracyInfo } from './Accuracy'
 
 type Estimate = { k: number; n: number; pct: number; ci95: [number, number] }
 
@@ -17,7 +18,7 @@ type Condition = {
   hidden: string[]
   note?: string
   /** Set when the classifier has been checked against hand labels for this condition. */
-  validation?: { headline: string; detail: string }
+  validation?: { headline: string; detail: string; accuracy: AccuracyInfo }
 }
 
 /** Rows that only make sense for cancer trials. */
@@ -31,7 +32,16 @@ const CONDITIONS: Condition[] = [
     validation: {
       headline: 'checked against 60 hand-labelled lung cancer trials',
       detail:
-        'On 30 trials not used for tuning, it mostly missed exclusions rather than inventing them, so these figures are more likely slightly too low than too high.',
+        'On 30 trials not used for tuning, it mostly missed exclusions rather than inventing them, so these figures are more likely slightly too low than too high. See “How accurate is this?” below the table.',
+      accuracy: {
+        file: '/data/validation/lung-cancer.json',
+        notes: [
+          '30 trials is a small sample, so every range is wide. Body weight (2 trials) is barely measured, and language (no trials) is not measured.',
+          'Known weakness: trials that enrol people with brain metastases can be flagged as excluding them.',
+          '7 of the 30 trials were not standard lung cancer treatment trials (multi-tumour, neuroendocrine, imaging and blood-clot trials); the ClinicalTrials.gov search returns some of these, and they are counted in the figures above.',
+        ],
+        more: 'https://github.com/efchea1/trial-eligibility-lens#6-validation',
+      },
     },
   },
   { slug: 'heart-failure', name: 'Heart failure', hidden: ONCOLOGY_ONLY },
@@ -160,6 +170,13 @@ function App() {
               </tbody>
             </table>
             {condition.note && <p className="note condition-note">{condition.note}</p>}
+            {condition.validation && (
+              <Accuracy
+                key={condition.slug}
+                info={condition.validation.accuracy}
+                order={rows.map((r) => r.key)}
+              />
+            )}
             <p className="note">
               Scope: {summary.scope}. Source: ClinicalTrials.gov, refreshed{' '}
               <span className="nowrap">{summary.refreshed}</span>.

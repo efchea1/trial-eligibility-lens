@@ -72,7 +72,7 @@ them all.
    (the organ is named but no threshold is given, such as "adequate renal
    function"). A generic "adequate organ function" that names no organ is not
    counted as a kidney or liver exclusion. Every result keeps the exact
-   criterion text as evidence. Covered by unit tests (52 across the
+   criterion text as evidence. Covered by unit tests (60 across the
    pipeline, including the refresh check).
 4. **Summaries** (`pipeline/leftout/summarize.py`): share of trials with each
    exclusion, with Wilson 95% confidence intervals, by phase, sponsor type,
