@@ -6,15 +6,20 @@
 
 Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hackathon · Apache 2.0
 
-> **Status (December 8, 2026):** the data pipeline works and has been run on
+> **Status (December 9, 2026):** the data pipeline works and has been run on
 > lung cancer, heart failure, type 2 diabetes, Alzheimer's disease and
 > depression trials. The web app is live on AWS Amplify Hosting at the link
-> above. All numbers are **preliminary**. The classifier has been checked
-> against 60 hand-labelled lung cancer trials in two samples (section 6); the other four
-> conditions have not been validated. **Scheduled data refreshes are
-> switched off until judging ends (February 12, 2027)**, so the live figures
-> match this submission; section 5 will be updated to the latest figures at
-> submission. Weekly refreshes resume after judging.
+> above. For each condition it shows the share of trials that exclude each
+> group; each group opens to show breakdowns by phase, sponsor, start date
+> and recruiting status, and example sentences. All numbers are
+> **preliminary**. The lung cancer classifier has been checked against 60
+> hand-labelled trials in two samples (section 6), and the app's "How
+> accurate is this?" panel shows the scores; the other four conditions have
+> not been validated. A weekly data refresh with safety checks is built, but
+> **scheduled refreshes are switched off until judging ends (February 12,
+> 2027)**, so the live figures match this submission; section 5 will be
+> updated to the latest figures at submission. Weekly refreshes resume after
+> judging.
 
 ---
 
@@ -72,7 +77,7 @@ them all.
    (the organ is named but no threshold is given, such as "adequate renal
    function"). A generic "adequate organ function" that names no organ is not
    counted as a kidney or liver exclusion. Every result keeps the exact
-   criterion text as evidence. Covered by unit tests (64 across the
+   criterion text as evidence. Covered by unit tests (67 across the
    pipeline, including the refresh check).
 4. **Summaries** (`pipeline/leftout/summarize.py`): share of trials with each
    exclusion, with Wilson 95% confidence intervals, by phase, sponsor type,
@@ -391,6 +396,16 @@ the fair estimate. Only the categories that changed are shown.
   NCT03048474), COVID-19 pneumonia in people with cancer (NCT05758571) and a
   paediatric solid-tumour trial (NCT04284774). That makes 11 of 60 across
   both samples.
+
+  Outside the samples, the search also returns clearly off-topic trials,
+  such as traumatic brain injury (NCT04063215) and bile-duct cancer
+  (NCT07691515, NCT07962617). Tightening the search is planned after
+  judging, since it would change the figures and the v2 check.
+- **Body weight is falsely flagged when a kidney formula mentions body
+  weight,** such as the Cockcroft-Gault creatinine clearance formula
+  (e.g. NCT05989542: "(140 - age[yr]) × body weight (kg) × 1.23 …"). In a
+  rough check, 25 of the 195 lung cancer trials flagged for body weight have
+  only a creatinine or Cockcroft-Gault formula as evidence.
 - The proteinuria pattern for kidney is untested for false flags: every
   trial in either sample that mentions urine protein is labelled kidney = 1.
 - Near-identical criteria from the same sponsor repeat across trials, so

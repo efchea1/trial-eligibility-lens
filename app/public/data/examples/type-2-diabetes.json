@@ -7,27 +7,27 @@
    {
     "nct_id": "NCT05594563",
     "title": "TArgeting Type 1 Diabetes Using POLyamines (TADPOL)",
-    "sentence": "maximumAge: 40 Years"
+    "sentence": "Maximum age (registry field): 40 years"
    },
    {
     "nct_id": "NCT02346669",
     "title": "Fecal Microbiota Transplantation for Diabetes Mellitus Type II in Obese Patients",
-    "sentence": "maximumAge: 65 Years"
+    "sentence": "Maximum age (registry field): 65 years"
    },
    {
     "nct_id": "NCT07929350",
     "title": "Fuling Yunhua Granules and Dihuang Baoyuan Granules in Adults With Type 2 Diabetes and Inadequate Glycemic Control on Metformin Therapy",
-    "sentence": "maximumAge: 70 Years"
+    "sentence": "Maximum age (registry field): 70 years"
    },
    {
     "nct_id": "NCT03130426",
     "title": "Remission Evaluation of a Metabolic Intervention for Type 2 Diabetes With IGlarLixi",
-    "sentence": "maximumAge: 80 Years"
+    "sentence": "Maximum age (registry field): 80 years"
    },
    {
     "nct_id": "NCT05998525",
     "title": "Dapagliflozin Effects on Coronary Calcium and Epicardial Fat Assessed by Cardiotomography",
-    "sentence": "maximumAge: 75 Years"
+    "sentence": "Maximum age (registry field): 75 years"
    }
   ],
   "kidney": [
@@ -88,7 +88,7 @@
    {
     "nct_id": "NCT06900075",
     "title": "Efficacy and Safety of Efsubaglutide Alfa Injection 3 Mg Q2W in T2D Patients",
-    "sentence": "Presence of the following serological abnormalities at screening: a. Positive HIV antibody; b. Positive hepatitis C antibody (HCV-Ab); c. Positive syphilis-specific antibody; d. Positive hepatitis B surface antigen (HBsAg) and/or hepatitis B core antibody (HBcAb); if either test is positive, HBV-DNA quantification must be performed, and subjects with results ≥ the lower limit of detection are exc…"
+    "sentence": "Presence of the following serological abnormalities at screening: a. Positive HIV antibody; b. Positive hepatitis C antibody (HCV-Ab); c. Positive syphilis-specific antibody; d. Positive hepatitis B surface antigen (HBsAg) and/or hepatitis B core antibody (HBcAb); if either test is positive, HBV-DNA quantification must be performed, and subjects with results ≥ the lower limit of detection are…"
    },
    {
     "nct_id": "NCT02064881",
@@ -125,7 +125,7 @@
    {
     "nct_id": "NCT07046273",
     "title": "Phase III Clinical Study on the Efficacy and Safety of Semaglutide and Ozempic® in Patients With Type 2 Diabetes",
-    "sentence": "Liver function impairment: ALT or AST ≥ 5 times the upper limit of normal, or total bilirubin ≥ 2 times the upper limit of normal; Renal function impairment: glomerular filtration rate (eGFR, CKD-EPI formula) < 45mL/min/1.73m2; Fasting triglyceride (TG) ≥ 5.7mmol/L after stable medication; Calcitonin ≥ 50ng/L; Hemoglobin ≤ 100g/L; Thyrotropin (TSH) > 6mIU/L after stable medication; Blood amylase…"
+    "sentence": "…triglyceride (TG) ≥ 5.7mmol/L after stable medication; Calcitonin ≥ 50ng/L; Hemoglobin ≤ 100g/L; Thyrotropin (TSH) > 6mIU/L after stable medication; Blood amylase or lipase ≥ 3 times the upper limit of normal; Hepatitis C virus antibody, human immunodeficiency virus antibody, syphilis serological test results are positive, hepatitis B virus surface antigen is positive and HBV-DNA is positive."
    },
    {
     "nct_id": "NCT04227769",
@@ -189,7 +189,7 @@
    {
     "nct_id": "NCT04854512",
     "title": "Investigational Study of Delayed Release Metformin",
-    "sentence": "History or presence of inflammatory bowel disease or other severe gastrointestinal disease, particularly those that may impact gastric emptying, such as gastroparesis and pyloric stenosis ii. Prior or expected surgical gastrointestinal procedure that may impact the gut hormonal response to study medication such as gastric bypass surgery or gastric banding surgery iii. Active diagnosis of pancreat…"
+    "sentence": "…angina pectoris, or coronary arterial bypass graft or angioplasty within 3 months prior to Visit 1A (screening) e. Central nervous system diseases such as epilepsy f. Psychiatric or neurological disorders that in the Investigator's opinion would cause the patient to be noncompliant with study procedures g. Organ transplantation h. Chronic or acute infection requiring systemic antibiotic…"
    }
   ],
   "performance": [
@@ -341,7 +341,7 @@
    {
     "nct_id": "NCT05098327",
     "title": "Pioglitazone and Insulin Resistance in ADT",
-    "sentence": "5. Hemoglobin > 11 g/dL, Creatinine < 1.5x ULN and liver function tests < 2x ULN 6. Participant must be able to read, write, and understand the English language and be able to provide written consent 7. Participant must understand the investigational nature of this study and sign an Independent Ethics Committee/Institutional Review Board approved written informed consent form prior to receiving a…"
+    "sentence": "5. Hemoglobin > 11 g/dL, Creatinine < 1.5x ULN and liver function tests < 2x ULN 6. Participant must be able to read, write, and understand the English language and be able to provide written consent 7. Participant must understand the investigational nature of this study and sign an Independent Ethics Committee/Institutional Review Board approved written informed consent form prior to receiving…"
    },
    {
     "nct_id": "NCT04007107",

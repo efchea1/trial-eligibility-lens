@@ -7,27 +7,27 @@
    {
     "nct_id": "NCT04333004",
     "title": "Analysis of Gut Microbiota in Patients With Brain Metastasis of Non-small Cell Lung Cancer Treated by Pembrolizumab Combined With Chemotherapy",
-    "sentence": "maximumAge: 70 Years"
+    "sentence": "Maximum age (registry field): 70 years"
    },
    {
     "nct_id": "NCT04032847",
     "title": "ATL001 in Patients With Advanced Unresectable or Metastatic NSCLC",
-    "sentence": "maximumAge: 75 Years"
+    "sentence": "Maximum age (registry field): 75 years"
    },
    {
     "nct_id": "NCT06437509",
     "title": "A Study of BL-B01D1+PD-1 Monoclonal Antibody in Patients With Extensive-stage Small Cell Lung Cancer",
-    "sentence": "maximumAge: 75 Years"
+    "sentence": "Maximum age (registry field): 75 years"
    },
    {
     "nct_id": "NCT07261098",
     "title": "The Efficacy and Safety of ARNI on the Outcome of Advanced Lung Cancer With Concurrent Hypertension",
-    "sentence": "maximumAge: 80 Years"
+    "sentence": "Maximum age (registry field): 80 years"
    },
    {
     "nct_id": "NCT04997382",
     "title": "Chemotherapy Combined with ICIs in First-line Alectinib Failed Patients with ALK-rearranged NSCLC",
-    "sentence": "maximumAge: 75 Years"
+    "sentence": "Maximum age (registry field): 75 years"
    }
   ],
   "kidney": [
@@ -61,7 +61,7 @@
    {
     "nct_id": "NCT06714708",
     "title": "Low Dose Radiotherapy Combined With Sintilimab and Chemotherapy as Neoadjuvant Therapy for Stage II-III NSCLC",
-    "sentence": "12. Possess sufficient organ and bone marrow function, with laboratory test values meeting the following requirements within 7 days prior to enrollment (no blood components, cell growth factors, albumin, or other intravenous or subcutaneous drugs for correcting hematological or liver and kidney dysfunction are allowed within 14 days prior to obtaining laboratory tests), as follows: Hematological…"
+    "sentence": "…prior to enrollment (no blood components, cell growth factors, albumin, or other intravenous or subcutaneous drugs for correcting hematological or liver and kidney dysfunction are allowed within 14 days prior to obtaining laboratory tests), as follows: Hematological function is sufficient, defined as absolute neutrophil count ≥ 1.5 × 109/L, platelet count ≥ 100 × 109/L, hemoglobin ≥ 100g/L;"
    },
    {
     "nct_id": "NCT03496766",
@@ -152,7 +152,7 @@
    {
     "nct_id": "NCT05588388",
     "title": "Study of Bevacizumab in Combination With Chemoimmunotherapy and Atezolizumab in Patients With Extensive Stage Small Cell Lung Cancer and Liver Metastases",
-    "sentence": "History of malignancy other than SCLC within 3 years prior to screening, with the exception of malignancies with a negligible risk of metastasis or death (e.g., 5-year OS rate greater-than 90%), such as adequately treated carcinoma in situ of the cervix, non-melanoma skin carcinoma, localized prostate cancer, ductal carcinoma in situ, or Stage I uterine cancer treated surgically with curative int…"
+    "sentence": "History of malignancy other than SCLC within 3 years prior to screening, with the exception of malignancies with a negligible risk of metastasis or death (e.g., 5-year OS rate greater-than 90%), such as adequately treated carcinoma in situ of the cervix, non-melanoma skin carcinoma, localized prostate cancer, ductal carcinoma in situ, or Stage I uterine cancer treated surgically with curative…"
    },
    {
     "nct_id": "NCT07153770",
@@ -174,7 +174,7 @@
    {
     "nct_id": "NCT03406715",
     "title": "Combination Immunotherapy-Ipilimumab-Nivolumab-Dendritic Cell p53 Vac - Patients With Small Cell Lung Cancer (SCLC)",
-    "sentence": "Has known active central nervous system (CNS) metastases and/or carcinomatous meningitis. Patients with previously treated brain metastases may participate provided they are stable (without evidence of progression by imaging for at least 2 weeks prior to the first dose of trial treatment and any neurologic symptoms have returned to baseline), have no evidence of new or enlarging brain metastases,…"
+    "sentence": "Has known active central nervous system (CNS) metastases and/or carcinomatous meningitis. Patients with previously treated brain metastases may participate provided they are stable (without evidence of progression by imaging for at least 2 weeks prior to the first dose of trial treatment and any neurologic symptoms have returned to baseline), have no evidence of new or enlarging brain…"
    },
    {
     "nct_id": "NCT07442565",
@@ -255,7 +255,7 @@
    {
     "nct_id": "NCT04802174",
     "title": "Lurbinectedin With Berzosertib, an ATR Kinase Inhibitor in Small Cell Cancers and High-Grade Neuroendocrine Cancers",
-    "sentence": "Evidence of severe or uncontrolled systemic disease, or any concurrent condition, which could compromise participation in the study, including, but not limited to, active or uncontrolled infection, immune deficiencies, Hepatitis B, Hepatitis C, uncontrolled diabetes, uncontrolled hypertension, symptomatic congestive heart failure, unstable angina pectoris, myocardial infarction within the past 6…"
+    "sentence": "…immune deficiencies, Hepatitis B, Hepatitis C, uncontrolled diabetes, uncontrolled hypertension, symptomatic congestive heart failure, unstable angina pectoris, myocardial infarction within the past 6 months, uncontrolled cardiac arrhythmia, stroke/cerebrovascular accident within the past 6 months, or psychiatric illness/social situations which would jeopardize compliance with the protocol."
    },
    {
     "nct_id": "NCT03684967",
@@ -270,7 +270,7 @@
    {
     "nct_id": "NCT05034133",
     "title": "Durvalumab With Chemotherapy Followed by Sequential Radiotherapy for Limited Stage Small Cell Lung Cancer",
-    "sentence": "Uncontrolled illness, including but not limited to, ongoing or active infection, symptomatic congestive heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, interstitial lung disease, serious chronic gastrointestinal conditions associated with diarrhea, or psychiatric illness/social situations that would limit compliance with study requirement, substantially inc…"
+    "sentence": "…heart failure, uncontrolled hypertension, unstable angina pectoris, cardiac arrhythmia, interstitial lung disease, serious chronic gastrointestinal conditions associated with diarrhea, or psychiatric illness/social situations that would limit compliance with study requirement, substantially increase risk of incurring AEs or compromise the ability of the patient to give written informed consent"
    }
   ],
   "substance": [
@@ -297,14 +297,14 @@
    {
     "nct_id": "NCT03439215",
     "title": "PF-06463922 for Crizotinib Pretreated ROS1 Positive Non-small-cell Lung Cancer",
-    "sentence": "1. No ROS1 rearrangement 2. No previous therapy with crizotinib; 3. No evidence of crizotinib failure; 4. No post-crizotinib tumor tissue available; 5. Absence of any measurable lesions; 6. No previous chemotherapy; 7. Concomitant radiotherapy or chemotherapy; 8. Symptomatic brain metastases; 9. Diagnosis of any other malignancy during the last 5 years, except for in situ carcinoma of cervix uter…"
+    "sentence": "…of the skin; 10. Predisposing factors for acute pancreatitis (e.g., uncontrolled hyperglycaemia, current gallstone disease, alcoholism); 11. History of extensive disseminated/bilateral or known presence of Grade 3 or 4 interstitial fibrosis or interstitial lung disease including a history of pneumonitis, hypersensitivity pneumonitis, interstitial pneumonia, interstitial lung disease,…"
    }
   ],
   "pregnancy": [
    {
     "nct_id": "NCT04124731",
     "title": "Combination Therapy of Sintilimab and Anlotinib as a First-line Treatment in Advanced NSCLC (SUNRISE)",
-    "sentence": "12. Adequate hematologic and organ function defined by the following laboratory results obtained within 14 days prior to randomization: 13. For female patients of childbearing age, a urine or serum pregnancy test should be administered within 3 days prior to the first study drug administration (day 1 of cycle 1) and results should be negative. If a urine pregnancy test does not confirm a negative…"
+    "sentence": "…laboratory results obtained within 14 days prior to randomization: 13. For female patients of childbearing age, a urine or serum pregnancy test should be administered within 3 days prior to the first study drug administration (day 1 of cycle 1) and results should be negative. If a urine pregnancy test does not confirm a negative result, a blood pregnancy test is required. Non-childbearing…"
    },
    {
     "nct_id": "NCT04836728",

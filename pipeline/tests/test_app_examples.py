@@ -32,12 +32,37 @@ def test_pick_returns_all_when_fewer_than_n():
     assert len(mae.pick(rows, 5, 1, 400)["weight"]) == 3
 
 
-def test_cut_shortens_long_sentences_and_tidies_spaces():
-    assert mae.cut("a  b\n c", 400) == "a b c"
-    assert mae.cut(r"GFR \> 30 mL/min, age \[yr\], \< 1g, 1\. x", 400) == "GFR > 30 mL/min, age [yr], < 1g, 1. x"
-    long = "word " * 200
-    out = mae.cut(long, 50)
-    assert len(out) <= 50 and out.endswith("…")
+def test_tidy_removes_registry_escapes_and_extra_spaces():
+    assert mae.tidy("a  b\n c") == "a b c"
+    assert mae.tidy(r"GFR \> 30 mL/min, age \[yr\], \< 1g, 1\. x") == "GFR > 30 mL/min, age [yr], < 1g, 1. x"
+
+
+def test_long_evidence_is_cut_round_the_match_with_marks_at_cut_ends():
+    filler = "lorem ipsum dolor " * 30
+    text = filler + "History of schizophrenia or bipolar disorder." + " " + filler
+    out = mae.show("psychiatric", text, 200)
+    assert len(out) <= 200
+    assert out.startswith("…") and out.endswith("…")
+    assert "schizophrenia" in out and mae.find_match("psychiatric", out)
+    # match near the end: only the start is cut
+    end = mae.show("substance", filler + "Active alcohol abuse.", 120)
+    assert end.startswith("…") and not end.endswith("…") and "alcohol abuse" in end
+    # short evidence is shown whole
+    assert mae.show("hiv", "Known HIV infection.", 400) == "Known HIV infection."
+
+
+def test_window_cuts_at_spaces():
+    text = " ".join(f"w{i}" for i in range(100)) + " TARGET " + " ".join(f"v{i}" for i in range(100))
+    s = text.index("TARGET")
+    out = mae.window(text, s, s + 6, 60)
+    words = out.strip("…").split()
+    assert "TARGET" in words and all(w in text.split() for w in words)
+
+
+def test_registry_max_age_is_shown_in_words():
+    assert mae.show("age_upper", "maximumAge: 70 Years", 400) == "Maximum age (registry field): 70 years"
+    # an age rule from the criteria text is shown as text
+    assert mae.show("age_upper", "Age > 75 years.", 400) == "Age > 75 years."
 
 
 def test_app_example_files_are_complete_and_match_the_trials_data():
@@ -50,6 +75,11 @@ def test_app_example_files_are_complete_and_match_the_trials_data():
             for ex in exs:
                 r = trials[ex["nct_id"]]
                 assert r["has_sections"] and r["findings"][c]["present"], (slug, c, ex["nct_id"])
-                source = " ".join(mae.unescape(r["findings"][c]["evidence"][0]).split())
-                assert ex["sentence"].rstrip("…") in source
-                assert "\\" not in ex["sentence"] or "\\" in source
+                source = mae.tidy(r["findings"][c]["evidence"][0])
+                s = ex["sentence"]
+                if c == "age_upper" and source.startswith("maximumAge:"):
+                    assert s.startswith("Maximum age (registry field): "), (slug, ex["nct_id"])
+                    continue
+                assert s.strip("…") in source, (slug, c, ex["nct_id"])
+                # the reason for the flag is always visible
+                assert mae.find_match(c, s), (slug, c, ex["nct_id"], s)

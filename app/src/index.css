@@ -203,6 +203,11 @@ table.mini thead th {
   border-bottom: 1px solid #ccd;
 }
 
+.breakdown-note {
+  margin: 0.6rem 0 0;
+  font-size: 0.8125rem;
+}
+
 .examples h3 {
   font-size: 0.9375rem;
   margin: 1rem 0 0;

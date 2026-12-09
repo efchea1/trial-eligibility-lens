@@ -39,35 +39,42 @@ const ci = (e: Estimate) => `${e.ci95[0].toFixed(1)}–${e.ci95[1].toFixed(1)}%`
 
 function Breakdowns({ cat }: { cat: Category }) {
   return (
-    <div className="breakdowns">
-      {BREAKDOWNS.map(({ key, title, names }) => {
-        const groups = cat[key] as Record<string, Estimate> | undefined
-        if (!groups) return null
-        return (
-          <table key={key} className="mini">
-            <caption>{title}</caption>
-            <thead>
-              <tr>
-                <th scope="col">Group</th>
-                <th scope="col" className="num">Share</th>
-                <th scope="col" className="num">95% CI</th>
-                <th scope="col" className="num">Trials</th>
-              </tr>
-            </thead>
-            <tbody>
-              {Object.entries(groups).map(([g, e]) => (
-                <tr key={g}>
-                  <th scope="row">{names?.[g] ?? g}</th>
-                  <td className="num">{e.pct === null ? '–' : `${e.pct.toFixed(1)}%`}</td>
-                  <td className="num ci">{e.n ? ci(e) : '–'}</td>
-                  <td className="num ci">{e.n.toLocaleString()}</td>
+    <>
+      <div className="breakdowns">
+        {BREAKDOWNS.map(({ key, title, names }) => {
+          const groups = cat[key] as Record<string, Estimate> | undefined
+          if (!groups) return null
+          return (
+            <table key={key} className="mini">
+              <caption>{title}</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Group</th>
+                  <th scope="col" className="num">Share</th>
+                  <th scope="col" className="num">95% CI</th>
+                  <th scope="col" className="num">Trials</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        )
-      })}
-    </div>
+              </thead>
+              <tbody>
+                {Object.entries(groups).map(([g, e]) => (
+                  <tr key={g}>
+                    <th scope="row">{names?.[g] ?? g}</th>
+                    <td className="num">{e.pct === null ? '–' : `${e.pct.toFixed(1)}%`}</td>
+                    <td className="num ci">{e.n ? ci(e) : '–'}</td>
+                    <td className="num ci">{e.n.toLocaleString()}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )
+        })}
+      </div>
+      <p className="note breakdown-note">
+        Differences can reflect how criteria are written on ClinicalTrials.gov, not only who is
+        excluded. For example, “adequate organ function” that names no organ is not counted as a
+        kidney or liver exclusion.
+      </p>
+    </>
   )
 }
 

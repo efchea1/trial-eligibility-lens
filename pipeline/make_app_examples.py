@@ -19,10 +19,12 @@ import random
 import re
 from pathlib import Path
 
-from leftout.classify import CATEGORIES
+from leftout.classify import AGE_TEXT_UPPER, CATEGORIES, PATTERNS
 
 ROOT = Path(__file__).resolve().parent.parent
 SLUGS = ["lung-cancer", "heart-failure", "type-2-diabetes", "alzheimers", "depression"]
+# The classifier records the registry's structured maximum age as "maximumAge: 70 Years".
+MAX_AGE_FIELD = re.compile(r"^maximumAge:\s*(.+)$")
 
 
 def unescape(text: str) -> str:
@@ -30,9 +32,41 @@ def unescape(text: str) -> str:
     return re.sub(r"\\([\\`*_{}\[\]()#+\-.!<>|~^=])", r"\1", text)
 
 
-def cut(text: str, max_chars: int) -> str:
-    text = " ".join(unescape(text).split())
-    return text if len(text) <= max_chars else text[: max_chars - 1].rstrip() + "…"
+def tidy(text: str) -> str:
+    return " ".join(unescape(text).split())
+
+
+def find_match(cat: str, text: str) -> re.Match | None:
+    """The earliest place in text where the classifier's own patterns for cat match."""
+    pats = [AGE_TEXT_UPPER] if cat == "age_upper" else PATTERNS[cat]
+    hits = [m for p in pats if (m := p.search(text))]
+    return min(hits, key=lambda m: m.start()) if hits else None
+
+
+def window(text: str, start: int, end: int, max_chars: int) -> str:
+    """At most max_chars of text that include text[start:end], cut at spaces, with … at cut ends."""
+    if len(text) <= max_chars:
+        return text
+    room = max_chars - 2 - (end - start)          # 2: room for the "…" marks
+    lo = max(0, start - max(room, 0) // 3)          # keep about a third of the room before the match
+    hi = min(len(text), lo + max_chars - 2)
+    lo = max(0, min(lo, hi - (max_chars - 2)))
+    if lo > 0 and " " in text[lo:start]:
+        lo = text.index(" ", lo) + 1
+    if hi < len(text) and " " in text[end:hi]:
+        hi = text.rindex(" ", end, hi)
+    return ("…" if lo > 0 else "") + text[lo:hi].strip() + ("…" if hi < len(text) else "")
+
+
+def show(cat: str, evidence: str, max_chars: int) -> str:
+    """The evidence as shown in the app: the registry age field in words, or a window round the match."""
+    text = tidy(evidence)
+    m = MAX_AGE_FIELD.match(text)
+    if cat == "age_upper" and m:
+        return f"Maximum age (registry field): {m.group(1).lower()}"
+    hit = find_match(cat, text)
+    start, end = (hit.start(), hit.end()) if hit else (0, 0)
+    return window(text, start, end, max_chars)
 
 
 def pick(rows: list[dict], n: int, seed: int, max_chars: int) -> dict[str, list[dict]]:
@@ -43,7 +77,7 @@ def pick(rows: list[dict], n: int, seed: int, max_chars: int) -> dict[str, list[
         pool = [r for r in rows if r["has_sections"] and r["findings"][c]["present"] and r["findings"][c]["evidence"]]
         chosen = rng.sample(pool, min(n, len(pool)))
         out[c] = [{"nct_id": r["nct_id"], "title": r.get("title") or "",
-                   "sentence": cut(r["findings"][c]["evidence"][0], max_chars)} for r in chosen]
+                   "sentence": show(c, r["findings"][c]["evidence"][0], max_chars)} for r in chosen]
     return out
 
 
