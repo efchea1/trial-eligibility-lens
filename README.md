@@ -1,59 +1,163 @@
-# trial-eligibility-lens
+# LeftOut
 
-**LeftOut: see who clinical trials shut out, and whether you are one of them.**
-Built for the AWS Amplify Your Ideas hackathon.
+**See who clinical trials shut out, and whether you are one of them.**
 
-LeftOut reads the eligibility criteria of registered clinical trials, detects
-which common groups each trial excludes (older adults, people with kidney or
-liver disease, HIV, a past cancer, brain metastases and more), and shows how
-often each exclusion happens. A checker then tells a person which trials no
-checked rule excludes them from.
+Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hackathon · Apache 2.0
 
-> Status: early build. The data pipeline below works; the web app (AWS Amplify)
-> is not built yet. Numbers are **not yet validated** against hand labels.
+> **Status (December 8, 2026):** the data pipeline works and has been run on
+> lung cancer trials. The web app on AWS Amplify is not built yet. All numbers
+> below are **preliminary and not yet validated** against hand labels.
 
-## Data pipeline (`pipeline/`)
+---
 
-Plain Python 3.11+, standard library only (pytest for tests).
+## 1. The problem
+
+Clinical trials decide who gets early access to new treatments, and their
+results decide how drugs are used for everyone afterwards. But trial
+eligibility rules routinely exclude older adults, people with kidney or liver
+disease, people living with HIV and people who have had cancer before, often
+because rules are copied from one trial to the next rather than for safety.
+The patients most likely to take a drug after approval are often the ones
+least likely to have been studied.
+
+The evidence:
+
+- **69%** of 268 randomized phase 3 trials in prostate, breast, lung and
+  colorectal cancer had a kidney-related exclusion, and **63%** of those gave
+  no objective threshold (Delaye et al., *Cancer Medicine* 2023;12:3172).
+- **74%** of 1,194 cardiovascular drug trials (2000–2021) excluded people with
+  chronic kidney disease, rising from 66% to 79%, and **72%** excluded more of
+  them than safety required (Colombijn et al., *JAMA Netw Open* 2024;7:e240427).
+- **84%** of 297 cancer protocols submitted to FDA in 2015 excluded people
+  with known HIV (Jin et al., *J Clin Oncol* 2017;35:3745).
+- FDA's current guidance (*Enhancing Participation in Clinical Trials*,
+  December 2025) says some eligibility criteria have become templates that
+  exclude older adults, people with prior cancers or HIV, and others without
+  strong justification. ASCO and Friends of Cancer Research made the same case
+  for oncology in 2017 (Kim et al., *J Clin Oncol* 2017;35:3737).
+
+In 2018, a lung cancer specialist described a healthy, active retiree with
+newly diagnosed lung cancer who was turned away from every trial his cancer
+centre had, because of an early prostate cancer treated four years earlier
+(Dr. David Gerber, commentary in *STAT*, 2018). LeftOut asks whether that is
+still happening, and for whom.
+
+The data to answer that is public, but it is buried in free text across
+thousands of registry records. Nobody can see the pattern without reading
+them all.
+
+## 2. What I built
+
+1. **Fetcher** (`pipeline/leftout/fetch.py`): pulls trial records from the
+   public ClinicalTrials.gov API v2. Scope: interventional drug or biologic
+   trials, phase 2 or 3, start date 2015 or later.
+2. **Criteria parser** (`pipeline/leftout/criteria.py`): splits each trial's
+   eligibility text into inclusion and exclusion items.
+3. **Exclusion classifier** (`pipeline/leftout/classify.py`): rule-based
+   detection of 13 categories (upper age limit, kidney function, liver
+   function, HIV, hepatitis B or C, prior cancer, brain metastases,
+   performance status, body weight, psychiatric history, substance use,
+   pregnancy, language). It handles inclusion rules that act as exclusions
+   ("creatinine clearance ≥ 60 mL/min", "ECOG 0–1"), allowances ("treated
+   brain metastases are eligible"), exceptions ("unless", "except"), and marks
+   kidney and liver rules as **defined** (a numeric threshold) or **vague**
+   ("adequate organ function"). Every result keeps the exact criterion text as
+   evidence. Covered by 28 unit tests.
+4. **Summaries** (`pipeline/leftout/summarize.py`): share of trials with each
+   exclusion, with Wilson 95% confidence intervals, by phase, sponsor type,
+   start period and recruiting status.
+5. **Validation tools** (`make_validation_sample.py`,
+   `score_validation.py`): draw a random sample for blind hand-labelling,
+   then report precision, recall and F1 per category.
+6. **Web app (planned):** AWS Amplify Gen 2 front end with an exclusion map,
+   a trend view, a trial drill-down that highlights the matched text, and a
+   private in-browser checker ("could I join?"). A scheduled AWS Lambda will
+   refresh the data weekly into Amazon S3.
+
+**How it was built:** I chose the problem, designed the exclusion taxonomy
+from the FDA and ASCO guidance, set the validation approach and reviewed the
+results. The pipeline code was written with Claude (Anthropic); the Amplify
+app will be built with the AWS Agent Toolkit's Amplify skill.
+
+### Run it
 
 ```bash
 cd pipeline
-python run.py --condition "lung cancer" --slug lung-cancer   # fetch + classify + summarize
-python -m pytest -q tests                                     # classifier tests
-python make_validation_sample.py --slug lung-cancer --n 30    # sample for hand-labelling
-python score_validation.py --slug lung-cancer                 # precision / recall after labelling
+python run.py --condition "lung cancer" --slug lung-cancer
+python -m pytest -q tests
+python make_validation_sample.py --slug lung-cancer --n 30
+python score_validation.py --slug lung-cancer
 ```
 
-**Scope:** interventional drug or biologic trials, phase 2 or 3, start date
-2015 or later, from the public ClinicalTrials.gov API v2.
+Python 3.11+, standard library only (pytest for the tests).
 
-**Outputs (`data/`):**
+## 3. Screenshots
 
-| Path | Contents |
+*To be added once the app is live.*
+
+| Image | What to notice |
 |---|---|
-| `raw/{slug}.json.gz` | Raw API records (not committed) |
-| `trials/{slug}.json` | One record per trial: each category's result, whether it is conditional, kidney and liver thresholds defined or vague, and the matched criterion text |
-| `summary/{slug}.json` | Share of trials with each exclusion, with Wilson 95% intervals, by phase, sponsor type, start period and recruiting status |
-| `validation/` | Hand-labelling sample and accuracy results |
+| `docs/img/exclusion-map.png` | *(placeholder)* How often each group is excluded from lung cancer trials |
+| `docs/img/drill-down.png` | *(placeholder)* The exact criterion text behind one trial's classification |
+| `docs/img/checker.png` | *(placeholder)* The checker run on a labelled example profile |
+| `docs/img/architecture.png` | *(placeholder)* The AWS architecture: Amplify, Lambda, S3, CloudFront |
 
-**Categories:** upper age limit, kidney function, liver function, HIV,
-hepatitis B or C, prior or concurrent cancer, brain metastases, performance
-status (ECOG 0–1 only), body weight or BMI, psychiatric history, substance
-use, pregnancy or breastfeeding, language.
+## 4. What broke, and the fix
 
-**How it works:** criteria are split into inclusion and exclusion items.
-A category counts when it appears in an exclusion item, or in an inclusion item
-that restricts entry (for example "creatinine clearance ≥ 60 mL/min" or
-"ECOG 0–1"). Allowances ("patients with treated brain metastases are
-eligible") do not count; exclusions with exceptions ("unless", "except") are
-flagged as conditional. Kidney and liver rules are marked vague when no
-objective threshold is given anywhere in the criteria.
+| Problem | How it showed up | Fix |
+|---|---|---|
+| **"EGFR" read as "eGFR."** EGFR is a lung cancer gene; eGFR is a kidney test. A case-insensitive pattern treated them as the same. | Spot-checking kidney matches turned up criteria about EGFR mutations. The kidney exclusion rate was inflated to 82%. | Made kidney test abbreviations case-sensitive. The rate fell to 67%. Added a test so it cannot come back. |
+| **The fix broke something else.** Making abbreviations case-sensitive also made "Creatinine clearance" (capital C) stop matching. | An existing unit test failed immediately. | Kept only the abbreviations case-sensitive; full phrases stay case-insensitive. |
+| **Prior-cancer rules missed many phrasings**, such as "other previous/current malignancy", "secondary malignancy" and "malignant diseases other than NSCLC". | Listing exclusion lines that mention malignancy in trials the classifier had not flagged. | Widened the patterns and added tests for each phrasing. The rate rose from 51% to 65%. |
+| **Wider patterns created false positives**, such as "prior cancer therapy" or "other investigational agents for the treatment of cancer". | Anticipated while widening the patterns, then checked with negative tests. | Blocked matches followed by words like therapy, treatment or agent, and stopped the pattern from spanning words like "for" and "of". |
+| **"Asymptomatic" matched "symptomatic."** A rule that *allowed* asymptomatic brain metastases was counted as an exclusion. | Reading a sample of brain-metastases matches. | Added word boundaries so allowances are recognised. |
+| **"ECOG 0, 1, or 2" read as "0 or 1."** The comma before "or" was not handled, which would have overstated restrictive performance-status rules. | Spotted while reviewing the parser, before the first full run. | Fixed the list parser and added a test. |
+| **"Creatinine ≤ 1.5 ULN" marked vague** because it lacked an "×". | Reading vague kidney matches. | Accepted thresholds with or without "×", and "UNL" as a variant. |
 
-**Known limitations:** registry criteria are usually shorter than the full
-protocol; rules are pattern-based and miss unusual phrasings; broad
-"investigator judgement" clauses can trigger the psychiatric category.
-Accuracy will be reported per category after hand-labelling.
+Still open: broad "investigator judgement" clauses can trigger the
+psychiatric category, and registry criteria are shorter than full protocols,
+so some exclusions are missed and vagueness may be overstated. Both will be
+measured in the hand-labelled validation.
 
-## Licence
+## 5. What I found (preliminary)
 
-Apache 2.0
+Lung cancer, interventional drug or biologic trials, phase 2 or 3, started
+2015 or later: **3,802 trials** with readable eligibility sections (of 3,926
+fetched), data pulled December 8, 2026. **Not yet validated.**
+
+| Excluded group | Share of trials | 95% CI |
+|---|---|---|
+| Pregnancy or breastfeeding | 74.2% | 72.8–75.6 |
+| Kidney function | 67.4% | 65.9–68.9 |
+| Liver function | 67.2% | 65.7–68.6 |
+| Prior or concurrent cancer | 65.3% | 63.8–66.8 |
+| Performance status (ECOG 0–1 only) | 64.8% | 63.2–66.3 |
+| HIV | 55.7% | 54.1–57.3 |
+| Brain metastases | 53.7% | 52.1–55.3 |
+| Hepatitis B or C | 51.8% | 50.2–53.4 |
+| Psychiatric history | 33.3% | 31.8–34.8 |
+| Upper age limit | 31.0% | 29.6–32.5 |
+| Substance use | 16.1% | 15.0–17.3 |
+| Body weight or BMI | 5.1% | 4.5–5.9 |
+| Language | 0.3% | 0.1–0.5 |
+
+Two details worth noting: about a third of kidney and liver exclusions give
+no objective threshold, and about half of prior-cancer exclusions allow some
+exceptions (usually for skin cancer or cancers treated long ago).
+
+## 6. Note on outputs
+
+Figures from runs before the fixes above (kidney 82%, prior cancer 51%) were
+never committed and should not be cited. Cite only the current
+`data/summary/` files, and only after the validation results are published
+in `data/validation/`.
+
+## Sources
+
+- Delaye M, et al. *Cancer Medicine*. 2023;12:3172–3175. doi:10.1002/cam4.5171
+- Colombijn JMT, et al. *JAMA Network Open*. 2024;7(3):e240427. doi:10.1001/jamanetworkopen.2024.0427
+- Kim ES, et al. *J Clin Oncol*. 2017;35(33):3737–3744
+- Jin S, Pazdur R, Sridhara R. *J Clin Oncol*. 2017;35(33):3745–3752. doi:10.1200/JCO.2017.73.4186
+- US FDA. *Enhancing Participation in Clinical Trials: Eligibility Criteria, Enrollment Practices, and Trial Designs.* Guidance for Industry, Revision 1, December 2025
+- Gerber DE. Clinical trials exclude too many patients. *STAT*, 2018
+- ClinicalTrials.gov API v2
