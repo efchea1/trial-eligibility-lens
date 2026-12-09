@@ -126,28 +126,51 @@ measured in the hand-labelled validation.
 
 ## 5. What I found (preliminary)
 
-Lung cancer, interventional drug or biologic trials, phase 2 or 3, started
-2015 or later: **3,802 trials** with readable eligibility sections (of 3,926
-fetched), data pulled December 8, 2026. **Not yet validated.**
+> **Every figure in this section is preliminary and not yet validated.** The
+> classifier has not yet been checked against hand labels; do not cite these
+> numbers.
 
-| Excluded group | Share of trials | 95% CI |
-|---|---|---|
-| Pregnancy or breastfeeding | 74.2% | 72.8–75.6 |
-| Kidney function | 67.4% | 65.9–68.9 |
-| Liver function | 67.2% | 65.7–68.6 |
-| Prior or concurrent cancer | 65.3% | 63.8–66.8 |
-| Performance status (ECOG 0–1 only) | 64.8% | 63.2–66.3 |
-| HIV | 55.7% | 54.1–57.3 |
-| Brain metastases | 53.7% | 52.1–55.3 |
-| Hepatitis B or C | 51.8% | 50.2–53.4 |
-| Psychiatric history | 33.3% | 31.8–34.8 |
-| Upper age limit | 31.0% | 29.6–32.5 |
-| Substance use | 16.1% | 15.0–17.3 |
-| Body weight or BMI | 5.1% | 4.5–5.9 |
-| Language | 0.3% | 0.1–0.5 |
+Scope for all five conditions: interventional drug or biologic trials, phase
+2 or 3, started 2015 or later, with readable eligibility sections. Data pulled
+from ClinicalTrials.gov on December 8, 2026.
 
-Two details worth noting: about a third of kidney and liver exclusions give
-no objective threshold, and about half of prior-cancer exclusions allow some
+The table lists the three groups each condition's trials exclude most often.
+Full tables for every condition are on the [live app](https://leftout.amplify.app/)
+and in `data/summary/`. Oncology-only groups (brain metastases, performance
+status) are not counted for the non-cancer conditions.
+
+| Condition (trials analysed) | Excluded group | Share of trials | 95% CI | Trials excluding |
+|---|---|---|---|---|
+| **Lung cancer** (3,802 of 3,926 fetched) | Pregnancy or breastfeeding | 74.2% | 72.8–75.6 | 2,822 |
+| | Kidney function | 67.4% | 65.9–68.9 | 2,562 |
+| | Liver function | 67.2% | 65.7–68.6 | 2,554 |
+| **Heart failure** (565 of 577) | Kidney function | 74.3% | 70.6–77.8 | 420 |
+| | Pregnancy or breastfeeding | 61.2% | 57.2–65.2 | 346 |
+| | Liver function | 44.6% | 40.6–48.7 | 252 |
+| **Type 2 diabetes** (1,036 of 1,071) | Body weight or BMI | 63.7% | 60.7–66.6 | 660 |
+| | Kidney function | 61.6% | 58.6–64.5 | 638 |
+| | Pregnancy or breastfeeding | 59.5% | 56.4–62.4 | 616 |
+| **Alzheimer's disease** (543 of 553) | Upper age limit | 72.0% | 68.1–75.6 | 391 |
+| | Psychiatric history ² | 69.4% | 65.4–73.2 | 377 |
+| | Substance use | 44.0% | 39.9–48.2 | 239 |
+| **Depression** (454 of 466) ¹ | Upper age limit | 88.3% | 85.0–91.0 | 401 |
+| | Pregnancy or breastfeeding | 70.9% | 66.6–74.9 | 322 |
+| | Substance use | 59.0% | 54.4–63.5 | 268 |
+
+Caveats:
+
+1. **Psychiatric history is hidden for depression.** In depression trials,
+   psychiatric rules mix two things the classifier cannot yet tell apart:
+   rules that define who the trial is for, and rules that exclude people with
+   other conditions such as bipolar disorder or psychosis. It is left out of
+   the ranking above and of the app.
+2. **The Alzheimer's psychiatric figure (69.4%) has the same problem and is
+   under review.** The classifier cannot yet tell apart psychiatric rules that
+   relate to the disease being studied from rules that exclude people with a
+   separate psychiatric condition.
+
+For lung cancer, about a third of kidney and liver exclusions give no
+objective threshold, and about half of prior-cancer exclusions allow some
 exceptions (usually for skin cancer or cancers treated long ago).
 
 ## 6. Note on outputs
