@@ -9,8 +9,9 @@ Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hac
 > **Status (December 8, 2026):** the data pipeline works and has been run on
 > lung cancer, heart failure, type 2 diabetes, Alzheimer's disease and
 > depression trials. The web app is live on AWS Amplify Hosting at the link
-> above. All numbers are **preliminary and not yet validated** against hand
-> labels.
+> above. All numbers are **preliminary**. The classifier has been checked
+> against 30 hand-labelled lung cancer trials (section 6); the other four
+> conditions have not been validated.
 
 ---
 
@@ -65,8 +66,10 @@ them all.
    ("creatinine clearance ≥ 60 mL/min", "ECOG 0–1"), allowances ("treated
    brain metastases are eligible"), exceptions ("unless", "except"), and marks
    kidney and liver rules as **defined** (a numeric threshold) or **vague**
-   ("adequate organ function"). Every result keeps the exact criterion text as
-   evidence. Covered by 28 unit tests.
+   (the organ is named but no threshold is given, such as "adequate renal
+   function"). A generic "adequate organ function" that names no organ is not
+   counted as a kidney or liver exclusion. Every result keeps the exact
+   criterion text as evidence. Covered by 29 unit tests.
 4. **Summaries** (`pipeline/leftout/summarize.py`): share of trials with each
    exclusion, with Wilson 95% confidence intervals, by phase, sponsor type,
    start period and recruiting status.
@@ -110,7 +113,7 @@ Python 3.11+, standard library only (pytest for the tests).
 
 | Problem | How it showed up | Fix |
 |---|---|---|
-| **"EGFR" read as "eGFR."** EGFR is a lung cancer gene; eGFR is a kidney test. A case-insensitive pattern treated them as the same. | Spot-checking kidney matches turned up criteria about EGFR mutations. The kidney exclusion rate was inflated to 82%. | Made kidney test abbreviations case-sensitive. The rate fell to 67%. Added a test so it cannot come back. |
+| **"EGFR" read as "eGFR."** EGFR is a lung cancer gene; eGFR is a kidney test. A case-insensitive pattern treated them as the same. | Spot-checking kidney matches turned up criteria about EGFR mutations. The kidney exclusion rate was inflated to 82%. | Made kidney test abbreviations case-sensitive. The rate fell to 67%. Added a test so it cannot come back. (It is now 53.6%, after the validation changes in section 6.) |
 | **The fix broke something else.** Making abbreviations case-sensitive also made "Creatinine clearance" (capital C) stop matching. | An existing unit test failed immediately. | Kept only the abbreviations case-sensitive; full phrases stay case-insensitive. |
 | **Prior-cancer rules missed many phrasings**, such as "other previous/current malignancy", "secondary malignancy" and "malignant diseases other than NSCLC". | Listing exclusion lines that mention malignancy in trials the classifier had not flagged. | Widened the patterns and added tests for each phrasing. The rate rose from 51% to 65%. |
 | **Wider patterns created false positives**, such as "prior cancer therapy" or "other investigational agents for the treatment of cancer". | Anticipated while widening the patterns, then checked with negative tests. | Blocked matches followed by words like therapy, treatment or agent, and stopped the pattern from spanning words like "for" and "of". |
@@ -126,9 +129,9 @@ measured in the hand-labelled validation.
 
 ## 5. What I found (preliminary)
 
-> **Every figure in this section is preliminary and not yet validated.** The
-> classifier has not yet been checked against hand labels; do not cite these
-> numbers.
+> **Every figure in this section is preliminary.** Only lung cancer has been
+> checked against hand labels, on a small sample (section 6); the other four
+> conditions have not. Do not cite these numbers yet.
 
 Scope for all five conditions: interventional drug or biologic trials, phase
 2 or 3, started 2015 or later, with readable eligibility sections. Data pulled
@@ -142,17 +145,17 @@ status) are not counted for the non-cancer conditions.
 | Condition (trials analysed) | Excluded group | Share of trials | 95% CI | Trials excluding |
 |---|---|---|---|---|
 | **Lung cancer** (3,802 of 3,926 fetched) | Pregnancy or breastfeeding | 74.2% | 72.8–75.6 | 2,822 |
-| | Kidney function | 67.4% | 65.9–68.9 | 2,562 |
-| | Liver function | 67.2% | 65.7–68.6 | 2,554 |
-| **Heart failure** (565 of 577) | Kidney function | 74.3% | 70.6–77.8 | 420 |
+| | Prior or concurrent cancer | 65.3% | 63.8–66.8 | 2,483 |
+| | Performance status (ECOG 0–1 only) | 64.8% | 63.3–66.3 | 2,464 |
+| **Heart failure** (565 of 577) | Kidney function | 74.2% | 70.4–77.6 | 419 |
 | | Pregnancy or breastfeeding | 61.2% | 57.2–65.2 | 346 |
-| | Liver function | 44.6% | 40.6–48.7 | 252 |
+| | Liver function | 46.0% | 41.9–50.1 | 260 |
 | **Type 2 diabetes** (1,036 of 1,071) | Body weight or BMI | 63.7% | 60.7–66.6 | 660 |
-| | Kidney function | 61.6% | 58.6–64.5 | 638 |
+| | Kidney function | 61.9% | 58.9–64.8 | 641 |
 | | Pregnancy or breastfeeding | 59.5% | 56.4–62.4 | 616 |
 | **Alzheimer's disease** (543 of 553) | Upper age limit | 72.0% | 68.1–75.6 | 391 |
 | | Psychiatric history ² | 69.4% | 65.4–73.2 | 377 |
-| | Substance use | 44.0% | 39.9–48.2 | 239 |
+| | Kidney function ³ | 44.4% | 40.3–48.6 | 241 |
 | **Depression** (454 of 466) ¹ | Upper age limit | 88.3% | 85.0–91.0 | 401 |
 | | Pregnancy or breastfeeding | 70.9% | 66.6–74.9 | 322 |
 | | Substance use | 59.0% | 54.4–63.5 | 268 |
@@ -168,17 +171,99 @@ Caveats:
    under review.** The classifier cannot yet tell apart psychiatric rules that
    relate to the disease being studied from rules that exclude people with a
    separate psychiatric condition.
+3. **Alzheimer's third place is effectively a tie.** Kidney function (44.4%)
+   and substance use (44.0%, 239 trials) differ by two trials, and their 95%
+   intervals almost completely overlap.
 
-For lung cancer, about a third of kidney and liver exclusions give no
-objective threshold, and about half of prior-cancer exclusions allow some
-exceptions (usually for skin cancer or cancers treated long ago).
+For lung cancer, about a fifth of kidney and liver exclusions name the organ
+but give no objective threshold, and about half of prior-cancer exclusions
+allow some exceptions (usually for skin cancer or cancers treated long ago).
 
-## 6. Note on outputs
+## 6. Validation
+
+**Sample:** 30 lung cancer trials (`data/validation/lung-cancer_labelled.csv`),
+a simple random sample without stratification from the 3,802 trials with
+readable inclusion and exclusion sections. `make_validation_sample.py`
+shuffles that list with Python's `random.Random(2026)` (the script's default
+seed) and takes the first 30; rerunning it with the same trials file
+reproduces the same 30 trials in the same order. Labels were drafted by Claude
+and reviewed by the author, following the labelling rules in
+[`data/validation/LABEL_CHANGES.md`](data/validation/LABEL_CHANGES.md).
+Nine performance-status labels were corrected after the classifier's output
+had been seen; that file records each one.
+
+**Main result: scores before the classifier fixes**
+(`data/validation/lung-cancer_results_pre-fix.json`). These use the corrected
+labels and the classifier as it stood before it was changed in response to
+this sample. "Positive trials" is the number of trials the labels mark as
+excluding the group.
+
+| Category | Positive trials | Precision | 95% range | Recall | 95% range |
+|---|---|---|---|---|---|
+| Upper age limit | 11 | 1.00 | 0.74–1.00 | 1.00 | 0.74–1.00 |
+| Kidney function | 18 | 0.77 | 0.57–0.90 | 0.94 | 0.74–0.99 |
+| Liver function | 17 | 0.73 | 0.52–0.87 | 0.94 | 0.73–0.99 |
+| HIV | 19 | 0.95 | 0.76–0.99 | 1.00 | 0.83–1.00 |
+| Hepatitis B or C | 21 | 1.00 | 0.83–1.00 | 0.90 | 0.71–0.97 |
+| Prior or concurrent cancer | 23 | 0.95 | 0.78–0.99 | 0.91 | 0.73–0.98 |
+| Brain metastases | 19 | 0.80 | 0.58–0.92 | 0.84 | 0.62–0.94 |
+| Performance status (ECOG 0–1 only) | 17 | 1.00 | 0.81–1.00 | 0.94 | 0.73–0.99 |
+| Body weight or BMI | 1 | 1.00 | 0.21–1.00 | 1.00 | 0.21–1.00 |
+| Psychiatric history | 9 | 1.00 | 0.70–1.00 | 1.00 | 0.70–1.00 |
+| Substance use | 4 | 1.00 | 0.51–1.00 | 1.00 | 0.51–1.00 |
+| Pregnancy or breastfeeding | 21 | 1.00 | 0.85–1.00 | 1.00 | 0.85–1.00 |
+| Language | 0 | – | – | – | – |
+
+**Language had no positive trials** in the sample, so its accuracy is
+unmeasured. With 30 trials, every range is wide; categories with few
+positives (body weight 1, substance use 4) say very little.
+
+**After the classifier fixes: tuned on the same sample, so optimistic.**
+The fixes were written while looking at these 30 trials, so these scores
+overstate how well the classifier does on trials it has not seen. Only the
+categories that changed are shown; the rest are as above.
+
+| Category | Positive trials | Precision | 95% range | Recall | 95% range |
+|---|---|---|---|---|---|
+| Kidney function | 18 | 1.00 | 0.82–1.00 | 1.00 | 0.82–1.00 |
+| Liver function | 17 | 0.89 | 0.69–0.97 | 1.00 | 0.82–1.00 |
+| Brain metastases | 19 | 0.83 | 0.63–0.93 | 1.00 | 0.83–1.00 |
+| Performance status (ECOG 0–1 only) | 17 | 1.00 | 0.82–1.00 | 1.00 | 0.82–1.00 |
+
+**Known limitations**
+
+- Only lung cancer is validated, on 30 trials. Heart failure, type 2
+  diabetes, Alzheimer's disease and depression are not.
+- The "lung cancer" search also returns off-topic trials. In the sample, 4
+  of 30 were not lung cancer trials: mesothelioma (NCT02293005,
+  NCT03048474), COVID-19 pneumonia in people with cancer (NCT05758571) and a
+  paediatric solid-tumour trial (NCT04284774). Section 5's lung cancer
+  figures therefore include some non-lung trials.
+- The after-fix scores are tuned on this sample. A fresh labelled sample is
+  needed for a fair estimate.
+- Four brain-metastases flags in the sample are still wrong: sentences that
+  allow brain metastases, only say how lesions are measured, or come from a
+  trial that enrols people with brain metastases.
+- Two liver flags are still wrong: liver tests mentioned inside a hepatitis
+  criterion.
+- The proteinuria pattern for kidney is untested for false flags: every
+  trial in the sample that mentions urine protein is labelled kidney = 1.
+- Near-identical criteria from the same sponsor repeat across trials, so
+  trials are not fully independent and the 95% intervals in section 5 are
+  somewhat too narrow.
+- Labels were drafted by Claude, which could share blind spots with a
+  classifier built with Claude; the author's review is the check on that.
+
+Details, labelling rules and the trial-by-trial list:
+[`data/validation/LABEL_CHANGES.md`](data/validation/LABEL_CHANGES.md).
+
+## 7. Note on outputs
 
 Figures from runs before the fixes above (kidney 82%, prior cancer 51%) were
-never committed and should not be cited. Cite only the current
-`data/summary/` files, and only after the validation results are published
-in `data/validation/`.
+never committed and should not be cited. Earlier committed figures for lung
+cancer kidney (67.4%) and liver (67.2%) were superseded on December 8, 2026,
+when generic "adequate organ function" stopped counting. Cite only the
+current `data/summary/` files.
 
 ## Sources
 

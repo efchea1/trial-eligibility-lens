@@ -16,13 +16,20 @@ type Condition = {
   /** Category keys not shown for this condition. */
   hidden: string[]
   note?: string
+  /** Set when the classifier has been checked against hand labels for this condition. */
+  validation?: string
 }
 
 /** Rows that only make sense for cancer trials. */
 const ONCOLOGY_ONLY = ['brain_mets', 'performance']
 
 const CONDITIONS: Condition[] = [
-  { slug: 'lung-cancer', name: 'Lung cancer', hidden: [] },
+  {
+    slug: 'lung-cancer',
+    name: 'Lung cancer',
+    hidden: [],
+    validation: 'checked against 30 hand-labelled lung cancer trials',
+  },
   { slug: 'heart-failure', name: 'Heart failure', hidden: ONCOLOGY_ONLY },
   { slug: 'type-2-diabetes', name: 'Type 2 diabetes', hidden: ONCOLOGY_ONLY },
   { slug: 'alzheimers', name: "Alzheimer's disease", hidden: ONCOLOGY_ONLY },
@@ -89,8 +96,17 @@ function App() {
       </header>
 
       <p className="badge" role="note">
-        <strong>Preliminary — not yet validated.</strong> These figures come from an
-        automated classifier whose accuracy has not been checked yet. Do not cite them.
+        {condition.validation ? (
+          <>
+            <strong>Preliminary — {condition.validation}.</strong> A small check, so
+            accuracy is only roughly known. Do not cite these figures yet.
+          </>
+        ) : (
+          <>
+            <strong>Preliminary — not yet validated.</strong> Only lung cancer has been
+            checked against hand labels so far. Do not cite these figures.
+          </>
+        )}
       </p>
 
       <div className="picker">
