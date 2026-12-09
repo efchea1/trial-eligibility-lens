@@ -17,7 +17,7 @@ type Condition = {
   hidden: string[]
   note?: string
   /** Set when the classifier has been checked against hand labels for this condition. */
-  validation?: string
+  validation?: { headline: string; detail: string }
 }
 
 /** Rows that only make sense for cancer trials. */
@@ -28,7 +28,11 @@ const CONDITIONS: Condition[] = [
     slug: 'lung-cancer',
     name: 'Lung cancer',
     hidden: [],
-    validation: 'checked against 30 hand-labelled lung cancer trials',
+    validation: {
+      headline: 'checked against 60 hand-labelled lung cancer trials',
+      detail:
+        'On 30 trials not used for tuning, it mostly missed exclusions rather than inventing them, so these figures are more likely slightly too low than too high.',
+    },
   },
   { slug: 'heart-failure', name: 'Heart failure', hidden: ONCOLOGY_ONLY },
   { slug: 'type-2-diabetes', name: 'Type 2 diabetes', hidden: ONCOLOGY_ONLY },
@@ -98,8 +102,8 @@ function App() {
       <p className="badge" role="note">
         {condition.validation ? (
           <>
-            <strong>Preliminary — {condition.validation}.</strong> A small check, so
-            accuracy is only roughly known. Do not cite these figures yet.
+            <strong>Preliminary — {condition.validation.headline}.</strong>{' '}
+            {condition.validation.detail} Do not cite these figures yet.
           </>
         ) : (
           <>
@@ -157,7 +161,8 @@ function App() {
             </table>
             {condition.note && <p className="note condition-note">{condition.note}</p>}
             <p className="note">
-              Scope: {summary.scope}. Source: ClinicalTrials.gov, refreshed {summary.refreshed}.
+              Scope: {summary.scope}. Source: ClinicalTrials.gov, refreshed{' '}
+              <span className="nowrap">{summary.refreshed}</span>.
             </p>
           </>
         )}

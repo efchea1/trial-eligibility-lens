@@ -19,6 +19,8 @@ from leftout.fetch import fetch_studies, load, save
 from leftout.summarize import summarize, trial_meta
 
 DATA = Path(__file__).resolve().parent.parent / "data"
+SCOPE = ("Interventional drug or biologic trials, phase 2 or 3, with a start date of January 2015 "
+         "or later as recorded when the data was pulled, any trial status (withdrawn trials included)")
 
 
 def main() -> None:
@@ -49,7 +51,7 @@ def main() -> None:
     summary = summarize(rows, meta)
     summary.update({"condition": args.condition, "refreshed": date.today().isoformat(),
                     "n_fetched": len(studies),
-                    "scope": "Interventional drug or biologic trials, phase 2 or 3, start date 2015 or later"})
+                    "scope": SCOPE})
 
     for sub, obj in (("trials", rows), ("summary", summary)):
         p = DATA / sub / f"{args.slug}.json"

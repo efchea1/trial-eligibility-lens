@@ -150,24 +150,27 @@ psychiatric category, and registry criteria are shorter than full protocols,
 so some exclusions are missed and vagueness may be overstated. Both will be
 measured in the hand-labelled validation.
 
-## 5. What I found (preliminary, as of 2026-12-08)
+## 5. What I found (preliminary, as of 2026-12-09)
 
 > **Every figure in this section is preliminary.** Only lung cancer has been
 > checked against hand labels, on a small sample (section 6); the other four
 > conditions have not. Do not cite these numbers yet.
 >
-> These figures are a snapshot from December 8, 2026, and will be updated to
-> the latest figures at submission. Scheduled refreshes are switched off until
+> These figures are a snapshot from the December 9, 2026 refresh (identical
+> to the December 8 pull), and will be updated to the latest figures at
+> submission. Scheduled refreshes are switched off until
 > judging ends (February 12, 2027), so the live app shows the same figures as
 > this section; `data/REFRESH_LOG.md` records every refresh.
 
 Scope for all five conditions: interventional drug or biologic trials, phase
 2 or 3, with readable eligibility sections and a start date of January 2015
-or later, as recorded when the data was pulled from ClinicalTrials.gov on
-December 8, 2026. 61 of the 6,400 analysed trials (about 1%) have start
-dates after December 9, 2026, so those dates are planned. Trials of every
-status are counted, including 273 withdrawn trials (4.3%) that never
-enrolled anyone, as well as terminated, suspended and unknown-status trials.
+or later, as recorded when the data was last refreshed from
+ClinicalTrials.gov on December 9, 2026. 61 of the 6,400 analysed trials
+(about 1%) have start dates after December 9, 2026, so those dates are
+planned. Trials of every status are counted, including 273 withdrawn trials
+(4.3%) that never enrolled anyone, as well as terminated, suspended and
+unknown-status trials. The start-date and status counts were computed from
+the December 8 pull, which had the same trial counts.
 
 The table lists the three groups each condition's trials exclude most often.
 Full tables for every condition are on the [live app](https://leftout.amplify.app/)

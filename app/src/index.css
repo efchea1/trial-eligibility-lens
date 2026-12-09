@@ -105,6 +105,10 @@ tbody th {
   color: #555;
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 .error {
   color: #b91c1c;
 }
