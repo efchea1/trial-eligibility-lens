@@ -52,7 +52,7 @@ def main() -> None:
         p.parent.mkdir(parents=True, exist_ok=True)
         compact = sub == "trials"
         p.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":") if compact else None,
-                                indent=None if compact else 1))
+                                indent=None if compact else 1), encoding="utf-8")
     print(f"{args.condition}: fetched {len(studies)}, analysed {summary['n_trials']}")
     for cat, e in summary["categories"].items():
         o = e["overall"]
