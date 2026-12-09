@@ -6,8 +6,9 @@ session logs on the author's machine. Times are Pacific Standard Time (PST).
 Command outputs are not included.
 
 The skill was installed with the Agent Toolkit on December 8, 2026 (about
-7:07 PM) and confirmed visible to Claude Code at 7:16 PM. It was loaded twice;
-no other skill was loaded that evening.
+7:07 PM) and confirmed visible to Claude Code at 7:16 PM. It was loaded twice
+that evening (no other skill was loaded), and once more on December 9 to check
+a deployment (section 3). Screenshots: [`agent-toolkit-evidence/`](../agent-toolkit-evidence/README.md).
 
 ## 1. Create and deploy the app: December 8, 2026, from 7:31 PM
 
@@ -43,9 +44,25 @@ The skill was loaded with the task "Gen 3: check deployment status of app
 | 12:17–12:18 AM | `aws amplifygen3 logs get --log-type build …` for that deployment |
 | 12:28 AM | `.github/workflows/refresh.yml` written: Amplify Gen 3 has no scheduled functions, so the weekly refresh runs on GitHub Actions and publishes by pushing to `main`, which Amplify's git deploy picks up |
 
+## 3. Check the deployment of commit 049d399: December 9, 2026, 12:11 PM
+
+After commit `049d399` was pushed to `main`, the author asked Claude Code to
+use the skill to check its deployment, read-only, without changing any
+Amplify settings. Screenshots 11 and 12 in `agent-toolkit-evidence/`.
+
+| Time (PST) | Step |
+|---|---|
+| 12:11 PM | Skill loaded; its deployment-status guide read; `aws amplifygen3 app list --region us-east-2` |
+| 12:11 PM | `aws amplifygen3 deployment list --app leftout --env production --region us-east-2` |
+| 12:12 PM | `aws amplifygen3 deployment get …` for the newest production deployment |
+
+Result: the deployment of commit `049d399` succeeded at 12:09 PM and is the
+active production deployment.
+
 ## What the skill did not do
 
 The skill was not used to write the application code. The data pipeline and
 classifier were written with Claude (Anthropic), and the React front end with
-Claude Code, after the skill was loaded in the same session. Later app changes
-(December 9) were made without the skill.
+Claude Code, after the skill was loaded in the same session. The app changes
+of December 9 were made without the skill; it was used that day only to check
+the deployment.
