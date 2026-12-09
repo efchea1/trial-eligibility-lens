@@ -10,7 +10,7 @@ Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hac
 > lung cancer, heart failure, type 2 diabetes, Alzheimer's disease and
 > depression trials. The web app is live on AWS Amplify Hosting at the link
 > above. All numbers are **preliminary**. The classifier has been checked
-> against 30 hand-labelled lung cancer trials (section 6); the other four
+> against 60 hand-labelled lung cancer trials in two samples (section 6); the other four
 > conditions have not been validated. **Scheduled data refreshes are
 > switched off until judging ends (February 12, 2027)**, so the live figures
 > match this submission; section 5 will be updated to the latest figures at
@@ -114,6 +114,8 @@ python run.py --condition "lung cancer" --slug lung-cancer --use-cache   # reuse
 python -m pytest -q tests
 python make_validation_sample.py --slug lung-cancer --n 30
 python score_validation.py --slug lung-cancer
+python score_validation.py --slug lung-cancer-v2 --labels ../data/validation/lung-cancer-v2_tolabel.csv \
+  --pred ../data/validation/lung-cancer-v2_pred.csv   # labels and predictions in separate files
 python check_refresh.py --help   # the refresh safety check
 ```
 
@@ -160,8 +162,12 @@ measured in the hand-labelled validation.
 > this section; `data/REFRESH_LOG.md` records every refresh.
 
 Scope for all five conditions: interventional drug or biologic trials, phase
-2 or 3, started 2015 or later, with readable eligibility sections. Data pulled
-from ClinicalTrials.gov on December 8, 2026.
+2 or 3, with readable eligibility sections and a start date of January 2015
+or later, as recorded when the data was pulled from ClinicalTrials.gov on
+December 8, 2026. 61 of the 6,400 analysed trials (about 1%) have start
+dates after December 9, 2026, so those dates are planned. Trials of every
+status are counted, including 273 withdrawn trials (4.3%) that never
+enrolled anyone, as well as terminated, suspended and unknown-status trials.
 
 The table lists the three groups each condition's trials exclude most often.
 Full tables for every condition are on the [live app](https://leftout.amplify.app/)
@@ -207,22 +213,111 @@ allow some exceptions (usually for skin cancer or cancers treated long ago).
 
 ## 6. Validation
 
+The lung cancer classifier has been checked against two hand-labelled samples
+of 30 trials each. The second sample (v2) is the main result: it was drawn
+after the classifier fixes and was not used to change the classifier. The
+first sample (v1) is kept below as the earlier result.
+
+### Main result: second sample (v2), not used for tuning
+
+**Sample:** 30 lung cancer trials
+(`data/validation/lung-cancer-v2_tolabel.csv`), a simple random sample
+without stratification from the 3,802 trials with readable inclusion and
+exclusion sections, leaving out the 30 v1 trials (3,772 eligible). To
+reproduce it, from `pipeline/`:
+
+```bash
+python make_validation_sample.py --slug lung-cancer --seed 2027 \
+  --exclude ../data/validation/lung-cancer_labelled.csv --name lung-cancer-v2 --split
+```
+
+**How it was labelled:**
+
+- The classifier's answers (`data/validation/lung-cancer-v2_pred.csv`) were
+  committed before labelling began, in a separate file. The file given for
+  labelling had no prediction columns.
+- The classifier was not changed between the Dec 8 fixes and scoring.
+- Labels were drafted by Claude. The judgement calls were listed in
+  [`data/validation/lung-cancer-v2_draft_notes.csv`](data/validation/lung-cancer-v2_draft_notes.csv),
+  and the author checked each one with AI assistance. No labels changed in
+  that review.
+- The labelling rules are the same as for v1
+  ([`LABEL_CHANGES.md`](data/validation/LABEL_CHANGES.md)).
+
+Scored with `score_validation.py --labels ... --pred ...`, which joins the two
+files on `nct_id`. Results: `data/validation/lung-cancer-v2_results.json`.
+"Positive trials" is the number of trials the labels mark as excluding the
+group.
+
+| Category | Positive trials | Precision | 95% range | Recall | 95% range |
+|---|---|---|---|---|---|
+| Upper age limit | 11 | 1.00 | 0.74–1.00 | 1.00 | 0.74–1.00 |
+| Kidney function | 15 | 1.00 | 0.80–1.00 | 1.00 | 0.80–1.00 |
+| Liver function | 14 | 1.00 | 0.78–1.00 | 1.00 | 0.78–1.00 |
+| HIV | 15 | 1.00 | 0.80–1.00 | 1.00 | 0.80–1.00 |
+| Hepatitis B or C | 16 | 1.00 | 0.80–1.00 | 0.94 | 0.72–0.99 |
+| Prior or concurrent cancer | 19 | 1.00 | 0.82–1.00 | 0.95 | 0.75–0.99 |
+| Brain metastases | 19 | 0.94 | 0.73–0.99 | 0.84 | 0.62–0.94 |
+| Performance status (ECOG 0–1 only) | 19 | 1.00 | 0.82–1.00 | 0.95 | 0.75–0.99 |
+| Body weight or BMI | 2 | 1.00 | 0.34–1.00 | 1.00 | 0.34–1.00 |
+| Psychiatric history | 11 | 1.00 | 0.72–1.00 | 0.91 | 0.62–0.98 |
+| Substance use | 5 | 1.00 | 0.44–1.00 | 0.60 | 0.23–0.88 |
+| Pregnancy or breastfeeding | 17 | 1.00 | 0.82–1.00 | 1.00 | 0.82–1.00 |
+| Language | 0 | – | – | – | – |
+
+**What it shows:**
+
+- **Kidney and liver made no errors on v2.** Before the fixes, the v1 sample
+  had kidney and liver precision of 0.77 and 0.73. With 14–15 positives, the
+  lower ends of the ranges are still about 0.8.
+- **Brain metastases has some false flags left and misses more.** Precision
+  is 0.94 on v2, against 0.80 on v1 before the fixes; recall is 0.84 on
+  both. The 95% ranges overlap (0.73–0.99 and 0.58–0.92), so 30 trials
+  cannot show a real change.
+- **Substance use misses 2 of 5.** With so few positives the range is wide
+  (0.23–0.88).
+- **The classifier mostly errs by missing exclusions, not by inventing
+  them.** Of 390 labels, 10 disagree: 9 misses and 1 false flag. So for lung
+  cancer, section 5's percentages for these categories are more likely
+  slightly too low than too high.
+- **Language had no positive trials** in either sample, so its accuracy is
+  unmeasured. Body weight has 3 positives across both samples, so its
+  accuracy is also barely measured.
+
+**v2 disagreements**, with the criteria sentence (kept as known limitations;
+the classifier was not changed for them):
+
+| Trial | Category | Error | Criteria sentence |
+|---|---|---|---|
+| NCT02504346 | Brain metastases | Missed | "Spinal cord compression or brain metastases unless asymptomatic and on stable steroid dosage for at least 2 weeks prior to start of study treatment." |
+| NCT04893785 | Brain metastases | Missed | "Known brain metastases or cranial epidural disease unless adequately treated with radiotherapy and/or surgery and stable for at least 3 months before study entry" |
+| NCT05703971 | Brain metastases | Missed | "Asymptomatic brain metastases must meet ALL criteria of the following (a-d)", e.g. "Must be off steroids administered because of brain metastases or related symptoms for ≥7 days." |
+| NCT04905550 | Brain metastases | False flag | "Patients with neuromeningeal disease but no intracranial metastases confirmed by MRI and/or CSF malignancy." and "Previous radiotherapy for CNS metastases, …" (the trial requires brain metastases) |
+| NCT05703971 | Hepatitis B or C | Missed | "Known human immunodeficiency virus (HIV) infection or has active hepatitis infection." |
+| NCT07912593 | Prior or concurrent cancer | Missed | "Has history (within ≤2 years before screening) of a solid tumor or hematological malignancy that is histologically distinct from the cancers being studied." |
+| NCT07636785 | Performance status | Missed | "Eastern Cooperative Oncology Group (ECOG) Performance Status 0, or 1." |
+| NCT03083041 | Psychiatric history | Missed | "Mental diseases and psychotropic substances abuse." |
+| NCT03083041 | Substance use | Missed | Same sentence as above. |
+| NCT07636785 | Substance use | Missed | "Participants with active alcohol and/or substances abuse, Phosphatidylethanol (Peth) must be <50 ng/mL)." |
+
+### Earlier result: first sample (v1)
+
 **Sample:** 30 lung cancer trials (`data/validation/lung-cancer_labelled.csv`),
 a simple random sample without stratification from the 3,802 trials with
 readable inclusion and exclusion sections. `make_validation_sample.py`
 shuffles that list with Python's `random.Random(2026)` (the script's default
 seed) and takes the first 30; rerunning it with the same trials file
-reproduces the same 30 trials in the same order. Labels were drafted by Claude
-and reviewed by the author, following the labelling rules in
+reproduces the same 30 trials in the same order. Labels were drafted by
+Claude; the author's checks are described under Known limitations. The
+labelling rules are in
 [`data/validation/LABEL_CHANGES.md`](data/validation/LABEL_CHANGES.md).
 Nine performance-status labels were corrected after the classifier's output
 had been seen; that file records each one.
 
-**Main result: scores before the classifier fixes**
+**Scores before the classifier fixes**
 (`data/validation/lung-cancer_results_pre-fix.json`). These use the corrected
 labels and the classifier as it stood before it was changed in response to
-this sample. "Positive trials" is the number of trials the labels mark as
-excluding the group.
+this sample.
 
 | Category | Positive trials | Precision | 95% range | Recall | 95% range |
 |---|---|---|---|---|---|
@@ -240,14 +335,10 @@ excluding the group.
 | Pregnancy or breastfeeding | 21 | 1.00 | 0.85–1.00 | 1.00 | 0.85–1.00 |
 | Language | 0 | – | – | – | – |
 
-**Language had no positive trials** in the sample, so its accuracy is
-unmeasured. With 30 trials, every range is wide; categories with few
-positives (body weight 1, substance use 4) say very little.
-
 **After the classifier fixes: tuned on the same sample, so optimistic.**
 The fixes were written while looking at these 30 trials, so these scores
-overstate how well the classifier does on trials it has not seen. Only the
-categories that changed are shown; the rest are as above.
+overstate how well the classifier does on trials it has not seen; v2 above is
+the fair estimate. Only the categories that changed are shown.
 
 | Category | Positive trials | Precision | 95% range | Recall | 95% range |
 |---|---|---|---|---|---|
@@ -256,32 +347,54 @@ categories that changed are shown; the rest are as above.
 | Brain metastases | 19 | 0.83 | 0.63–0.93 | 1.00 | 0.83–1.00 |
 | Performance status (ECOG 0–1 only) | 17 | 1.00 | 0.82–1.00 | 1.00 | 0.82–1.00 |
 
-**Known limitations**
+### Known limitations
 
-- Only lung cancer is validated, on 30 trials. Heart failure, type 2
-  diabetes, Alzheimer's disease and depression are not.
-- The "lung cancer" search also returns off-topic trials. In the sample, 4
-  of 30 were not lung cancer trials: mesothelioma (NCT02293005,
+- Only lung cancer is validated, on 60 trials in two samples of 30. Heart
+  failure, type 2 diabetes, Alzheimer's disease and depression are not.
+- **Missed exclusions in v2** (table above):
+  - Brain-metastasis rules worded as "unless treated/asymptomatic and
+    stable", or set out as conditions brain metastases must meet.
+  - Hepatitis named without a letter ("active hepatitis infection").
+  - A prior-cancer rule worded as "a solid tumor or hematological
+    malignancy that is histologically distinct".
+  - ECOG written as "0, or 1".
+  - "Mental diseases" (psychiatric).
+  - "Substances abuse" and "psychotropic substances abuse" (substance use).
+- **One brain-metastases false flag in v2:** sentences in a trial that
+  requires brain metastases. v1 had the same problem.
+- **Remaining v1 false flags after the fixes:** four brain-metastases flags
+  (sentences that allow brain metastases, only say how lesions are measured,
+  or come from a trial that enrols people with brain metastases) and two
+  liver flags (liver tests mentioned inside a hepatitis criterion).
+- **The "lung cancer" search also returns trials that are not standard lung
+  cancer treatment trials,** so section 5's lung cancer figures include
+  some. In v2, 7 of 30 were not:
+  - three multi-tumour basket trials (NCT07912593, NCT07636785,
+    NCT07629960);
+  - two neuroendocrine tumour trials covering lung and gut/pancreas
+    (NCT04893785, NCT03901378);
+  - an imaging study in EGFR-positive cancers (NCT04235114);
+  - a blood-clot treatment trial in people with cancer (NCT02073682).
+
+  In v1, 4 of 30 were not lung cancer trials: mesothelioma (NCT02293005,
   NCT03048474), COVID-19 pneumonia in people with cancer (NCT05758571) and a
-  paediatric solid-tumour trial (NCT04284774). Section 5's lung cancer
-  figures therefore include some non-lung trials.
-- The after-fix scores are tuned on this sample. A fresh labelled sample is
-  needed for a fair estimate.
-- Four brain-metastases flags in the sample are still wrong: sentences that
-  allow brain metastases, only say how lesions are measured, or come from a
-  trial that enrols people with brain metastases.
-- Two liver flags are still wrong: liver tests mentioned inside a hepatitis
-  criterion.
+  paediatric solid-tumour trial (NCT04284774). That makes 11 of 60 across
+  both samples.
 - The proteinuria pattern for kidney is untested for false flags: every
-  trial in the sample that mentions urine protein is labelled kidney = 1.
+  trial in either sample that mentions urine protein is labelled kidney = 1.
 - Near-identical criteria from the same sponsor repeat across trials, so
   trials are not fully independent and the 95% intervals in section 5 are
   somewhat too narrow.
-- Labels were drafted by Claude, which could share blind spots with a
-  classifier built with Claude; the author's review is the check on that.
+- Labels in both samples were drafted by Claude, which could share blind
+  spots with a classifier built with Claude. For v1, the author reviewed the
+  12 judgement-call notes, spot-checked 8 other trials and checked the
+  psychiatric column; for v2, the author checked the 27 judgement-call notes
+  with AI assistance.
 
-Details, labelling rules and the trial-by-trial list:
+Details, labelling rules and the v1 trial-by-trial list:
 [`data/validation/LABEL_CHANGES.md`](data/validation/LABEL_CHANGES.md).
+v2 judgement calls:
+[`data/validation/lung-cancer-v2_draft_notes.csv`](data/validation/lung-cancer-v2_draft_notes.csv).
 
 ## 7. Note on outputs
 

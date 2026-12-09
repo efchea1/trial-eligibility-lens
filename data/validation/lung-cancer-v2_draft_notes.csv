@@ -1,0 +1,28 @@
+row,nct_id,judgement calls to check first
+2,NCT06731270,"perf: ECOG 0-2 -> 0; pregnancy: contraception requirement only -> 0; kidney also ""advanced renal disease"""
+4,NCT07640789,"kidney: urine protein <=1+ (organ named via lab) -> 1; liver: only vague ""organ function levels"" -> 0"
+5,NCT05703971,"brain: asymptomatic mets allowed only if treated/off steroids -> untreated excluded -> 1; psych: ""psychological ... conditions"" compliance boilerplate -> 0"
+6,NCT06249854,perf: ECOG 0-2 -> 0
+8,NCT07465757,"very short registry entry (""additional criteria not listed"") -> all 0"
+9,NCT07489703,"kidney/liver: only ""adequate organ function"" -> 0; pregnancy: contraception only -> 0"
+11,NCT07912593,"kidney/liver: only ""adequate organ function"" -> 0"
+12,NCT06767514,pregnancy not mentioned in criteria shown -> 0
+13,NCT03425331,"psych: ""psychiatric illness/social situations that would limit compliance"" -> 1 (same rule as v1)"
+14,NCT06971406,"brain: trial ENROLLS leptomeningeal/CNS patients -> 0; perf ECOG 0-2 -> 0; HIV/hep named as examples of uncontrolled infection -> 1; psych ""severe ... psychiatric conditions"" -> 1"
+15,NCT03083041,"pregnancy: contraception only -> 0; psych ""mental diseases"" and subst ""psychotropic substances abuse"" -> 1"
+16,NCT07636785,"multi-tumour basket trial (HCC, melanoma, RCC, NSCLC, CRC), not lung-only"
+17,NCT04893785,"neuroendocrine tumours (lung and GEP), not standard lung cancer; perf ECOG 0-2 -> 0; brain: untreated/unstable excluded -> 1; kidney also ""requirement for dialysis"""
+18,NCT04235114,"imaging (PET) study in any EGFR-positive cancer, not a lung treatment trial; perf WHO 0-2 -> 0"
+19,NCT05742607,"weight: ""body weight >35 kg"" -> 1; HIV not named (only ""primary immunodeficiency"") -> 0; brain mets not mentioned (resectable early-stage) -> 0"
+20,NCT04273815,"kidney/liver: only ""main organs function are normally"" -> 0"
+21,NCT03901378,"neuroendocrine carcinoma (GEP or large-cell lung), not standard lung cancer; kidney/liver vague -> 0"
+22,NCT05240131,prior cancer not mentioned -> 0
+23,NCT02726568,"brain: trial ENROLLS brain-metastasis patients; only meningeal/spinal mets excluded -> 0; perf not stated -> 0; psych: ""psychological ... condition"" boilerplate -> 0"
+24,NCT03525782,"perf: ""ECOG 0-1 or KPS >60"" -> KPS >60 means >=70, about ECOG 1 -> 1 (judgement call); tumour type not stated (MUC1-positive malignancy), may not be lung-only"
+25,NCT04921358,"only ""key"" criteria listed; other protocol criteria not shown"
+26,NCT02073682,"cancer-associated blood-clot (DVT/PE) treatment trial, not a lung cancer trial -> all 0"
+27,NCT05937906,"kidney/liver: ""adequate organ function as defined below"" but no lab values listed -> 0; weight ""body weight >30 kg"" -> 1"
+28,NCT07629960,"multi-tumour basket trial (pancreatic, lung, colorectal); HIV/hep named as examples of active/uncontrolled infection -> 1"
+29,NCT06671379,"kidney/liver: only ""adequate organ function"" -> 0"
+30,NCT04905550,"brain: trial REQUIRES brain metastases (only unstable, uncontrolled symptomatic ones excluded) -> 0 (judgement call); odd inclusion line about ""Alzheimer's patients"" looks like a registry error"
+31,NCT07489716,"kidney/liver: only ""adequate organ function"" -> 0"

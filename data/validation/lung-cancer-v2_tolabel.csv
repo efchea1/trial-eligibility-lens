@@ -33,7 +33,7 @@ Exclusion Criteria:
 * History of active primary immunodeficiency or active infection including tuberculosis, hepatitis B, hepatitis C
 * Current or prior use of immunosuppressive medication within 14 days before the first dose of diclofenac. There are exceptions to this criterion
 * Receipt of live attenuated vaccine within 30 days prior to the first dose of study medications
-* Judgment by the investigator that the patient is unsuitable to participate in the study and the patient is unlikely to comply with study procedures, restrictions and requirements",,,,,,,,,,,,,
+* Judgment by the investigator that the patient is unsuitable to participate in the study and the patient is unlikely to comply with study procedures, restrictions and requirements",0,1,1,0,1,1,0,0,0,0,0,0,0
 NCT02504346,https://clinicaltrials.gov/study/NCT02504346,,"Inclusion Criteria:
 
 1. Provision of signed and dated, written informed consent.
@@ -71,7 +71,7 @@ Exclusion Criteria:
 * Any clinically important abnormalities in rhythm, conduction or morphology of resting ECG (e.g., complete left bundle branch block, third degree heart block, second degree heart block)
 * Any factors that increase the risk of QTc prolongation or risk of arrhythmic events such as heart failure, hypokalemia, congenital long QT syndrome, family history of long QT syndrome or unexplained sudden death under 40 years of age in first degree relatives or any concomitant medication known to prolong the QT interval 12. Current or previous significant interstitial lung disease or radiation pneumonitis 13. Absolute neutrophil count \< 1.5 x 109/L 14. Platelet count \< 100 x 109/L 15. Haemoglobin \< 80 g/L 16. Alanine aminotransferase (ALT) \> 2.5 times the upper limit of normal (ULN) if no demonstrable liver metastases or \> 5 times ULN in the presence of liver metastases 17. Aspartate aminotransferase (AST) \> 2.5 times ULN if no demonstrable liver metastases or \> 5 times ULN in the presence of liver metastases 18. Total bilirubin \> 1.5 times ULN if no liver metastases or \> 3 times ULN in the presence of documented Gilbert's Syndrome (unconjugated hyperbilirubinaemia) or liver metastases 19. Creatinine \>1.5 times ULN concurrent with creatinine clearance \< 50 ml/min (measured or calculated by Cockcroft and Gault equation), 20. History of hypersensitivity of AZD9291 (or drugs with a similar chemical structure or class.
 
-  21\. Women who are pregnant or breast-feeding, or have a positive (urine or serum) pregnancy test prior to study entry 22. Judgment by the investigator that the subject should not participate in the study if the subject is unlikely to comply with study procedures, restrictions and requirements.",,,,,,,,,,,,,
+  21\. Women who are pregnant or breast-feeding, or have a positive (urine or serum) pregnancy test prior to study entry 22. Judgment by the investigator that the subject should not participate in the study if the subject is unlikely to comply with study procedures, restrictions and requirements.",0,1,1,1,1,0,1,0,0,0,0,1,0
 NCT07640789,https://clinicaltrials.gov/study/NCT07640789,75 Years,"Inclusion Criteria:
 
 1. Voluntarily sign the informed consent form and comply with the protocol requirements;
@@ -114,7 +114,7 @@ Exclusion Criteria:
 21. Positive for human immunodeficiency virus antibodies, active hepatitis B virus infection, or hepatitis C virus infection;
 22. History of severe neurological or psychiatric disorders, or a history of substance abuse, alcoholism, or drug addiction;
 23. Trial participants planning to receive or having received live vaccines within 28 days prior to study randomization;
-24. Other conditions deemed by the investigator as unsuitable for participation in this clinical trial due to complications or other reasons.",,,,,,,,,,,,,
+24. Other conditions deemed by the investigator as unsuitable for participation in this clinical trial due to complications or other reasons.",1,1,0,1,1,1,0,1,0,1,1,1,0
 NCT05703971,https://clinicaltrials.gov/study/NCT05703971,,"Inclusion Criteria:
 
 * Male or female aged ≥18 years.
@@ -147,7 +147,7 @@ Exclusion Criteria:
 * History of autoimmune disease requiring immunosuppression.
 * History of myocardial infarction or unstable angina within ≤6 months.
 * Known human immunodeficiency virus (HIV) infection or has active hepatitis infection.
-* Female who is pregnant or breastfeeding",,,,,,,,,,,,,
+* Female who is pregnant or breastfeeding",0,1,1,1,1,0,1,1,0,0,0,1,0
 NCT06249854,https://clinicaltrials.gov/study/NCT06249854,,"Inclusion Criteria:
 
 1. Patients who voluntarily decided to participate and provided written consent, after listening and understanding the detailed explanation about the clinical trial
@@ -185,7 +185,7 @@ Exclusion Criteria:
 15. Patients who received herbal medicine within 4 weeks before the first administration of IP (Bojungikgitang) and been decided that such intake affect the trial or safety of the subject at the investigator's discretion
 16. Patients who received other investigational drugs within 30 days before the first administration of IP (Bojungikgitang)
 17. Severe hypersensitivity to IP and its components (rash, redness, hives, eczema, dermatitis, itching, etc.)
-18. Patients who are not eligible for the trial at the discretion of the investigator including severe infectious diseases or organ failure, etc.",,,,,,,,,,,,,
+18. Patients who are not eligible for the trial at the discretion of the investigator including severe infectious diseases or organ failure, etc.",0,1,1,1,1,1,1,0,0,0,0,1,0
 NCT02387216,https://clinicaltrials.gov/study/NCT02387216,,"Inclusion Criteria:
 
 * Patients with a diagnosis of cytologically or histologically documented adenocarcinoma of the lung with either metastatic disease (stage IV), Stage IIIB or Stage IIIC disease not amenable to surgery with curative intent
@@ -202,7 +202,7 @@ Exclusion Criteria:
 * CTCAE grade 3 or higher peripheral neuropathy
 * Symptomatic CNS metastases or CNS metastases requiring steroids
 * Any other active malignancy requiring systemic therapy
-* Clinically significant cardiac disease",,,,,,,,,,,,,
+* Clinically significant cardiac disease",0,0,0,0,0,1,1,1,0,0,0,0,0
 NCT07465757,https://clinicaltrials.gov/study/NCT07465757,,"Inclusion Criteria:
 
 * Aged ≥18 years at signing of informed consent
@@ -214,7 +214,7 @@ Exclusion Criteria:
 
 * Prior treatment with an aurora kinase A (AURKA) specific-targeted or pan-Aurora- targeted agent, including alisertib, in any setting
 
-There are additional inclusion and exclusion criteria. The study center will determine if you meet all of the criteria.",,,,,,,,,,,,,
+There are additional inclusion and exclusion criteria. The study center will determine if you meet all of the criteria.",0,0,0,0,0,0,0,0,0,0,0,0,0
 NCT07489703,https://clinicaltrials.gov/study/NCT07489703,75 Years,"Inclusion Criteria:
 
 1. Signed ICF.
@@ -235,7 +235,7 @@ Exclusion Criteria:
 4. Active autoimmune disease requiring systemic treatment.
 5. Use of systemic immunosuppressants within 2 weeks prior.
 6. Symptomatic pleural/pericardial/ascitic effusion requiring drainage.
-7. Symptomatic, progressive, or diffusely spread CNS metastases.",,,,,,,,,,,,,
+7. Symptomatic, progressive, or diffusely spread CNS metastases.",1,0,0,0,0,0,1,1,0,0,0,0,0
 NCT06436144,https://clinicaltrials.gov/study/NCT06436144,80 Years,"Inclusion Criteria:
 
 1. Age 18 to 79 years.
@@ -251,7 +251,7 @@ Exclusion Criteria:
 
 1. Currently receiving or planning to receive other anti-cancer therapies.
 2. Having contraindications to osimertinib or etoposide.
-3. Harboring known targetable osimertinib resistance mechanisms.",,,,,,,,,,,,,
+3. Harboring known targetable osimertinib resistance mechanisms.",1,0,0,0,0,0,0,0,0,0,0,0,0
 NCT07912593,https://clinicaltrials.gov/study/NCT07912593,,"Inclusion Criteria:
 
 * Metastatic or locally advanced and unresectable solid tumor that has progressed on or after at least one available therapy.
@@ -265,7 +265,7 @@ Exclusion Criteria:
 * Has symptomatic brain or spinal metastases or a known or suspected history of untreated or uncontrolled central nervous system (CNS) involvement.
 * Has received treatment with any local or systemic anticancer therapy or investigational anticancer agent within 14 days prior to start of treatment.
 * Has toxicities from previous anticancer therapies that have not resolved to baseline levels with the exception of alopecia and peripheral neuropathy.
-* Has had radiotherapy outside the target tumor lesions within 14 days prior to start of treatment.",,,,,,,,,,,,,
+* Has had radiotherapy outside the target tumor lesions within 14 days prior to start of treatment.",0,0,0,0,0,1,1,1,0,0,0,0,0
 NCT06767514,https://clinicaltrials.gov/study/NCT06767514,,"Inclusion Criteria:
 
 * Age ≥ 18 years old at the time of enrollment
@@ -289,7 +289,7 @@ Exclusion Criteria:
 * Has pre-existing peripheral neuropathy that is ≥ Grade 2 by CTCAE version 5
 * Severe infection within 4 weeks prior to randomization
 * Major surgical procedures or serious trauma within 4 weeks prior to randomization
-* History of noninfectious pneumonia requiring systemic corticosteroids, or current interstitial lung disease",,,,,,,,,,,,,
+* History of noninfectious pneumonia requiring systemic corticosteroids, or current interstitial lung disease",0,0,0,0,0,1,1,1,0,0,0,0,0
 NCT03425331,https://clinicaltrials.gov/study/NCT03425331,,"Inclusion Criteria:
 
 * Histologically confirmed stage IV NSCLC, with no prior systemic anti-cancer therapy of any kind (including EGFR and ALK inhibitors). Prior definitive chemoradiation for locally advanced disease is permitted as long as the last administration of chemotherapy or radiation (whichever was given last) occurred at least 6 months prior to enrollment. Prior adjuvant or neoadjuvant chemotherapy for early stage lung cancer is permitted if completed at least 6 months prior to initiating study treatment.
@@ -327,7 +327,7 @@ Exclusion Criteria:
 * Participants with known positive test for hepatitis B or C indicating acute or chronic infection.
 * Participants with ≥ Grade 2 peripheral neuropathy.
 * Uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements.
-* Pregnant women are excluded from this study because ipilimumab and nivolumab are both agents with the potential for teratogenic or abortifacient effects. Because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with ipilimumab or nivolumab, breastfeeding should be discontinued if the mother is treated with ipilimumab or nivolumab. A negative serum pregnancy test is required prior to study entry.",,,,,,,,,,,,,
+* Pregnant women are excluded from this study because ipilimumab and nivolumab are both agents with the potential for teratogenic or abortifacient effects. Because there is an unknown but potential risk for adverse events in nursing infants secondary to treatment of the mother with ipilimumab or nivolumab, breastfeeding should be discontinued if the mother is treated with ipilimumab or nivolumab. A negative serum pregnancy test is required prior to study entry.",0,1,1,1,1,1,1,1,0,1,0,1,0
 NCT06971406,https://clinicaltrials.gov/study/NCT06971406,,"Inclusion Criteria:
 
 1. Have obtained written informed consent from the patient or his or her legal representative.
@@ -356,7 +356,7 @@ Exclusion Criteria:
 7. Clinically significant cardiac arrhythmias (e.g., QTc interval \>500 ms) or heart failure (left ventricular ejection fraction \<50%).
 8. Pregnant or lactating women.
 9. Patients currently participating in or having received investigational drug therapy within 2 weeks prior to enrollment.
-10. Other severe acute/chronic medical or psychiatric conditions or laboratory abnormalities that, in the investigator's opinion, may increase study-related risks, interfere with result interpretation, or compromise the patient's ability to complete the study or adhere to protocol requirements.",,,,,,,,,,,,,
+10. Other severe acute/chronic medical or psychiatric conditions or laboratory abnormalities that, in the investigator's opinion, may increase study-related risks, interfere with result interpretation, or compromise the patient's ability to complete the study or adhere to protocol requirements.",0,1,1,1,1,1,0,0,0,1,0,1,0
 NCT03083041,https://clinicaltrials.gov/study/NCT03083041,70 Years,"Inclusion Criteria:
 
 1. Subjects \>/= 18 years and \</=70 years of age at the time of Informed Consent.
@@ -381,7 +381,7 @@ Exclusion Criteria:
 8. Mental diseases and psychotropic substances abuse.
 9. Previous treatment with an trial agent within 4 weeks
 10. Proteinuria ≥ (++) or 24 hours total urine protein \> 1.0 g.
-11. Other coexisting malignant disease (except basal-cell carcinoma and carcinoma in situ of uterine cervix).",,,,,,,,,,,,,
+11. Other coexisting malignant disease (except basal-cell carcinoma and carcinoma in situ of uterine cervix).",1,1,1,0,0,1,0,1,0,1,1,0,0
 NCT07636785,https://clinicaltrials.gov/study/NCT07636785,75 Years,"Inclusion Criteria:
 
 * Histological or cytological or radiological diagnosis of advanced (unresectable and/or metastatic) HCC, MUM, RCC, NSCLC and CRC that is not responsive to standard of care (SOC), had progressed following SOC, is intolerant to SOC, or for whom the SOC is not considered appropriate by the investigator.
@@ -449,7 +449,7 @@ Exclusion Criteria:
 * Participants receiving known potent P-glycoprotein (P-gp) efflux transporter inhibitors that cannot be discontinued 3 days prior to the start of study treatment and during the course of the Phase 1 study.
 * Known immediate or delayed hypersensitivity reaction or idiosyncrasy to the study drug, or excipients.
 * Known history of uncontrolled human immunodeficiency virus (HIV) infection.
-* Any other condition that, in the opinion of the Investigator or the medical monitor, could increase the risk to the participant, interfere with study participation, or affect the proper interpretation of study results and objectives. Such conditions may include but are not limited to, active infections, uncontrolled diabetes, psychiatric illness, social situations, and concomitant therapies.",,,,,,,,,,,,,
+* Any other condition that, in the opinion of the Investigator or the medical monitor, could increase the risk to the participant, interfere with study participation, or affect the proper interpretation of study results and objectives. Such conditions may include but are not limited to, active infections, uncontrolled diabetes, psychiatric illness, social situations, and concomitant therapies.",1,1,1,1,1,1,1,1,0,1,1,1,0
 NCT04893785,https://clinicaltrials.gov/study/NCT04893785,,"Inclusion Criteria:
 
 1. 18 years and older patients.
@@ -502,7 +502,7 @@ Exclusion Criteria:
 15. Pregnant or lactating females.
 16. History of another malignancy within 2 years before study entry, except for superficial skin cancers.
 17. Serious and/or unstable pre-existing medical or psychiatric disorder, or other conditions that could interfere with subject's safety, obtaining informed consent or compliance to the study procedures.
-18. Patients on chronic treatment with drugs that are contraindicated to with cabozantinib and temozolomide treatment according to the SmPC of each product.",,,,,,,,,,,,,
+18. Patients on chronic treatment with drugs that are contraindicated to with cabozantinib and temozolomide treatment according to the SmPC of each product.",0,1,1,1,1,1,1,0,0,1,0,1,0
 NCT04235114,https://clinicaltrials.gov/study/NCT04235114,80 Years,"Inclusion Criteria:
 
 * Male or female between 18 and 80 years old.
@@ -515,7 +515,7 @@ NCT04235114,https://clinicaltrials.gov/study/NCT04235114,80 Years,"Inclusion Cri
 
 Exclusion Criteria:
 
-* Unable to tolerate 60 min of PET imaging per session.",,,,,,,,,,,,,
+* Unable to tolerate 60 min of PET imaging per session.",1,0,0,0,0,0,0,0,0,0,0,1,0
 NCT05742607,https://clinicaltrials.gov/study/NCT05742607,,"Inclusion criteria
 
 Patients are eligible to be included in the study only if all of the following criteria apply:
@@ -603,14 +603,14 @@ Patients meeting any of the following exclusion criteria will not be eligible to
 
     * Previous allogeneic bone marrow transplant
     * Non-leukocyte-depleted whole blood transfusion within 120 days before genetic sample collection.
-27. Only for patients in Cohort 2: Patients with PD-L1 expression TPS \<1% or unknown PD-L1 status.",,,,,,,,,,,,,
+27. Only for patients in Cohort 2: Patients with PD-L1 expression TPS \<1% or unknown PD-L1 status.",0,1,1,0,1,1,0,1,1,1,0,1,0
 NCT04273815,https://clinicaltrials.gov/study/NCT04273815,,"Inclusion Criteria:
 
 * 1.Understood and signed an informed consent form; 2. 18 years old and older; Eastern Cooperative Oncology Group (ECOG) performance status score of 0 to 1; life expectancy ≥12 weeks; 3.Histologically confirmed advanced non-small cell lung cancer; 4. Has received at least two systemic chemotherapy regimens which is failure or intolerance; 5. At least one measurable lesion（ based on RECIST1.1）; 6. The main organs function are normally; 7. Male or female subjects should agree to use an adequate method of contraception starting with the first dose of study therapy through 6 months after the last dose of study (such as intrauterine devices , contraceptives or condoms) ；No pregnant or breastfeeding women, and a negative pregnancy test are received within 7 days before the randomization; 8. In addition to the above criteria, the extended research phase must meet the following criteria: EGFR and ALK are negative; or patients with positive test results of EGFR and ALK are resistant or intolerant after receiving the targeted drug treatment.
 
 Exclusion Criteria:
 
-* 1\. Small cell lung cancer; 2. Other malignant tumors that have appeared or are currently present within 5 years, except for cured cervical carcinoma in situ, non-melanoma skin cancer; 3. Has received chemotherapy, surgery, radiotherapy, the last treatment from the first dose less than 4 weeks, or oral targeted drugs for less than 5 half-lives, or oral fluorouracil pyridine drugs for less than 14 days, mitomycin C and nitrosourea for less than 6 weeks; 4. Expect to use any active vaccine against infectious diseases within 28 days before the first administration or during the study period; 5. Immunosuppressive therapy with immunosuppressive agents or systemic or absorbable local hormones (dosage \> 10 mg/day prednisone or other therapeutic hormones) is required for the purpose of immunosuppression, and is still in use for 2 weeks after the first administration; 6. Active autoimmune diseases that require systemic treatment have occurred within 2 years before the first administration; 7. Hypersensitivity to TQB3804 or its excipient; 8. Has uncontrollable symptoms of brain metastases, spinal cord compression, cancerous meningitis; 9. Has unrelieved toxicity reactions ≥ grade 1 due to previous treatment; 10. Imaging (CT or MRI) shows that tumor invades large blood vessels or the boundary with blood vessels is unclear; 11. Has thyroid dysfunction that requires drug treatment within 6 months before the first administration; 12. Has multiple factors affecting oral medication; 13.Has any severe acute complications before the first administration; 14. Have participated in other clinical trials within 4 weeks before the first administration; 15. According to the judgement of the researchers, there are other factors that may lead to the termination of the study; 16. In addition to the above criteria, the extended research phase must meet the following criteria: 1) Pathologically diagnosed as central, hollow lung squamous cell carcinoma, or non-small cell lung cancer with hemoptysis ; 2) EGFR and ALK are positive untreated with relevant targeted drugs; 3) Has received anlotinib hydrochloride capsules.",,,,,,,,,,,,,
+* 1\. Small cell lung cancer; 2. Other malignant tumors that have appeared or are currently present within 5 years, except for cured cervical carcinoma in situ, non-melanoma skin cancer; 3. Has received chemotherapy, surgery, radiotherapy, the last treatment from the first dose less than 4 weeks, or oral targeted drugs for less than 5 half-lives, or oral fluorouracil pyridine drugs for less than 14 days, mitomycin C and nitrosourea for less than 6 weeks; 4. Expect to use any active vaccine against infectious diseases within 28 days before the first administration or during the study period; 5. Immunosuppressive therapy with immunosuppressive agents or systemic or absorbable local hormones (dosage \> 10 mg/day prednisone or other therapeutic hormones) is required for the purpose of immunosuppression, and is still in use for 2 weeks after the first administration; 6. Active autoimmune diseases that require systemic treatment have occurred within 2 years before the first administration; 7. Hypersensitivity to TQB3804 or its excipient; 8. Has uncontrollable symptoms of brain metastases, spinal cord compression, cancerous meningitis; 9. Has unrelieved toxicity reactions ≥ grade 1 due to previous treatment; 10. Imaging (CT or MRI) shows that tumor invades large blood vessels or the boundary with blood vessels is unclear; 11. Has thyroid dysfunction that requires drug treatment within 6 months before the first administration; 12. Has multiple factors affecting oral medication; 13.Has any severe acute complications before the first administration; 14. Have participated in other clinical trials within 4 weeks before the first administration; 15. According to the judgement of the researchers, there are other factors that may lead to the termination of the study; 16. In addition to the above criteria, the extended research phase must meet the following criteria: 1) Pathologically diagnosed as central, hollow lung squamous cell carcinoma, or non-small cell lung cancer with hemoptysis ; 2) EGFR and ALK are positive untreated with relevant targeted drugs; 3) Has received anlotinib hydrochloride capsules.",0,0,0,0,0,1,1,1,0,0,0,1,0
 NCT03901378,https://clinicaltrials.gov/study/NCT03901378,,"Inclusion Criteria:
 
 1. Be willing and able to provide written informed consent/assent for the trial.
@@ -660,7 +660,7 @@ Exclusion Criteria:
 18. Has a known history of Hepatitis B (defined as Hepatitis B surface antigen \[HBsAg\] reactive) or known active Hepatitis C virus (defined as HCV RNA \[qualitative\] is detected) infection. Note: no testing for Hepatitis B and Hepatitis C is required unless mandated by local health authority.
 19. Has received a live vaccine within 30 days prior to the first dose of study drug. Examples of live vaccines include, but are not limited to, the following: measles, mumps, rubella, varicella/zoster (chicken pox), yellow fever, rabies, Bacillus Calmette-Guérin (BCG), and typhoid vaccine. Seasonal influenza vaccines for injection are generally killed virus vaccines and are allowed; however, intranasal influenza vaccines (eg, FluMist) are live attenuated vaccines and are not allowed.
 
-    \-",,,,,,,,,,,,,
+    \-",0,0,0,1,1,1,1,1,0,1,1,1,0
 NCT05240131,https://clinicaltrials.gov/study/NCT05240131,,"Inclusion criteria:
 
 Patients must meet the following criteria for study entry:
@@ -725,7 +725,7 @@ Patients who meet any of the following criteria will be excluded from study part
 14. Patients with severe infection within 4 weeks prior to initiation of study treatment.
 15. Patients with acute neurological events (e.g., intracranial or subarachnoid haemorrhage, stroke, intracranial trauma) within 6 months of inclusion.
 16. Patients with symptomatic, untreated, or actively progressing central nervous system (CNS) metastases. A CT (with contrast if not contraindicated) or MRI scan of the head must be done at screening to evaluate CNS metastasis in all patients. An MRI scan of the brain is required to confirm or refute the diagnosis of CNS metastases at baseline in the event of an equivocal scan.
-17. No tumour specimen, obtained in the last 6 months, is available to analyse galectin expression and it is not feasible to obtain a new specimen (note: cytology samples are admissible).",,,,,,,,,,,,,
+17. No tumour specimen, obtained in the last 6 months, is available to analyse galectin expression and it is not feasible to obtain a new specimen (note: cytology samples are admissible).",0,1,1,1,1,0,1,1,0,0,0,1,0
 NCT02726568,https://clinicaltrials.gov/study/NCT02726568,75 Years,"Inclusion Criteria:
 
 * Histological or cytological confirmation of non-small cell lung cancer (NSCLC);
@@ -751,7 +751,7 @@ Exclusion Criteria:
 * Pregnancy or breast-feeding women.
 * Participate in the other anti-tumor clinical trials in 4 weeks.
 * have quit from the trail before.
-* Any other serious underlying medical, psychological and other condition that, in the judgment of the investigator, may interfere with the planned staging, treatment and follow-up, affect patient compliance or place the patient at high risk from treatment-related complications.",,,,,,,,,,,,,
+* Any other serious underlying medical, psychological and other condition that, in the judgment of the investigator, may interfere with the planned staging, treatment and follow-up, affect patient compliance or place the patient at high risk from treatment-related complications.",1,1,1,0,0,0,0,0,0,0,0,1,0
 NCT03525782,https://clinicaltrials.gov/study/NCT03525782,70 Years,"Inclusion Criteria:
 
 * MUC1 is expressed in malignancy tissues by immuno-histochemical (IHC).
@@ -773,7 +773,7 @@ Exclusion Criteria:
 * Concurrent use of systemic steroids. Recent or current use of inhaled steroids is not exclusionary.
 * Previously treatment with any gene therapy products.
 * The existence of unstable or active ulcers or gastrointestinal bleeding. Patients with portal vein vascular invasion or extrahepatic, are excluded from this study.
-* Patients with a history of organ transplantation or are waiting for organ transplantation.",,,,,,,,,,,,,
+* Patients with a history of organ transplantation or are waiting for organ transplantation.",1,1,1,1,0,0,1,1,0,1,0,1,0
 NCT04921358,https://clinicaltrials.gov/study/NCT04921358,,"Key Inclusion Criteria:
 
 1. Metastatic or unresectable locally advanced histologically or cytologically confirmed Non-Small Cell Lung Cancer (NCSLC), not amenable to treatment with curative intent
@@ -791,7 +791,7 @@ Key Exclusion Criteria:
 4. Active leptomeningeal disease for metastatic NSCLC, or uncontrolled or untreated brain metastasis.
 5. Active autoimmune diseases or history of autoimmune diseases that may relapse.
 
-NOTE: Other protocol defined Inclusion/Exclusion criteria may apply.",,,,,,,,,,,,,
+NOTE: Other protocol defined Inclusion/Exclusion criteria may apply.",0,0,0,0,0,0,1,0,0,0,0,0,0
 NCT02073682,https://clinicaltrials.gov/study/NCT02073682,,"Inclusion Criteria:
 
 * Male or female subjects with age ≥ 18 years or the otherwise legal lower age according to the country of residence;
@@ -804,7 +804,7 @@ Exclusion Criteria:
 * Thrombectomy, insertion of a caval filter, or use of a fibrinolytic agent to treat the current (index) episode of DVT and/or PE;
 * Treatment with therapeutic doses of an anticoagulant other than that used for pretreatment of the current (index) VTE episode prior to randomization;
 * Active bleeding or high risk for bleeding contraindicating treatment with LMWH or edoxaban;
-* Any other contraindication listed in the local labeling of dalteparin, enoxaparin, or edoxaban;",,,,,,,,,,,,,
+* Any other contraindication listed in the local labeling of dalteparin, enoxaparin, or edoxaban;",0,0,0,0,0,0,0,0,0,0,0,0,0
 NCT05937906,https://clinicaltrials.gov/study/NCT05937906,,"Inclusion Criteria:
 
 * Capable of giving signed informed consent which includes compliance with the requirements and restrictions listed in the informed consent form (ICF) and in this protocol. Written informed consent and any locally required authorization obtained from the patient prior to performing any protocol-related procedures, including screening evaluations.
@@ -859,7 +859,7 @@ Intranasal, inhaled, topical steroids, or local steroid injections (e.g., intra 
 
 * Receipt of live or live attenuated vaccine within 30 days prior to the first dose of IP. Note: Patients, if enrolled, should not receive live vaccine (yellow fever vaccination is forbidden) whilst receiving IP and up to 30 days after the last dose of IP.
 * Female patients who are pregnant or breastfeeding or male or female patients of reproductive potential who are not willing to employ effective birth control from screening to 180 days after the last dose of treatment. (Contraceptive requirements: Male patients must use a condom during treatment and for 3 months after the last dose when having sexual intercourse with a pregnant woman or with a woman of childbearing potential. Female partners of male patients should also use a highly effective form of contraception if they are of childbearing potential.)
-* Known allergy or hypersensitivity to any of the study drugs or any of the study drugs excipients",,,,,,,,,,,,,
+* Known allergy or hypersensitivity to any of the study drugs or any of the study drugs excipients",0,0,0,1,1,1,1,1,1,1,0,1,0
 NCT07629960,https://clinicaltrials.gov/study/NCT07629960,,"Inclusion Criteria:
 
 1. Pathologically confirmed diagnosis of metastatic Kirsten rat sarcoma viral oncogene homolog (KRAS)-mutant pancreatic ductal adenocarcinoma (PDAC), non-small cell lung cancer (NSCLC), or colorectal cancer (CRC) with evidence of a single KRAS G12C, G12D, G12V, G12A, G12S, or G13D mutation in tumor tissue or circulating tumor deoxyribonucleic acid (ctDNA).
@@ -874,7 +874,7 @@ Exclusion Criteria:
 3. Have received prior targeted treatment(s) against KRAS, including pan-KRAS inhibitors, multi-RAS inhibitors, mutant-selective KRAS inhibitors, and RAS or KRAS degraders.
 4. Active or uncontrolled systemic infection, such as tuberculosis, Hepatitis B virus (HBV), Hepatitis C virus (HCV), or Human immunodeficiency virus (HIV).
 
-The above information is not intended to contain all considerations relevant to a patient's potential participation in a clinical trial.",,,,,,,,,,,,,
+The above information is not intended to contain all considerations relevant to a patient's potential participation in a clinical trial.",0,0,0,1,1,1,1,1,0,0,0,0,0
 NCT06671379,https://clinicaltrials.gov/study/NCT06671379,75 Years,"Inclusion Criteria:
 
 1. Age 18 to 75 years old (inclusive), Female or male
@@ -899,7 +899,7 @@ Exclusion Criteria:
 9. Arterial/venous thrombotic events within 3 months prior to the first study dose
 10. History of immunodeficiency, including a positive HIV test
 11. Presence of active hepatitis B or C;
-12. History of allergic reactions to any component of study treatment or severe allergic reactions to other monoclonal antibodies.",,,,,,,,,,,,,
+12. History of allergic reactions to any component of study treatment or severe allergic reactions to other monoclonal antibodies.",1,0,0,1,1,1,1,1,0,0,0,0,0
 NCT04905550,https://clinicaltrials.gov/study/NCT04905550,75 Years,"Inclusion Criteria:
 
 1. Age 18-75 years old (calculated from the time when the subject signed the informed consent), both male and female.
@@ -974,7 +974,7 @@ Exclusion Criteria:
 4. Allergic reactions and adverse drug reactions:Study drugs with CYP3A4 inhibition agents, inducers, or drugs with a narrow therapeutic window that are CYP3A4-sensitive substrates were used within 7 days before the first administration.
 5. Patients receiving concurrent chemotherapy were excluded.
 6. Excludes subjects with mental illness, alcoholism, inability to quit smoking, drug or substance abuse.
-7. At the discretion of the Investigator, exclude subjects with history or current evidence of any disease, treatment or laboratory anomaly that may confuse study results, interfere with subjects' participation in the study procedure, or is not in the best interest of subjects' participation in the study.",,,,,,,,,,,,,
+7. At the discretion of the Investigator, exclude subjects with history or current evidence of any disease, treatment or laboratory anomaly that may confuse study results, interfere with subjects' participation in the study procedure, or is not in the best interest of subjects' participation in the study.",1,1,1,1,1,1,0,1,0,1,1,1,0
 NCT07489716,https://clinicaltrials.gov/study/NCT07489716,75 Years,"Inclusion Criteria:
 
 1. Aged 18-75 years
@@ -994,4 +994,4 @@ Exclusion Criteria:
 4. Uncontrolled tumor-related pain;
 5. Adverse events (AEs) from prior therapy not recovered to CTCAE Grade ≤1;
 6. History of interstitial lung disease;
-7. Severe cardiovascular/cerebrovascular diseases;",,,,,,,,,,,,,
+7. Severe cardiovascular/cerebrovascular diseases;",1,0,0,0,0,1,1,1,0,0,0,0,0
