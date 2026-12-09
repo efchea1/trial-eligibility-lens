@@ -1,0 +1,1009 @@
+nct_id,url,max_age,criteria,human_age_upper,human_kidney,human_liver,human_hiv,human_hepatitis,human_prior_cancer,human_brain_mets,human_performance,human_weight,human_psychiatric,human_substance,human_pregnancy,human_language
+NCT07721467,https://clinicaltrials.gov/study/NCT07721467,120 Years,"* INCLUSION CRITERIA:
+
+In order to be eligible to participate in this study, an individual must meet all of the following criteria:
+
+* Capacity to provide informed consent.
+* Stated willingness to comply with all study procedures and availability for the duration of the study.
+* Male or female, age \>= 65 years old.
+* Cognitive Status:
+
+  * Early-stage AD population: Meets the 2024 Alzheimer s Association Workgroup revised criteria for diagnosis and staging of AD (symptomatic cognitive impairment consistent with amnestic MCI or mild AD dementia) with a CDR score of 0.5-1 (including 0.5 for the memory box) and a Montreal Cognitive Assessment (MoCA) score of 20-25.
+  * Cognitively normal population: No cognitive impairment based on history and examination, with a CDR score of 0 and MoCA score \>= 26.
+* For participants with early-stage AD, evidence of underlying AD pathology by the only FDA-approved blood-based test, Lumipulse G p217-Tau/Abeta42 ratio \>= 0.00738. Alternatively, participants who previously underwent amyloid PET or CSF testing for diagnosis of AD (to qualify for treatment with anti-amyloid monoclonal antibodies or for any other reason) may provide report of the amyloid PET scan or results of CSF analysis compatible with underlying AD pathophysiology; Lumipulse G p217-Tau/Abeta42 will still be measured to maintain consistency in study assessments, but values \< 0.00738 will not disqualify them.
+* Absence of serious neuropsychiatric symptoms, defined as a score of 0 on Delusions and Hallucinations items and a score \<= 2 on Anxiety, Aggression, Irritability, and Disinhibition items of the Neuropsychiatric Inventory Questionnaire (NPI-Q).
+* Acetylcholinesterase inhibitors and/or memantine are permitted (alone or in combination) provided the dose(s) have been stable for (Bullet) 6 weeks prior to screening and remain stable through the psilocybin dosing period and primary outcome assessments, unless a change is medically necessary.
+* Concurrent pharmacotherapy with a single selective serotonin reuptake inhibitor (SSRI), serotonin and norepinephrine reuptake inhibitor (SNRI), tricyclic anti-depressant (TCA) or monoamine oxidase inhibitor (MAOI) is allowed if the participant is willing and able to taper off this medication after Visit 1 (Screening) and stay off it for a washout period of at least 7 +/- 2 days prior to Visit 2 (Baseline) and at least 14 +/- 2 days prior to Visit 3 (for the Psilocybin + Cognitive Training group) or Visit 4 (for the Cognitive Training alone group). Bupropion (\<= 300 mg/day) is permitted without taper or washout if the dose has been stable for \>= 6 weeks before screening.
+* Absence of active suicidal ideation with plan/intent and no suicidal behavior within the past 6 months, as defined by Columbia-Suicide Severity Rating Scale (C-SSRS) of 0 or 1. Participants with passive ideation (severity 1) may be included only if risk is judged low, a safety plan is documented, and there is no suicidal behavior in the prior 6 months.
+* For the early-stage AD population, participation of a study partner who is willing and able to serve as a medical history informant, accompany participants during visits, and provide psychological support following psilocybin sessions. For the cognitively normal population, participation of a study partner will be encouraged, but not mandated as eligibility criterion.
+* Ability to take oral medication.
+* Pregnancy prevention:
+
+  * Participants of childbearing potential must have a negative urine pregnancy test at screening and prior to psilocybin on Visits 3 and 7, and agree to use highly effective birth control beginning at least 14 days before any psilocybin dosing day and continuing through 30 days after the last psilocybin dose.
+  * Male participants with partners of childbearing potential must agree to use condoms and to ensure their partner uses a highly effective contraceptive method during the same window. Sperm donation is not permitted during the study and for 30 days after the last psilocybin dose.
+
+EXCLUSION CRITERIA:
+
+An individual who meets any of the following criteria will be excluded from participation in this study:
+
+-Medical history
+
+--Neurological disorders (besides AD): Brain disorders, either previously diagnosed or revealed through screening exams or baseline neuroimaging, including:
+
+* Stroke (except single asymptomatic old lacune)
+* Transient Ischemic Attack (TIA) within the past year, unless work-up shows no ongoing risk
+* Extensive microvascular pathology or microbleeds
+* Multiple sclerosis or demyelinating disorders
+* Parkinson s disease or movement disorders (e.g., Multiple Systems Atrophy, Progressive Supranuclear Palsy)
+* Brain tumors
+* History of meningitis or encephalitis
+* History of moderate/severe traumatic brain injury (Glasgow Coma Scale \<= 12)
+* Other dementias
+* Epilepsy
+
+Stable, mild neurological conditions (e.g., migraine, essential tremor, peripheral neuropathy) may be allowed at the discretion of the medically responsible investigator.
+
+--Psychiatric disorders:
+
+* Current or past moderate-to-severe mood disorders
+* History of psychotic disorders unless remote, short-lived, and directly attributable to medication misuse or overdose
+* Active suicidal ideation (C-SSRS severity 2-5) within the past 1 month or any suicidal behavior within the past 6 months; or current elevated acute risk in the opinion of the medically responsible investigator
+* Severe PTSD, defined as a Primary Care PTSD Screen for DSM-5 (PC-PTSD-5) score \>= 4 in men or \>= 3 in women
+* Anxiety or personality disorders, if moderate to severe, as determined by the medically responsible investigator.
+
+Mild depression and/or anxiety may be permitted if successfully treated with psychotherapy and/or single anti-depressant. Participants taking a single SSRI, SNRI, TCA, or MAOI may still be eligible only if they are willing and able to taper off this medication after Visit 1 (Screening) and complete a washout period of at least 7 +/- 2 days prior to Visit 2 (Baseline) and at least 14 +/- 2 days prior to Visit 3 (for the Psilocybin + Cognitive Training group) or Visit 4 (for the Cognitive Training alone group). Tapering requires participant agreement, prescribing-clinician agreement, and investigator determination of no elevated risk. A written taper/monitoring plan and point of contact must be documented. Weekly safety check-ins will assess discontinuation symptoms, mood/anxiety, sleep, and suicidality. If clinically significant worsening occurs, taper may be slowed, paused, stopped, or the participant excluded for safety.
+
+* Cardiovascular conditions:
+
+  * Any history of coronary artery disease
+  * Clinically significant electrocardiographic (EKG) abnormalities (e.g., atrial fibrillation/flutter, QTc \> 450 ms, evidence of myocardial infarct history, high-grade conduction disease, or other rhythm/conduction abnormalities). For EKG abnormalities other than QTc \> 450 ms, clinical significance may be corroborated by transthoracic echocardiogram (TTE).
+  * Uncontrolled hypertension (systolic blood pressure (SBP) \> 150 mmHg or diastolic blood pressure (DBP) \> 95 mmHg) confirmed after \>=5 minutes seated rest using 3 readings averaged.
+  * Resting heart rate (HR) 55 bpm or \> 100 bpm or clinically significant arrythmia: HR will be assessed concurrently with the blood pressure protocol above.
+  * Clinically significant cardiomyopathy (e.g., hypertrophic, dilated, restrictive) or heart failure
+  * Moderate to severe valvular heart disease (valvulopathy) or pulmonary hypertension
+* Metabolic disorders:
+
+  * Insulin-dependent diabetes mellitus
+  * Renal impairment (eGFR \< 60 ml/min/1.73 m2)
+  * Liver function tests \> 2x upper limit of normal
+* Infectious \& Hematologic Conditions:
+
+  * Positive HIV, HBV, or HCV status
+  * Anemia (HGB \< 12 g/dL in men, \< 11 g/dl in women)
+* Poor venous access
+
+  -Medications Exclusions
+* Absolute
+
+  * Typical \& atypical antipsychotics
+  * Multiple antidepressants medications (i.e., combinations of SSRIs, SNRIs, MAOIs, TCAs and bupropion). Bupropion (\<= 300 mg/day) is permitted without taper or washout if the dose has been stable for \>= 6 weeks before screening.
+* Relative
+
+  * Benzodiazepines and non-benzodiazepine sedative-hypnotics (e.g., zolpidem, eszopiclone):
+
+    * Regular use: participants must be willing and able to taper off and remain off for at least 14 +/- 2 days prior to Visit 3 (for the psilocybin + cognitive training group) or Visit 4 (for the cognitive training alone group), due to potential confounding effects on EEG recordings and sleep architecture and potential attenuation of the acute psilocybin experience. Because benzodiazepine withdrawal can cause clinically significant symptoms (and, rarely, seizures), tapering must be gradual. Discontinuation schedule will be directed by the medically responsible investigator in coordination with the prescribing clinician per participant wishes; participants with evidence of physiologic dependence or for whom safe tapering is not feasible within the study timeline will not be eligible for further study participation.
+    * Intermittent PRN use: participants may be eligible if they can hold these medications for at least 72 hours prior to each psilocybin dosing session (for the psilocybin + cognitive training group) and avoid use during the overnight EEG recording window.
+  * Sleep-inducing medications (e.g., trazodone, sedative-hypnotics) should not be taken for at least 14 +/- 2 days before Visit 3 (for the psilocybin + cognitive training group) or Visit 4 (for the cognitive training alone group) (due to potential confounding effects on EEG recordings and sleep architecture)
+  * Melatonin (and similar over-the-counter sleep aids) should not be taken for at least 72 hours prior to Visit 3 (for the psilocybin + cognitive training group) or Visit 4 (for the cognitive training alone group), due to potential confounding effects on EEG recordings
+  * Mood stabilizers (e.g., lithium), long-acting opioids (unless they are willing and able to taper off after Visit 1 (Screening) and have stayed off for a washout period of at least 7 +/- 2 days prior to Visit 2 (Baseline) and at least 14 +/- 2 days prior to Visit 3 (for the psilocybin + cognitive training group)). Participants taking lithium will be eligible only if (i) lithium is being used for a condition where supervised discontinuation is clinically appropriate (e.g., augmentation for unipolar depression or another non-bipolar indication), (ii) there is no history of bipolar disorder/mania, and (iii) the prescribing clinician confirms that a gradual taper and washout can be completed safely before baseline/dosing. During any lithium taper/washout, participants will be monitored for symptom recurrence and safety concerns; if relapse risk is unacceptable, participants will be excluded from further study participation.
+  * Sildenafil, tadalafil, or similar medications should not be taken within 72 hours of psilocybin administration (for the psilocybin + cognitive training group)
+  * UGT1A10 and 1A9 inhibitors (e.g., diclofenac, probenecid) should not be taken within 72 hours of psilocybin administration (for the psilocybin + cognitive training group)
+  * Alkaline phosphatase inhibitors (e.g., cinacalcet) should not be taken within 72 hours of psilocybin administration (for the psilocybin + cognitive training group)
+  * Serotonin agonists (e.g., migraine medications like triptans) should not be taken within 72 hours of psilocybin administration (for the psilocybin + cognitive training group)
+  * Serotonergic supplements, such as St. John s Wort, should not be taken within 72 hours of psilocybin administration (for the psilocybin + cognitive training group)
+
+For the purposes of these medication criteria, regular use means scheduled/daily use or PRN use on \>= 3 days per week over the prior 4 weeks. Intermittent PRN use means \<= 1 day per week on average over the prior 4 weeks (and no evidence of physiologic dependence, in the judgment of the medically responsible investigator).
+
+* Substance Use History
+
+  * Psychedelic substance use within the past year by self-report. This criterion aims to minimize potential confounding effects of recent psilocybin exposure on study outcomes.
+  * Positive urine drug screen for substances of use, including cannabis (THC), cocaine, amphetamines, methamphetamines, MDMA (ecstasy), opioids, phencyclidine (PCP), barbiturates, and benzodiazepines.
+
+    * Participants with a positive urine screen for benzodiazepines may be eligible only if they hold a valid prescription and the participant s use pattern meets the protocol s benzodiazepine criteria (intermittent PRN use). Eligibility will be determined based on prescription verification and medication history, and participants must comply with required holds/tapers (e.g., intermittent PRN users must hold benzodiazepines for \>= 72 hours prior to each psilocybin dosing session and avoid use during overnight EEG recording windows; regular users must complete a taper and be off benzodiazepines for at least 14 +/- 2 days prior to required visits). Because benzodiazepine metabolites may remain detectable after discontinuation, a positive screen alone will not be grounds for exclusion or discontinuation from the study.
+    * Participants testing positive for cannabis (THC) may be eligible for re-screening after a 4-8-week washout period.
+* Anti-Amyloid Monoclonal Antibodies
+
+  * Participants actively receiving FDA-approved IV or SC anti-amyloid monoclonal antibodies (including lecanemab, donanemab, or aducanumab) will be excluded.
+  * Participants who previously received any anti-am...",,,,,,,,,,,,,
+NCT02913664,https://clinicaltrials.gov/study/NCT02913664,85 Years,"Inclusion Criteria:
+
+1. Age 60-85, all races/ethnicities, and both sexes are eligible.
+2. a) A positive family history of dementia defined as having at least one first-degree relative with a history of AD or other type of dementia,or b) having subjective cognitive decline.
+3. Mini-Mental State Exam (MMSE) ≥ 26 to exclude gross dementia.
+4. Must lead a sedentary lifestyle defined by not having an ""active"" rating on Rapid Assessment of Physical Activity (RAPA), i.e., score below 6 on RAPA.
+5. a) Individuals treated for HTN with 110 ≤ SBP ≤ 130 mmHg; or b) Individuals with SBP \> 130 and SBP \< 180 (If an individual, not treated for HTN, has a SBP ≥ 125 mmHg, consider rescreening after 24 hours).
+6. Willingness to be randomized into the treatment groups and ability to return to clinic for follow-up visits over 24 months.
+7. Fluency in English, adequate visual and auditory acuity to allow neuropsychological testing.
+8. Participants must have a regular healthcare provider.
+9. Physical ability to undergo exercise training; able to walk 10 minutes without pain.
+
+Exclusion Criteria:
+
+1. Clinically documented history of stroke, focal neurological signs or other major cerebrovascular diseases based on clinical judgment or MRI/CT scans such as evidence of infection, infarction or other brain lesions.
+2. Diagnosis of AD or other type of dementia, or significant neurologic diseases such as Parkinson's disease, seizure disorder, multiple sclerosis, history of severe head trauma or normal pressure hydrocephalus.
+3. Evidence of severe major depression (GDS \> 12, may be rescreened after 12 weeks or longer if evidence of reactive depression or temporary mood disturbances) or clinically significant psychopathology(e.g. psychosis and schizophrenia); if hospitalized in past year, can be rescreened in 6 months; or presence of a major psychiatric disorder that in the investigator's opinion, could interfere with adherence to research assessments or procedures.
+4. Unstable heart disease based on clinical judgment (e.g., heart attack/cardiac arrest, cardiac bypass procedures within previous 6 months and congestive heart failure),or other severe medical conditions.
+5. History of atrial fibrillation and evidence on ECG with any of the following: active symptoms of persistent palpitation, dizziness, history of syncope, chest pain, dyspnea, orthopnea, shortness of breath at rest, or paroxysmal nocturnal dyspnea within the past 6 months; resting heart rate of \< 30 or \> 110 bpm; taking class I or III anti-arrhythmic drugs including flecanide, propafenone, dronedarone, sotalol, dofetilide, and amiodarone; or clinical concerns for safely participating in exercise and lowering blood pressure.
+6. Systolic BP equal or greater than 180 mmHg and/or diastolic BP equal or greater than 110 mmHg, may be rescreened in 1 week.
+7. Orthostatic hypotension, defined as the third standing SBP \< 100mmHg, may be rescreened after 2 weeks.
+8. History of significant autoimmune disorders such as systemic lupus erythematosus, rheumatoid arthritis, or polymyalgia rheumatic.
+9. Significant history of alcoholism or drug abuse within the last five years.
+10. Uncontrolled diabetes mellitus, defined as hemoglobin A1C \> 7.5%, or requiring insulin treatment.
+11. Regularly smoking cigarette within the past year.
+12. Women with a potential for pregnancy, lactation/child bearing (2 year post- menopausal or surgically sterile to be considered not child bearing potential).
+13. Participant enrolled in another investigational drug or device study, either currently or within the past 2 months.
+14. Severe obesity with BMI ≥ 45; clinical judgment should be applied in all cases to assess patient safety and anticipated compliance.
+15. Allergy to angiotensin receptor blockers (ARBs), i.e., drugs that have a suffix ""-sartan"".
+16. Allergy to other study drugs or their ingredients; for example, clinical history or self-reported allergy or intolerance to atorvastatin.
+17. Abnormal screening laboratory tests (e.g., liver ALT and AST \> 3 x ULN, CK \> 3 x ULN, GFR \< 30 or Hct \< 28%); may be rescreened after 2 weeks or longer.
+18. A medical condition likely to limit survival to less than 3 years.
+19. Participant has any condition(s) judged by the study investigator to be medically inappropriate, risky or likely to cause poor study compliance. For example:
+
+    1. Plans to move outside the clinic catchment area in the next 2 years;
+    2. Significant concerns about participation in the study from spouse, significant other, or family members;
+    3. Lack of support from primary health care provider;
+    4. Residence too far from the study clinic site such that transportation is a barrier including persons who require transportation assistance provided by the study clinic funds for screening or randomization visits;
+    5. Residence in a nursing home; persons residing in an assisted living or retirement community are eligible if they meet the other criteria.
+    6. Other medical, psychiatric, or behavioral factors that, in the judgment of the site PI or clinician, may interfere with study participation or the ability to follow the study Protocol.
+    7. Couples or significant partners who live together cannot be enrolled or participate simultaneously in the study.
+20. Lack of approval from participant's regular healthcare providers, i.e. a signed letter of agreement for the participants to be enrolled in rrAD.",,,,,,,,,,,,,
+NCT04270175,https://clinicaltrials.gov/study/NCT04270175,,"Inclusion Criteria:
+
+* Diagnosis of primary AL amyloidosis of tissue
+* Relapsed and/or refractory AL amyloidosis
+* Has received daratumumab or Faspro in any prior line of therapy
+* Prior pomalidomide exposure allowed if ≥ PR achieved and no disease progression occurred within 60 days of last dose received
+* Measurable disease
+* Able to give voluntary written consent
+* Eastern Cooperative Oncology Group performance status and/or other performance status 0, 1, or 2.
+* Absolute neutrophil count (ANC) ≥ 1,000/mm3 and platelet count ≥ 75,000/mm3.
+* Total bilirubin ≤ 1.5 × the upper limit of the normal range (ULN) (Total bilirubin ≥ 1.5 x ULN is acceptable if bilirubin is fractionated and direct bilirubin \<35%)
+* Alanine aminotransferase (ALT) and aspartate aminotransferase (AST) ≤ 3 × ULN.
+* eGFR ≥ 20 mL/min/1.73 m2 (as calculated by Modified Diet in Renal Disease (MDRD) formula)
+
+Exclusion Criteria:
+
+* Non-AL amyloidosis
+* Clinically overt myeloma
+* Prior exposure to non-daratumumab anti-CD38 monoclonal antibodies.
+* Clinically significant cardiac disease
+* Severe obstructive airway disease
+* Female patients who are lactating or have a positive serum pregnancy test during the screening period
+* Planned high-dose chemotherapy and autologous stem cell transplantation within 6, 28-day treatment cycles after starting on treatment.
+* Failure to have fully recovered (ie, ≤ Grade 1 toxicity) from the reversible effects of prior chemotherapy.
+* Major surgery within 14 days before enrollment.
+* Radiotherapy within 14 days before enrollment.
+* Infection requiring systemic intravenous antibiotic therapy or other serious infection within 14 days before study enrollment. Systemic treatment, within 14 days before the first dose, with strong CYP3A inducers (rifampin, rifapentine, rifabutin, carbamazepine, phenytoin, phenobarbital, see Appendix 11.7), or use of Ginkgo biloba or St. John's wort.
+* Positive for human immunodeficiency virus (HIV), hepatitis B, and hepatitis C
+* Diagnosed or treated for another malignancy within 2 years before study enrollment or previously diagnosed with another malignancy and have any evidence of residual disease. Patients with nonmelanoma skin cancer or carcinoma in situ of any type are not excluded if they have undergone complete resection.",,,,,,,,,,,,,
+NCT06544616,https://clinicaltrials.gov/study/NCT06544616,75 Years,"Inclusion Criteria:
+
+* Elevated brain tau pathology defined as Braak 3 region of interest standardized uptake value ratio (ROI SUVR) greater than (\>) 1.1 (or equivalent based on emerging data) on a screening tau PET scan, reviewed centrally by a qualified reader to enrich for probability of disease progression during the study
+* Clinical Dementia Rating (CDR) global score of 0 at screening and baseline
+* Mini Mental State Examination (MMSE) greater than or equal to (\>=) 27 (with educational adjustment) at screening
+* Able to read and write and with a minimum 5 years of formal education as reported by participant and study partner at screening
+* A participant must be of non-childbearing potential
+
+Exclusion Criteria:
+
+* History consistent with or known autosomal dominant AD (mutation identified in the family and/or participant)
+* Fulfills diagnostic criteria for Alzheimer's Dementia or non-Alzheimer's Dementia, including, but not limited to Frontotemporal Dementia (FTD), Diffuse Lewy Body Dementia (DLBD), Vascular Dementia (VAD), alcoholic dementia, Parkinson's dementia, Korsakov, Creutzfeldt-Jakob or other prion diseases, Posterior Cortical Atrophy
+* Diagnosis of Mild Cognitive Impairment (MCI)
+* Vitamin B12 or folate levels below the central laboratory lower limit of normal, unless the investigator determines that supplementation is not required after randomization
+* History of or current neurological disease other than preclinical AD that may make interpretation of possible new neurological signs or symptoms difficult",,,,,,,,,,,,,
+NCT06470061,https://clinicaltrials.gov/study/NCT06470061,90 Years,"Inclusion Criteria:
+
+* 50-90 years of age at screening.
+* Male or female
+* Any race or ethnicity.
+* Provide written informed consent.
+* Availability for the duration of the study.
+* Ability to speak, read, and understand English.
+* Ability to take oral medication and be willing to adhere to the RQC regimen.
+* Have adequate literacy, vision, and hearing for neuropsychological testing at screening
+
+Exclusion Criteria:
+
+* MMSE score 0-25, indicating more than subtle cognitive abnormalities
+* CDR-SB score \> 0, indicating functional impairment
+* Clinical diagnosis of any non-Alzheimer's disease (AD) type of mild cognitive impairment (MCI) or dementia
+* Taking pharmaceutical anti-Aβ monoclonal antibodies (i.e., Leqembi, Aduhelm).
+* Participation in another clinical study with an investigational product during the last 90 days.
+* Presence of hepatic disease or kidney disease
+* Clinically significant or unstable hematologic, cardiovascular, pulmonary, gastrointestinal, endocrine metabolic, or other systemic disease.
+* Diagnosis of gastrointestinal or stomach condition including but not limited to irritable bowel syndrome (IBS), ulcerative colitis, peptic ulcers, Crohn's disease, gastroesophageal reflux disease, gastritis, severe dyspepsia, and intestinal malabsorption.
+* Clinically significant abnormal values in hematology, coagulation and platelet function, clinical chemistry, or urinalysis at screening (such as those with prolonged prothrombin time (PT), anemia, low neutrophil or platelet count, elevated liver function tests, low glomerular filtration rate).",,,,,,,,,,,,,
+NCT02783573,https://clinicaltrials.gov/study/NCT02783573,85 Years,"Inclusion Criteria:
+
+* Participant must meet the National Institute on Aging (NIA) and the Alzheimer's Association (AA) (NIA-AA) criteria for probable AD dementia.
+* MMSE score of 20 to 26 inclusive at screening visit.
+* For a diagnosis of mild AD dementia, participant must have a CDR global score of 0.5 or 1, with the memory box score ≥0.5 at screening.
+* Evidence of amyloid pathology.
+* The participant must have a reliable study partner with whom he/she cohabits or has regular contact.
+
+Exclusion Criteria:
+
+* Significant and/or current neurological disease affecting the central nervous system, other than AD, that may affect cognition or ability to complete the study, including but not limited to, other dementias, repetitive head trauma, serious infection of the brain, Parkinson's disease, epilepsy, or cervicocranial vascular disease.
+* Participants with any current primary psychiatric diagnosis other than AD if, in the judgment of the investigator, the psychiatric disorder or symptom is likely to confound interpretation of drug effect, affect cognitive assessment, or affect the participant's ability to complete the study. Participants with history of schizophrenia or other chronic psychosis are excluded.
+* Within 1 year before the screening visit or between screening and randomization, any of the following: myocardial infarction; moderate or severe congestive heart failure, New York Heart Association class III or IV; hospitalization for, or symptoms of, unstable angina; syncope due to orthostatic hypotension or unexplained syncope; known significant structural heart disease (such as, significant valvular disease, hypertrophic cardiomyopathy); or hospitalization for arrhythmia.
+* Congenital QT prolongation.
+* Intermittent second- or third-degree atrioventricular (AV) heart block or AV dissociation or history of ventricular tachycardia.
+* A corrected QT (QTcF) interval measurement \>470 milliseconds (men and women) at screening (as determined at the investigational site).
+* History of malignant cancer within the last 5 years.
+* History of vitiligo and/or current evidence of post-inflammatory hypopigmentation.
+* Calculated creatinine clearance \<30 milliliters per minute (Cockcroft-Gault formula; Cockcroft and Gault 1976) at screening.
+* Currently enrolled in any other clinical trial involving an investigational product or any other type of medical research judged not to be scientifically or medically compatible with this study.",,,,,,,,,,,,,
+NCT05004688,https://clinicaltrials.gov/study/NCT05004688,85 Years,"Inclusion Criteria:
+
+1. Individuals between the ages of 55-85;
+2. MCI or moderate dementia due to AD as defined by the 2011 NIA-AA Workgroup recommendations;
+3. MoCA ≥ 8 at screening;
+4. Global CDR between 0.5-2 (inclusive) at screening;
+5. Amyloid and/or tau biomarkers indicative of AD pathology;
+6. Education level, English language skills and literacy indicates subject will be able to complete all assessments;
+7. Has a study partner who, in the investigator's judgement, has frequent, direct contact with the participant at least several days a week, can accompany the participant to all visits, and is also able to provide information to study investigator/staff;
+8. Willing and able to complete all assessment and study procedures, including blood and lumbar punctures, and clinical assessments;
+9. If on cholinesterase inhibitor and/or memantine, doses are stable for 3 months prior to baseline;
+10. Negative test results for HIV antibody and Tuberculosis (QuantiFERON) at screening;
+11. No prior BCG exposure either through birth vaccinations (born in North American) or BCG bladder cancer treatment.
+
+Exclusion Criteria:
+
+1. History of chronic infectious disease, such as HIV or untreated or active hepatitis;
+2. History of tuberculosis, positive interferon-gamma release assay (IGRA, also known as the QuantiFERON-TB test), including a test with a high reactivity to mycobacteria of non-tuberculosis variety;
+3. Prior BCG vaccination, positive T-spot tuberculosis test or a T-spot test showing significant Mycobacteria exposure;
+4. A positive SARS-CoV-2 PCR result within 3 months of screening, or known close contact with a confirmed COVID-19 positive person or symptoms highly suspicious for COVID-19 (per CDC guidelines) within 1 month of screening, including fever, cough, shortness of breath, chills, muscle pain, new loss of taste or smell, vomiting or diarrhea, and/or sore throat, based on clinician's judgment;
+5. History of treatment with metformin within the past one year;
+6. Treatment with other investigational agents which, at the discretion of the investigator, interfere with safety and/or study outcomes;
+7. Current treatment with immunosuppressants (calcineurin inhibitors, corticosteroids, or biological or cytotoxic immunosuppressants, or disease or condition likely to require high dose steroid or immunosuppressive therapy);
+8. Other conditions or treatments associated with increased risk of infections or treatment with immunosuppressive medications for any reason;
+9. Current treatment with aspirin \> 160 mg/day or chronic, daily NSAIDs;
+10. Current (as of time of study screening) or chronic use of antibiotics;
+11. History of keloid formation;
+12. Living with someone who is immunosuppressed and/or at high risk for infectious diseases (for example, HIV+ or taking immunosuppressive medications for any reason), or in a job (e.g. healthcare) in which the subject works with immunosuppressed populations;
+13. Other/confounding neurological or psychiatric condition, unstable medical or psychiatric conditions, contraindications to BCG use and lab abnormalities or concurrent medication use posing risk for BCG or study procedures;
+14. Laboratory abnormalities in B12, Folate, TSH, or other common laboratory parameters that may contribute to cognitive dysfunction per clinician judgment;
+15. Laboratory abnormalities in CBC, electrolytes, LFTs, BUN, Cr, total serum immunoglobulins, ESR, CRP, or urinalysis posing risk to treatment with BCG per clinician judgment;
+16. Laboratory abnormalities in PT-INR, which would pose a risk to performing the lumbar puncture procedure;
+17. Discontinuation of cholinesterase inhibitor or memantine within one month (28 days) prior to baseline visit;
+18. Females who are pregnant, lactating or of child-bearing potential;
+19. If male with female partner(s) of childbearing potential, unwilling or unable to adhere to contraception requirements specified in the protocol.
+20. Administration of live vaccine within 30 days of screening visit or BCG immunizations
+21. Administration of non-live vaccine within 14 days of screening visit or BCG immunizations
+22. If participating in optional MRI: Existing contraindication to MRI per MGH Athinoula A. Martinos Center research guidelines",,,,,,,,,,,,,
+NCT06052163,https://clinicaltrials.gov/study/NCT06052163,85 Years,"Inclusion Criteria:
+
+* Mild cognitive impairment or mild dementia due to Alzheimer's disease.
+* Alzheimer's disease medications are planned to remain stable throughout.
+* Willingness and ability to complete all aspects of the study including assessments, neuropsychological testing, and MRI.
+
+Exclusion Criteria:
+
+* Clinically significant abnormalities in screening laboratory tests
+* Chronic liver disease
+* Renal insufficiency
+* Poorly managed hypertension
+* Participants taking the following concomitant medications, based on the current Prescribing Information for bumetanide: lithium, drugs with ototoxic potential, drugs with nephrotoxic potential, probenecid, and indomethacin.",,,,,,,,,,,,,
+NCT05124561,https://clinicaltrials.gov/study/NCT05124561,,"Inclusion Criteria:
+
+* Adult volunteers aged 18 years and above who have received 1 dose of intramuscular Ad5-nCoV \> 56 days at the enrollment.
+* Volunteers who have provided informed consent and signed the informed consent form.
+* Volunteers who are able and willing to comply with the requirements of the clinical study protocol, and can complete the entire follow-up period of this study.
+
+Exclusion Criteria:
+
+* Allergic to the active ingredient, any non-active ingredient, or substances used in the manufacturing process, or developed an allergy to similar vaccines in the past.
+* History of severe anaphylactic reaction to vaccines (e.g., acute anaphylactic reactions, angioedema, dyspnea).
+* History or family history of seizures, epilepsy, encephalopathy, or psychosis.
+* Severe nasal or oral diseases, such as acute rhinitis (sinusitis), allergic rhinitis, oral ulcers, throat redness, and swelling.
+* History of a definite diagnosis of COVID-19.
+* Positive SARS-CoV-2 N antibody rapid screening kit (IgG and IgM) results.
+* Received COVID-19 vaccine other than Ad5-nCoV.
+* Axillary temperature \> 37.0°C.
+* Severe cardiovascular diseases, such as arrhythmia, conduction block, myocardial infarction, or severe hypertension and cannot be controlled by drugs.
+* Lung function abnormalities such as asthma, chronic obstructive pulmonary disease, and pulmonary fibrosis.
+* Acute febrile illness, symptoms of upper respiratory tract infection, or infectious diseases.
+* Severe chronic diseases, or diseases of the progressive stage that cannot be steadily controlled, such as diabetes or thyroid disorders.
+* Asplenia or functional asplenia.
+* Thrombocytopenia or other coagulation disorder.
+* Received immunosuppressant or immunomodulatory therapy (continuous oral or intravenous infusion for more than 14 days), anti-allergic therapy, cytotoxic therapy within the past 6 months. Inhalational and local steroids are allowed.
+* Received blood products within 4 months before receiving the investigational vaccine.
+* Received other vaccines within the past 14 days or plan to receive other vaccines 14 days after scheduled immunization with the investigational vaccine.
+* Volunteers under antituberculous treatment or with active tuberculosis.
+* Received blood/plasma products or immunoglobulin 60 days before immunization with the investigational vaccine or planned to receive blood/plasma products or immunoglobulin during the entire study period.
+* Females who are positive for the urine pregnancy test, pregnant, or breastfeeding, or females who plan to conceive within 3 months (urine pregnancy test will only be performed in female volunteers of childbearing age).
+* Volunteers who are judged by the investigator with any contradiction to the study protocol or affected the signing of informed consent due to various medical, psychological,social, or other conditions.",,,,,,,,,,,,,
+NCT04241068,https://clinicaltrials.gov/study/NCT04241068,90 Years,"Key Inclusion Criteria:
+
+Core Treatment Period:
+
+* Participant was participating in an aducanumab clinical study at the time of the announcement of early termination (feeder studies).
+* Has one care partner who, in the Investigator's opinion, has adequate contact with the participant as to be able to provide accurate information about the participant's cognitive and functional abilities.
+
+LTE Treatment Period:
+
+* Participant must have completed the Core study period (Week 102) and adequately tolerated 10 mg/kg of aducanumab during the Core study period in the opinion of the Investigator.
+* Has one informant/care partner who, in the Investigator's opinion, has frequent and sufficient contact with the participant as to be able to provide accurate information about the participant's cognitive and functional abilities.
+
+Key Exclusion Criteria:
+
+Core Treatment Period:
+
+* Any medical or neurological condition (other than Alzheimer's Disease) that might be a contributing cause of the participant's cognitive impairment.
+* Stroke or any unexplained loss of consciousness within 1 year prior to Screening.
+* Clinically significant unstable psychiatric illness in past 6 months.
+* History of unstable angina, myocardial infarction, advanced chronic heart failure, or clinically significant conduction abnormalities within 1 year prior to Screening.
+* A seizure event that occurred after the last visit of the feeder study and before Screening for this study.
+* Evidence of impaired liver function as shown by an abnormal liver function profile at Screening.
+* History of or known seropositivity for HIV.
+* Clinically significant systemic illness or serious infection within 30 days prior to or during Screening.
+* Contraindications to having a brain magnetic resonance imaging (MRI).
+
+LTE Treatment Period:
+
+* Any medical or psychiatric contraindication or clinically significant abnormality that, in the opinion of the Investigator, will substantially increase the risk associated with the participant's enrollment in and completion of the study.
+
+Note- Other protocol defined Inclusion/Exclusion criteria may apply.",,,,,,,,,,,,,
+NCT02720445,https://clinicaltrials.gov/study/NCT02720445,90 Years,"Inclusion Criteria:
+
+1. Participant must have a subjective memory concern as reported by participant, study partner, or clinician
+2. Abnormal memory function documented by scoring within the education adjusted ranges on the Logical Memory II subscale (Delayed Paragraph Recall) from the Wechsler Memory Scale - Revised:
+
+   * less than or equal to 11 for 16 or more years of education
+   * less than or equal to 9 for 8 - 15 years of education
+   * less than or equal to 6 for 0 - 7 years of education
+3. Mini-Mental State Exam score between 24 and 30, inclusive
+4. Clinical Dementia Rating (CDR) Global = 0.5. Memory Box score must be at least 0.5
+5. General cognition and functional performance sufficiently preserved such that a diagnosis of Alzheimer's disease dementia cannot be made by the site physician at the time of the screening visit
+6. Age 55-90 (inclusive)
+7. Stable permitted medications for 4 weeks or longer as specified in Section 6, including:
+
+   • Memantine and cholinesterase inhibitors are allowable if stable for 12 weeks prior to screen
+8. Geriatric Depression Scale score of less than or equal to 14
+9. Study Partner is available who has frequent contact with the participant (e.g. an average of 10 hours per week or more), and can accompany the participant to most visits to answer questions about the participant
+10. Adequate visual and auditory acuity to allow neuropsychological testing
+11. Good general health with no additional diseases/disorders expected to interfere with the study
+12. Participant is not pregnant, lactating, or of childbearing potential (i.e. women must be two years post-menopausal or surgically sterile)
+13. Completed six grades of education or has a good work history
+14. Fluent in English or Spanish
+
+Exclusion Criteria:
+
+1. Regular use of tobacco products within the past year, such as smoking (cigarettes, pipes, cigars, etc.) or use of other nicotine products (chewing tobacco, e-cigarettes, nicotine patches, gum, sprays, etc.).
+2. Any significant neurologic disease such as Alzheimer's disease dementia, Parkinson's disease, multi-infarct dementia, Huntington's disease, normal pressure hydrocephalus, brain tumor, progressive supranuclear palsy, seizure disorder, subdural hematoma, multiple sclerosis, or history of significant head trauma followed by persistent neurologic deficits or known structural brain abnormalities.
+3. Major depression, bipolar disorder as described in DSM-V within the past 1 year or psychotic features, agitation or behavioral problems within 3 months, which could lead to difficulty complying with the protocol
+4. History of schizophrenia (DSM V criteria)
+5. History of alcohol or substance abuse or dependence within the past 2 years (DSM V criteria)
+6. Clinically significant or unstable medical condition, including uncontrolled hypertension, uncontrolled diabetes, or significant cardiac, pulmonary, renal, hepatic, endocrine, or other systemic disease in the opinion of the Investigator, may either put the participant at risk because of participation in the study, or influence the results, or the participant's ability to participate in the study.
+7. Has had a history within the last 5 years of a primary or recurrent malignant disease with the exception of non-melanoma skin cancers, resected cutaneous squamous cell carcinoma in situ, basal cell carcinoma, cervical carcinoma in situ, or in situ prostate cancer with normal prostate-specific antigen post-treatment
+8. Clinically significant abnormalities in B12 or TFTs (Thyroid Function Tests) that might interfere with the study. A low B12 is exclusionary, unless the required follow-up labs (homocysteine (HC) and methylmalonic acid (MMA)) indicate that it is not physiologically significant.
+9. Clinically significant abnormalities in screening laboratories or ECG.
+10. Residence in skilled nursing facility.
+11. Use of any excluded medication as described in the protocol, including:
+
+    * Use of centrally acting anti-cholinergic drugs
+    * Use of any investigational drugs within 30 days or 5 half-lives, whichever is longer, prior to screening.
+12. For CSF sub-study participants, a current blood clotting or bleeding disorder, or significantly abnormal PT or PTT (partial thromboplastin time) at screening
+13. For MRI sub-study participants, contraindications for MRI studies, including claustrophobia, the presence of metal (ferromagnetic) implants, or cardiac pacemaker.
+14. Patients whom the Site PI deems to be otherwise ineligible.",,,,,,,,,,,,,
+NCT04770220,https://clinicaltrials.gov/study/NCT04770220,80 Years,"Inclusion Criteria:
+
+* Clinical diagnosis of MCI or Mild Dementia due to AD consistent with the National Institute on Aging-Alzheimer's Association (NIA-AA) Working Group Criteria.
+* Homozygous for the ε4 allele of the apolipoprotein E gene (APOE4/4).
+* MMSE score at Screening of 22 to 30 (inclusive).
+* CDR - Global score of 0.5 or 1 and CDR Memory Box Score of ≥ 0.5.
+* RBANS delayed memory index score ≤ 85.
+* Evidence of progressive memory loss over the last 12 months per investigator assessment
+
+Exclusion Criteria:
+
+* Brain magnetic resonance imaging (MRI) indicative of significant abnormality per central reader, other than AD related atrophy. Computed tomography (CT) scan acceptable for subjects who cannot undergo MRI.
+* Diagnosis of neurodegenerative disorder other than AD.
+* Diagnosis of major depressive disorder (MDD) within one year prior to screening.
+* Currently taking memantine or has taken memantine within 12 weeks prior to the Baseline Visit.
+* History of suicidal behavior within one year prior to screening or has ongoing suicidal ideation.
+* History of seizures, excluding febrile seizures of childhood or a single distant seizure (\> 5 years).
+* Medically confirmed history of recent cerebral infarct or transient ischemic attack within one year prior to screening.",,,,,,,,,,,,,
+NCT06847321,https://clinicaltrials.gov/study/NCT06847321,80 Years,"Inclusion Criteria:
+
+* AD according to the National Institute on Aging-Alzheimer's Association criteria.
+* MMSE scores corresponding to mild and moderate AD.
+* Saliva rinse sample positive for P. gingivalis.
+* Plasma pTau217 above cutoff.
+* Subject and caregiver have provided full written informed consent.
+* Background symptomatic therapy with acetylcholinesterase inhibitors, and/or memantine, are allowed if the dose has been stable for 90 days and no changes are planned during the study.
+* Modified Hachinski score ≤4 at screening.
+
+Exclusion Criteria:
+
+* History of cancer requiring systemic therapy in last 5 years.
+* Evidence of a clinically significant, unstable cardiovascular, pulmonary, renal, hepatic, gastrointestinal, neurologic, or metabolic disease within 6 months prior to screening.
+* Unstable angina, uncompensated and/or symptomatic congestive heart failure (Grade 2 or higher on the New York Heart Association scale) or myocardial infarction within 6 months.
+* Acute or poorly controlled blood pressure \>180 mmHg systolic or \>100 mmHg diastolic at screening visit.
+* History or current evidence of major neurological or psychiatric illness such as schizophrenia, bipolar disorder, Parkinson's Disease, other.
+* Currently being treated with anti-amyloid beta antibodies or other disease-modifying treatments for dementia.
+* Other criteria in the Investigator's judgement that may interfere with the ability to participate in the study.",,,,,,,,,,,,,
+NCT07392723,https://clinicaltrials.gov/study/NCT07392723,,"Inclusion Criteria:
+
+* Age 60 years or older
+* Have amnestic Mild Cognitive Impairment (MCI) - memory problems that do not interfere with daily life.
+* Carry at least one APOE4 gene allele (determined by a blood test).
+* Be fluent in English or Spanish.
+* Have a study partner (family member or friend) who can provide information about daily function.
+* Have the ability to give informed consent and comply with study visits and procedures.
+
+Exclusion Criteria:
+
+* A diagnosis of dementia or any other brain disease that significantly affects thinking or memory (e.g., Alzheimer's disease, Parkinson's disease, schizophrenia, epilepsy, traumatic brain injury).
+* History of stroke or other major neurological condition.
+* Short life expectancy due to end-stage disease or other serious medical condition.
+* Active cancer treatment that could interfere with study participation.
+* Allergy or sensitivity to flaxseed oil or corn oil.
+* Current use of flaxseed, flax oil, or fish oil supplements more than once per week.
+* MRI contraindications, such as pacemakers, metallic implants, or severe claustrophobia.
+* Current or past history of prostate cancer, regardless of remission status, OR a prostate-specific antigen (PSA) level \> 20 ng/mL at screening.
+* Use of experimental Alzheimer's treatments (e.g., amyloid monoclonal antibodies) unless on a stable regimen as confirmed by the treating physician.",,,,,,,,,,,,,
+NCT07741526,https://clinicaltrials.gov/study/NCT07741526,84 Years,"Inclusion Criteria:
+
+1. Subject has provided informed consent for participation in trial.
+2. Subject is male or female, aged 50 or older but younger than 85.
+
+   1. Female Subjects:
+
+      * Of child-bearing potential in the age range of 50-60 years who are still menstruating, are willing to perform a pregnancy test at screening visit, V1 (Baseline) and at each subsequent visit and adhere to contraception requirements.
+      * Of nonchildbearing Potential (WONCBP), women in the following categories are considered WONCBP: Premenopausal female permanently sterile due to one of the following (for the purpose of this study): Women who have documented hysterectomy, documented bilateral salpingectomy, documented bilateral oophorectomy
+      * Postmenopausal female is defined as no menses for 12 months. If confirmation is needed, a high follicle stimulating hormone (FSH) level in the postmenopausal range will be used to confirm a postmenopausal state in women not using hormonal contraception or hormonal replacement therapy (HRT). Females on HRT and whose menopausal status is in doubt must discontinue HRT to allow confirmation of postmenopausal status before study enrollment.
+   2. Male subjects:
+
+      * Male subjects with female partners of child-bearing potential who are willing or able to adhere to contraception requirements, or male subjects with documented infertility.
+3. Subject has MCI or mild dementia due to Alzheimer´s disease according to Jack 2024 with a CDR of 0.5 or 1.0 receiving standard AD care (SOC) (65).
+4. Subject has an MMSE score of \>21 \< 28
+5. Subject is willing to have a baseline and follow up blood tests according to the schedule of assessments, for up to 12 months.
+6. Subject has a pTau 217 value of \> 0.35 pg/ml
+7. Subject is willing and able to undergo MRI, and amyloid PET scan evaluations of the brain, which fulfill the following requirements:
+
+   1. PET amyloid brain load \>32 centiloids
+   2. MRI \<8 micro bleeds
+8. Subject has a spouse/close relative/caregiver as study partner who lives with him/her or supervises subject care. The caregiver must be willing to accompany the subject to all study visits and able to give informed consent for their own participation and be able to read and write.
+9. If taking concomitant medications, treated with stable doses of drugs essentially required for chronic medical conditions which do not lead to exclusion, during a period of at least 3 months prior to screening, and dose regimen is expected to remain stable during the conduct of the study.
+10. Subject is able to read, write, speak clearly for the cognitive tests, with eyesight and hearing sufficient to enable completion of the cognitive tests.
+
+Exclusion Criteria:
+
+1. Subject has MRI evidence evaluated by central read of
+
+   1. Brain abnormality caused by other neurological disease than AD including but not limited to vascular disease (vascular dementia), acute or subacute cerebral hemorrhage, large-vessel stroke, brain tumors, inflammatory immunological or metabolic disorders.
+   2. More than 7 microbleeds, multiple lacunes or any lacune in strategically important location, Grade 2 and 3 white matter lesions, any focal area of superficial siderosis or medical implants or foreign bodies unsuitable for MRI.
+2. Subject has moderate or severe dementia, defined as CDR of ≥ 2.0
+3. Subject has clinically significant illness, mental or physical, that, in the opinion of the investigator, might confound the results of the study, pose additional risk to the Subject by their participation, or prevent/impede the subject from completing the study.
+4. Subject has known sensitivity to NAC/NACA.
+5. Known or recently suspected (3 months) excessive alcohol or drug abuse.
+6. History of liver disease.
+7. There is any concern by the investigator regarding the subject's safety, compliance, or suitability with respect to his/her participation in the study.
+8. Use of NAC or other investigational drugs at the time of enrollment, or within 5 half-lives of enrollment, or within 14 days, whichever is longer.
+9. Subjects who are or have been on AD immunotherapy.
+10. Any suicidal ideation or suicidal behavior in the C-SSRS (C-SSRS score \> 0)",,,,,,,,,,,,,
+NCT05557409,https://clinicaltrials.gov/study/NCT05557409,90 Years,"Inclusion Criteria:
+
+* Diagnosis of probable Alzheimer's disease (AD) based on the 2011 National Institute on Aging-Alzheimer Association (NIA-AA) criteria.
+* Diagnosis of clinically significant agitation resulting from probable AD according to the International Psychogeriatric Association (IPA) provisional definition of agitation.
+
+Exclusion Criteria:
+
+* Patient has dementia predominantly of non-Alzheimer's type.
+* Unable to comply with study procedures.
+* Medically inappropriate for study participation in the opinion of the investigator.",,,,,,,,,,,,,
+NCT07873463,https://clinicaltrials.gov/study/NCT07873463,110 Years,"Inclusion Criteria:
+
+* The participant is at least 50 years of age
+* The participant (or a legally authorized representative of the participant) has read, signed, and dated an informed consent form (ICF) before any study procedures are performed.
+* The participant has been referred for PET imaging with VIZAMYL (flutemetamol F 18 injection) to estimate amyloid β neuritic plaque density for a) evaluation of suspected AD or other causes of cognitive decline and/or b) assessment of participant eligibility for amyloid β-directed therapy for MCI or mild AD as described in the prescribing information of the therapeutic products.
+* The participant is able and willing to comply with all study procedures, including lying supine and still in the PET scanner for at least 60 minutes (approximately 2.5 hours total per imaging session, including a break that will be approximately 30 minutes).
+* The participant is surgically sterile (has had documented bilateral oophorectomy, bilateral salpingectomy, hysterectomy, bilateral orchidectomy, and/or vasectomy with confirmation of success), postmenopausal (cessation of menses for more than 1 year), or:
+
+  1. If the participant can become pregnant, the participant must:
+
+     * use a highly effective method of contraception from Screening until 30 days after the last dose of flutemetamol F 18 injection,
+     * have negative results for serum or urine human chorionic gonadotropin pregnancy tests performed at Screening and on the imaging days (with the result known before each administration), and
+     * agree not to harvest or donate eggs until at least 30 days after the last dose of IMP.
+  2. If the participant can impregnate another person and has a sexual partner who can become pregnant, the participant and partner must use adequate contraception from Screening until 90 days after the last dose of flutemetamol F 18 injection, and the participant must agree not to harvest or donate sperm from screening through 90 days after the last dose of flutemetamol F 18 injection. If the participant has a sexual partner who is already pregnant, both the participant and the partner must provide written informed consent, and both must agree to abstain from any form of sexual contact for at least 24 hours after flutemetamol F 18 injection administration, and both must agree that once sexual contact resumes, they will use condoms until at least 90 days after administration of the last dose of flutemetamol F 18 injection.
+
+Exclusion Criteria:
+
+* The participant received or plans to receive another IMP within 30 days before signing informed consent until the end of participation in this study.
+* The participant has been treated with, or is being treated with, any medicinal product (drug, biologic, or device) believed to be disease-modifying with regard to MCI or AD (such as an anti-amyloid drug), or initiation of such a medical product cannot be postponed until the participant is no longer in this study.
+* Including participation in this study, the participant will have received \>50 mSv total radiation exposure from medical procedures/tests in the past 12 months.
+* The participant has had a procedure (therapeutic or diagnostic) involving a radioisotope and it is not possible to wait at least 4 disintegration half-lives before PET imaging.
+* The participant has a measured or estimated glomerular filtration rate (eGFR) \<60 mL/min/1.73 m2 based on eligibility serum laboratory assessments.
+* The participant has a total bilirubin level \>1.5X the upper limit of normal (ULN) and/or an aspartate transaminase (AST; serum glutamic-oxaloacetic transaminase \[SGOT\]) level \>3X ULN, and/or an alanine transaminase (ALT, serum glutamic-pyruvic transaminase \[SGPT\]) level \>3X ULN based on eligibility serum laboratory assessments.
+* Except for the participant's cognitive impairment, the participant has a history or current evidence of any condition, therapy, or other circumstance that might confound the results of the study, interfere with participation for the full duration of the study, or put the participant at undue risk as judged by the investigator, such that it is not in the best interest of the participant to participate in this study.
+* The participant has known/suspected structural abnormalities such as a space-occupying lesion or medical devices such as stents, coils, or electrodes in any key region that may interfere with PET imaging or interpretation/analysis of image data.
+* The participant is pregnant, planning to become pregnant, or lactating.
+* The participant has known or suspected diabetes.
+* The participant is not willing or able to fast completely (except for water and any required medications) for at least 6 hours before administration of IMP until after the post-dose blood samples have been collected on each imaging day.
+* The participant has known or suspected allergy or hypersensitivity to either IMP or any of their ingredients (including PS80).
+* The participant was previously enrolled in this study.",,,,,,,,,,,,,
+NCT05980949,https://clinicaltrials.gov/study/NCT05980949,90 Years,"Inclusion Criteria:
+
+* Must have completed study KAR-031 (CN012-0026), KAR-032(CN012-0027), or CN012-0056. This Inclusion criterion is not applicable for Protocol Amendment 07 or later versions.
+* Can understand the nature of the study and protocol requirements and provide a signed informed consent (IC) form before any study assessments are performed. If the subject is deemed not competent to provide IC, both the following requirements for consent must be met:
+
+  1. The subject's legally acceptable representative (LAR) must provide IC
+  2. The subject must provide informed assent
+* Must have stable living environment. At entry into this study, or any time during the study, if a subject needs to relocate from home, a residential assisted-living facility, or other stable location to a nursing home facility, the Sponsor/Medical Monitor must approve the subject's participation in the study.
+
+Exclusion Criteria:
+
+* Significant or severe medical conditions that, in the opinion of the Investigator, could jeopardize the safety of the subject, ability to complete or comply with the study procedures or validity of the study results.
+* Clinically significant abnormalities, including any finding(s) from the ECG, laboratory tests, physical examination, or vital signs, at the EOT visit of Study KAR-031 (Visit 19), Study KAR-032 (Visit 12), Study CN012-0056 (Visit 12) that the Investigator, in consultation with the Medical Monitor, are considered to jeopardize the safety of the subject.
+* Subjects participating in another investigational drug or device study or planning on participating in another clinical study during the duration of KAR-033.
+* Other protocol-defined Inclusion/Exclusion criteria apply.",,,,,,,,,,,,,
+NCT02760602,https://clinicaltrials.gov/study/NCT02760602,85 Years,"Inclusion Criteria:
+
+* Has a diagnosis by the study investigator of a clinical syndrome of cognitive impairment consistent with prodromal AD per International Working Group (IWG) diagnostic criteria or mild cognitive impairment (MCI) due to AD per National Institute on Aging-Alzheimer's Association (NIA-AA) diagnostic criteria.
+* Scores 17-28 on Montreal Cognitive Assessment (MoCA) at screening.
+* Scores \<27 on free recall cutoff score from the Free and Cued Selective Reminding Test (FCSRT) (Picture version) at screening.
+* Scores ≤4 on Modified Hachinski Ischemia Scale (MHIS).
+* Scores \>0 on the Functional Activities Questionnaire (FAQ).
+* Has a florbetapir positron emission tomography (PET) scan or cerebrospinal fluid (CSF) result at screening consistent with the presence of amyloid pathology.
+
+Exclusion Criteria:
+
+* Has had MRI or computerized tomography (CT) of brain within previous 2 years showing pathology that would be inconsistent with a diagnosis of AD.
+* Has known allergy to humanized monoclonal antibodies.
+* Has an ongoing clinically significant laboratory abnormality, as determined by the investigator.
+* Has screening MRI with results showing \>4 amyloid related imaging abnormalities H (ARIA-H) micro-hemorrhages or presence of ARIA-E.
+* Has any contraindications for MRI studies, including claustrophobia, the presence of metal (ferromagnetic) implants, or a cardiac pacemaker that is not compatible with MRI.
+* Has received treatment with a stable dose of an acetylcholinesterase (AChEI) inhibitor or memantine for less than 2 months before randomization. (If a participant has recently stopped AChEIs and/or memantine, he or she must have discontinued treatment at least 2 months before randomization.)",,,,,,,,,,,,,
+NCT02431468,https://clinicaltrials.gov/study/NCT02431468,85 Years,"Inclusion Criteria:
+
+* Written informed consent from caregiver and subject (if possible) or legally acceptable representative if different from caregiver
+* Male and female subjects 55-85 years of age inclusive
+* Cognitive deficit present for at least 2 years that meet the diagnostic criteria for probable Alzheimer's
+* Mini Mental State Exam (MMSE-2) score of 4-15
+* Patients must be able to perform at least one item on the Severe Impairment Battery Scale
+* Neuroimaging (computerized tomography (CT) or Magnetic Resonance Imaging (MRI)) within the last 24 months consistent with a diagnosis of probable Alzheimer's disease (AD)
+* Reliable caregiver(s) or informant(s) who attends the subject at least an average of 3 hours or more per day for 3 or more days per week
+* Adequate vision and motor function to comply with testing
+* If taking drugs approved for treatment of Alzheimer's disease (e.g. cholinesterase inhibitors, memantine), must be on a stable dose for at least 3 months prior to entry into study and the dose must not change during the study unless a change is required due to an adverse event or a clinically significant change in the patient's status.
+
+Exclusion Criteria:
+
+* Dementia due to any condition other than AD, including vascular dementia (Rosen-modified Hachinski lschemic score ≥ 5)
+* Evidence of significant central nervous system (CNS) vascular disease on previous neuroimaging including but not limited to: cortical stroke, multiple infarcts, localized single infarcts in the thalamus, angular gyrus, multiple lacunar infarcts or extensive white matter injury
+* Clinically significant neurologic disease or condition other than AD, such as cerebral tumor, chronic subdural fluid collections, Huntington's Disease, Parkinson's Disease, normal pressure hydrocephalus, or any other diagnosis that could interfere with assessment of safety and efficacy
+* Evidence of clinically significant unstable cardiovascular, pulmonary, renal, hepatic, gastrointestinal, neurologic, or metabolic disease within the 6 months prior to enrollment
+* Poorly controlled diabetes, at the discretion of the Principal Investigator
+* Creatinine clearance (CL) of \<45ml/min
+* Use of an active Alzheimer's vaccine within 2 years prior to screening
+* Use of a monoclonal antibody for treatment of AD within 1 year prior to screening
+* Any medical or psychiatric condition that is likely to require initiation of additional medication or surgical intervention during the course of the study
+* Use of an investigational drug within 30 days prior to screening
+* Prior exposure to bryostatin, or known sensitivity to bryostatin or any ingredient in the study drug
+* Any other concurrent medical condition, which in the opinion of the PI makes the subject unsuitable for the clinical study",,,,,,,,,,,,,
+NCT06721156,https://clinicaltrials.gov/study/NCT06721156,90 Years,"Inclusion Criteria:
+
+* Has mild to moderate Alzheimer's Disease (AD) dementia (ie, Stage 4 or Stage 5 AD) based on the Alzheimer's Association Revised Criteria for Diagnosis and Staging of Alzheimer's Disease
+* Has a Mini-Mental State Examination (MMSE) score of 12 to 24 (inclusive)
+* Is using acetylcholinesterase inhibitors (AChEI) therapy for management of AD dementia
+* Has a designated study partner who can fulfill the requirements of this study. The study partner will need to spend sufficient time with the participant to be familiar with their overall function and behavior and be able to provide adequate information about the participant needed for the study including, knowledge of functional and basic activities of daily life, work/educational history, cognitive performance, emotional/psychological state, and general health status
+
+Exclusion Criteria:
+
+* Has a known history of stroke or cerebrovascular disease
+* Has diagnosis of a clinically relevant central nervous system (CNS) disease other than AD dementia or other condition that negatively impacts cognition or cognitive status chronically
+* Has structural brain disease
+* Has a history of seizures or epilepsy
+* Has any other major CNS trauma, or infections that affect brain function (eg, Human immunodeficiency virus (HIV), syphilis, and/or neurological sequelae of Coronavirus disease caused by severe acute respiratory syndrome coronavirus 2 (COVID-19), including impact on cognition)
+* Has major medical illness or unstable medical condition
+* Has a history of malignancy
+* Resides in a nursing home or assisted care facility with need for direct continuous medical care and nursing supervision (with protocol-specified exceptions)
+* Has liver disease, including but not limited to chronic viral hepatitis, nonviral hepatitis, cirrhosis, malignancies, autoimmune liver diseases",,,,,,,,,,,,,
+NCT03903211,https://clinicaltrials.gov/study/NCT03903211,85 Years,"Inclusion Criteria:
+
+1. General Subject Inclusion Criteria
+
+   In order to be eligible for participation in this trial, the subject must:
+   * Be ≥ 40 and \< 85 years of age at the Screening Visit.
+   * Be able to read at a 6th grade level or equivalent, (as determined by the investigator, and must have a history of academic achievement and/or employment sufficient to exclude mental retardation.)
+   * Be able to speak, read, hear, and understand the language of the trial staff, and the informed consent form, and possess the ability to respond verbally to questions, follow instructions, and complete questionnaires and detailed neuropsychological test.
+   * Have results of clinical laboratory tests/physical examination, vital signs, and ECG within normal limits (at 90 days prior to \[18F\]PI-2620 positron emission computed tomography) or clinically acceptable to the investigator at screening.
+   * If female, not be of childbearing potential as indicated by one of the following
+   * Each subject (or legal representative) must sign the informed consent form in accordance with local requirements after the scope and nature of the investigation have been explained to them, and before screening assessments.
+2. Cognitively normal individuals
+3. Subjects with Mild Cognitive Impairment
+4. Subjects with Alzheimer Disease
+
+Exclusion Criteria:
+
+The subject must be excluded from participating in the trial if the subject fulfil any single criteria described below:
+
+1. General Exclusion Criteria
+
+   * Based on the investigators' judgement, if the patient is not capable of communicating with the site personnel, if the patient is not proficient in the language in which the psychometric tests will be completed, or if the patient is not sufficient for compliance with the study procedures.
+   * The patient has an abnormal physical examination or abnormal laboratory test results at the screening that are clinically significant to affect results of the research, as judged by the investigator.
+   * If the patient has or is suspicious of having a hypersensitivity or allergy to \[18F\] PI-2620 or its derivatives.
+   * The patient is pregnant, is attempting to become pregnant, or is nursing (breast-feeding) children.
+   * The patient has a history of alcoholism or drug dependency/abuse within the last 2 years before screening.
+   * The patient has contraindications to undergo positron emission computed tomography or MRI, which include but are not restricted to the examples below: claustrophobia, cardiac pacemaker, metal devices around the eye or spinal cord, cochlear implant, etc.) at the screening visit.
+   * The patient has been treated with any investigational medicinal product (IMP) within 1 years prior to the screening visit.
+2. Cognitively normal individuals
+3. Subjects with Mild Cognitive Impairment
+4. Subjects with Alzheimer Disease",,,,,,,,,,,,,
+NCT06052254,https://clinicaltrials.gov/study/NCT06052254,,"Inclusion Criteria:
+
+1. Voluntarily provide written informed consent (subject or legally authorized representative \[LAR\]).
+2. Male or female, residing in a care facility.
+3. Has a diagnosis of dementia of probable Alzheimer's Disease (AD) based on National Institute on Aging and the Alzheimer's Association (NIA-AA) criteria (2018). The clinical diagnosis of ""probable Alzheimer's Disease (AD)"" will be based on the 2018 National Institute on Aging-Alzheimer's Association (NIA-AA) diagnostic criteria, which includes patient biomarker data as part of the research diagnosis (Jack et al., 2018). If patient biomarker data are unavailable, per the 2018 NIA-AA diagnostic criteria, the clinical diagnosis of probable AD will be based on the 2011 NIA-AA criteria (McKhann et al., 2011).
+4. Had two or more episodes (using a 7-day lookback period) of agitation that impairs social activities, requires staff or medical intervention, or impairs ability for functional activities of daily living at Screening.
+5. Had an ABS total score ≥ 22 at least once during Day -4 to Day -1 when assessing eligibility on Day 1 Pre-randomization.
+6. Has gone a minimum of 1 week with no change in medication prior to Screening.
+7. Has a score of ≤ 23 on the Mini-Mental State Examination (MMSE) at Screening.
+8. Female subjects who are:
+
+   1. Not pregnant, not lactating, and not planning to become pregnant during the study or for 1 menstrual cycle thereafter and
+   2. Surgically sterile; or postmenopausal (ie, amenorrhea for ≥2 years as reported by subject/caregiver; postmenopausal status will be confirmed with FSH test); or have a monogamous partner who is surgically sterile; or have a same gender sex partner; or is using double-barrier contraception; or practicing abstinence; or using an insertable, injectable, transdermal, or combination oral contraceptive for 3 months prior to the study, during the study, and for 1 month following the study.
+9. Male subjects who have female sex partners of childbearing potential must be surgically sterile or commit to use a reliable method of birth control during the study and for 1 month following the study. Reliable contraception is defined as: A tubal ligation, condom with spermicidal gel, an approved hormonal contraceptive such as oral contraceptives, emergency contraception used as directed, patches, implants, injections, rings, or hormone releasing or copper intrauterine device (IUD).
+10. Has a body weight \> 50 kg, and body mass index of 20 to 38 kg/m2, inclusive.
+11. Subject or LAR able to understand the study procedures, comply with all study procedures, and agree to participate in the study program for its full duration.
+12. Has lived in facility for at least 7 days prior to screening and will remain in facility through the completion of Follow-Up assessments.
+
+Exclusion Criteria:
+
+1. Has a known sensitivity to dexmedetomidine or any excipient in the DMTS/placebo.
+2. Has a skin abnormality (eg, scar, tattoo) or unhealthy skin condition (eg, burns, wounds) at the DMTS/matching placebo application site, according to examination by the investigator at screening.
+3. Has a clinically significant abnormal clinical laboratory test value as determined by the investigator.
+4. Has agitation caused by acute intoxication.
+5. Has significant risk of suicide or homicide per investigator's assessment, or any patient with an answer of ""yes"" to Items 4 or 5 on the Columbia-Suicide Severity Rating Scale (C-SSRS).
+6. Has a history of or positive test results for the human immunodeficiency virus (HIV), hepatitis B, or hepatitis C.
+7. Has a clinically significant history or clinically significant manifestation of any of the following, as determined by the investigator: a renal (including an estimated glomerular filtration rate \[eGFR\] below the appropriate age- and gender-specific range \[see Section 8.1.3.2\]), hepatic (including any evidence of ascites and/or a Child-Pugh hepatic impairment score \> 6 \[Appendix G\]), cardiovascular, metabolic, neurologic, or psychiatric condition; congestive heart failure, peptic ulcer, gastrointestinal bleeding, or other condition that may preclude participation in the study.
+8. Has a history of physician-diagnosed migraine, frequent non-vascular headaches (\> 5 per month), seizures, or are currently taking anticonvulsants.
+9. Has a history of syncope or other syncopal attacks.
+10. Has present and/or significant history of postural hypotension (determined through examination by the investigator or designee) or history of severe dizziness or fainting on standing in the opinion of the investigator.
+11. Has evidence of a clinically significant 12-lead ECG abnormality.
+12. Has an average heart rate \< 60 or \> 100 bpm, systolic blood pressure (BP) \< 90 or \> 140 mmHg, or diastolic BP \< 60 or \> 90 mmHg, measured in 3 sequential positions (supine after 5 minutes; sitting after 1 minute; and standing after 2 minutes) and after the sequence has been completed 3 times.
+13. Has a history of alcohol abuse or prescription/illicit drug abuse within the previous 5 years.
+14. Has positive results on the urine drug screen or alcohol breath test indicative of drugs of abuse or alcohol use at screening.
+15. Is receiving concurrent therapy that can interfere with the evaluation of efficacy or safety, such as any drug that in the investigator's opinion may exert significant synergistic interactions with dexmedetomidine.
+
+    Medications with potential cardiac effects (eg, hypotension, bradycardia) and medications that may cause sedation (such as quetiapine \[Seroquel®\]), are permissible if the subject has been on a stable dose for a minimum of 30 days prior to Screening and the investigator deems it appropriate.
+
+    Medications given for the treatment of chronic agitation are permissible if the subject has been on a stable dose for a minimum of 30 days prior to Screening.
+16. Uses any natural health products (including chaparral, comfrey, germander, jin bu huan, kava, pennyroyal, skullcap, St. John's wort, or valerian, and excluding vitamins or mineral supplements) within 7 days prior to study drug administration and throughout the study, unless in the opinion of the investigator or designee the product will not interfere with the study procedures or data integrity or compromise the safety of the subject.
+17. Had symptoms of an upper respiratory tract infection within 7 days prior to dosing of the study drug.
+18. Utilized oral or injectable corticosteroids within 7 days prior to dosing of the study drug (intranasal and topical corticosteroid use during this time period is allowed).
+19. Received any investigational product within 30 days prior to dosing of the study drug.
+20. Received DMTS in a previous clinical trial.
+21. Has a Johns Hopkins Fall Risk Assessment Score of \> 13.
+22. In the opinion of the investigator or designee, is considered unsuitable for study entry and/or is unlikely to comply with the study protocol for any reason.",,,,,,,,,,,,,
+NCT06702124,https://clinicaltrials.gov/study/NCT06702124,85 Years,"Inclusion Criteria:
+
+1. Men and women (non-childbearing potential, as defined in Appendix 2) with a diagnosis of AD according to IWG criteria
+2. Age 50-85 years
+3. MRI or computerized tomography (CT) assessment, corroborating the clinical diagnosis of AD and excluding other potential causes of dementia, especially cerebrovascular lesions (see exclusion criteria, number 3)
+4. Patients who show CSF biomarker data supporting the diagnosis of AD (for Czech Republic only: lumbar punctures can be performed for screening purposes), or patients with a positive Amyloid Pet Scan will qualify for the study
+5. Stable on a treatment with rivastigmine transdermal patch for at least 3 months, of which at least the last month was at 9.5mg/day, or for one month, if the patient had received donepezil before rivastigmine
+6. Mild to moderate stage of AD according to MMSE ≥18 and ≤26
+7. Clinical Dementia Rating (CDR) total score of 0.5 or 1 (mild)
+8. Evidence of frontal lobe dysfunctions as assessed by FAB ≤14
+9. Absence of major depressive disease according to GDS of \< 5
+10. Formal education for five or more years
+11. Previous decline in cognition for more than six months as documented in patient medical records
+12. A caregiver available and living in the same household or interacting with the patient and available if necessary to assure administration of drug
+13. Patients living at home or nursing home setting without continuous nursing care
+14. General health status acceptable for a participation in a 6-month clinical trial
+15. Stable pharmacological treatment of any other chronic condition for at least one month prior to screening
+16. No regular intake of prohibited medications
+17. Signed informed consent by the patient. If there are any doubts that the patient is mentally capable of giving informed consent, the patient will be examined and verified to be mentally capable by an independent physician/ neurologist, prior to the initiation of any study specific procedure. Signed consent of the caregiver
+
+Exclusion Criteria:
+
+1. Failure to perform screening or baseline examinations
+2. Hospitalization or change of chronic concomitant medication one month prior to screening or during screening period
+3. Clinical, laboratory or neuro-imaging findings consistent with:
+
+   * other primary degenerative dementia (dementia with Lewy bodies, fronto- temporal dementia, Huntington's disease, Creutzfeldt-Jakob Disease, Down's syndrome, etc.);
+   * other neurodegenerative condition (Parkinson's disease, amyotrophic lateral sclerosis, etc.);
+   * orthostatic hypotension and autonomic disorders
+   * cerebrovascular disease (major infarct, one strategic or multiple lacunar infarcts, extensive white matter lesions \> one quarter of the total white matter);
+   * other central nervous system diseases (severe head trauma, tumors, subdural hematoma or other space occupying processes, etc.);
+   * seizure disorder;
+   * other infectious, metabolic, or systemic diseases affecting the central nervous system (syphilis, present hypothyroidism, present vitamin B12 or folate deficiency, serum electrolytes out of normal range, juvenile onset diabetes mellitus, etc.).
+4. A current DSM-V diagnosis of active major depression, schizophrenia, or bipolar disorder
+5. Any suicidal ideation or suicidal behavior in the C-SSRS (C-SSRS score \> 0)
+6. Clinically significant, advanced, or unstable disease that may interfere with primary or secondary variable evaluations, and which may bias the assessment of the clinical or mental status of the patient or put the patient at special risk, such as:
+
+   * history of any kind of psychosis
+   * chronic liver disease, liver function test abnormalities or other signs of hepatic insufficiency (ALT, AST, Gamma GT, alkaline phosphatase \> 2.5 ULN);
+   * respiratory insufficiency;
+   * renal insufficiency (serum creatinine \>2 mg/dl) or creatinine clearance ≤ 30 mL/min according to Cockcroft-Gault formula). In case of creatinine clearance ≤30 mL/min, an alternative verification of the renal function must be completed using Cystatin C analysis. In case of normal level of Cystatin C, the patient can be included;
+   * heart disease (myocardial infarction, unstable angina, heart failure, cardiomyopathy within six months before screening);
+   * bradycardia (heart beat \<50/min.) or tachycardia (heart beat \>95/min);
+   * hypertension (\>140/90 mm/Hg) or hypotension (\<90/60 mm/Hg) requiring treatment with more than three drugs;
+   * AV block (type II / Mobitz II and type III), congenital long QT syndrome, sinus node dysfunction or prolonged QTcB-interval (males \>450 and females \>470 msec);
+   * uncontrolled diabetes defined by HbA1c \>8.5;
+   * malignancies within the last five years except skin malignancies (other than melanoma) or indolent prostate cancer;
+   * metastases;
+   * disability that may prevent the patient from completing all study requirements (e.g. blindness, deafness, severe language difficulty, etc.);
+   * women who are fertile and of childbearing potential;
+   * chronic daily drug intake of ≥ 14 days or expected for ≥ 14 days:
+   * benzodiazepines, neuroleptics or major sedatives,
+   * antiepileptics,
+   * centrally active anti-hypertensive drugs (clonidine, l-methyl DOPA, guanidine, guanfacine, etc.),
+   * opioid containing analgesics,
+   * nootropic drugs (except Ginkgo Biloba);
+   * suspected or known drug or alcohol abuse, i.e., more than approximately 60 g alcohol (approximately 1 liter of beer or 500 ml of wine) per day, indicated by elevated mean corpuscular volume (MCV) above normal value at screening; (Please advise all subjects that because of possible additive effects, patients should not be taking alcohol in combination with rotigotine).
+   * suspected or known allergy to any components of the study treatments;
+   * hypersensitivity to the active substance rotigotine or to any of the excipients contained in the patches (according to SmPC).
+   * enrollment in another investigational study or intake of investigational drug within the previous three months or five times the half-life of the IMP/metabolites (whichever is longer)
+   * any condition, which, in the opinion of the investigator, makes the patient unsuitable for inclusion;
+   * if the patient is in any way dependent on the sponsor or the principal investigator or if the patient is accommodated in an establishment on judicial or administrative order.",,,,,,,,,,,,,
+NCT04388254,https://clinicaltrials.gov/study/NCT04388254,85 Years,"INCLUSION CRITERIA:
+
+1. Informed consent form (ICF) signed by the subject or legally acceptable representative.
+2. Patient has a caregiver or legal representative responsible for administering the drug and recording the time.
+3. Ages ≥ 50 and ≤ 85 years
+4. Clinical diagnosis of dementia due to possible or probable AD consistent with criteria established by a workgroup of the National Institute on Aging and the Alzheimer's Disease Association.
+5. If female, postmenopausal for at least 1 year
+6. Patient living at home, senior residential setting, or an institutional setting without the need for continuous (i.e. 24-h) nursing care
+7. General health status acceptable for participation in the study
+8. Fluency (oral and written) in English or Spanish
+9. If receiving memantine, rivastigmine, galantamine or an AChEI, receiving a stable dose for at least 3 months (90 days) before screening. If receiving donepezil, receiving any dose lower than 23 mg once daily. Multiple medications are allowed.
+10. The patient is a non-smoker for at least 3 years.
+11. The patient or legal representative must agree to comply with the drawing of blood samples for the PK assessments, laboratory assessments and SavaDx.
+12. MMSE-2 score ≥ 16 and ≤ 26 at screening, OR if \> 26, must have evidence of AD pathology such as a prior CSF total tau/Aβ42 ratio ≥ 0.28, an amyloid positive PET scan or hippocampal volume loss consistent with AD.
+
+EXCLUSION CRITERIA:
+
+1. Anything that in the opinion of the Investigator would preclude participation in a 2-year study.
+2. BMI \< 18.5
+3. Positive urine drug screen.
+4. Positive HIV, HCV or HbsAg screen.
+5. Suicidality on C-SSRS
+6. Exposure to an experimental drug other than simufilam, experimental biologic or experimental medical device within 3 months before screening
+7. A medical condition that would interfere with a lumbar puncture
+8. Residence in a skilled nursing facility and requiring 24 h care.
+9. Clinically significant laboratory test results
+10. Clinically significant untreated hypothyroidism (if treated, thyroid-stimulating hormone level and thyroid supplementation dose must be stable for at least 6 months before screening)
+11. Insufficiently controlled diabetes mellitus, including requiring insulin or metformin \>1000 mg/day.
+12. Renal insufficiency (serum creatinine \> ULN and clinically significant in the opinion of PI and/or Sponsor OR eGFR \<60 ml/min/m2 as estimated by either the MDRD or CKD-EPI equation)
+13. Malignant tumor within 3 years before screening (except squamous and basal cell carcinoma or cervical carcinoma in situ or localized prostate cancer or localized stage 1 bladder cancer)
+14. History of ischemic colitis or ischemic enterocolitis
+15. Unstable medical condition that is clinically significant in the judgment of the investigator
+16. Alanine transaminase (ALT) or aspartate transaminase (AST) \> ULN or total bilirubin \> ULN and clinically significant in the opinion of PI and/or Sponsor.
+17. History of myocardial infarction or unstable angina within 6 months before screening
+18. History of more than 1 myocardial infarction within 5 years before screening
+19. Clinically significant cardiac arrhythmia (including atrial fibrillation), cardiomyopathy, or cardiac conduction defect (patients with a pacemaker are acceptable)
+20. Symptomatic hypotension, or uncontrolled hypertension
+21. Clinically significant abnormality on screening electrocardiogram (ECG), including but not necessarily limited to a confirmed QTc (Fridericia correction method) value ≥ 450 msec for males or ≥ 470 msec for females.
+22. Stroke within 18 months before screening, or history of a stroke concomitant with onset of dementia
+23. History of brain tumor or other clinically significant space-occupying lesion on CT or MRI
+24. Head trauma with clinically significant loss of consciousness within 12 months before screening or concurrent with the onset of dementia
+25. Onset of dementia secondary to cardiac arrest, surgery with general anesthesia, or resuscitation
+26. Specific degenerative CNS disease diagnosis other than AD (e.g., Huntington's disease, Creutzfeld-Jacob disease, Down's syndrome, Frontotemporal Dementia, Parkinson's disease)
+27. Wernicke's encephalopathy
+28. Active acute or chronic CNS infection
+29. Donepezil 23 mg or greater QD currently or within 3 months prior to randomization
+30. Discontinued AChEI \< 30 days prior to randomization
+31. Antipsychotics; low doses are allowed only if given for sleep disturbances, agitation and/or aggression, and only if the subject has received a stable dose for at least 3 months before randomization
+32. Tricyclic antidepressants and monoamine oxidase inhibitors; all other antidepressants are allowed only if the subject has received a stable dose for at least 3 months before randomization
+33. Anxiolytics or sedative-hypnotics, including barbiturates (unless given in low doses for benign tremor); low doses of benzodiazepines and zolpidem are allowed only if given for insomnia/sleep disturbance, and only if the subject has received a stable dose for at least 3 months before randomization
+34. Immunosuppressants, including systemic corticosteroids, if taken in clinically immunosuppressive doses (Steroid use for allergy or other inflammation is permitted.)
+35. Antiepileptic medications if taken for control of seizures
+36. Chronic intake of opioid-containing analgesics
+37. Sedating H1 antihistamines
+38. Nicotine therapy (all dosage forms including a patch), varenicline (Chantix), or similar therapeutic agent within 30 days before screening
+39. Clinically significant illness within 30 days of enrollment
+40. History of significant neurological, hepatic, renal, endocrine, cardiovascular, gastrointestinal, pulmonary, or metabolic disease
+41. Loss of a significant volume of blood (\> 450 mL) within 4 weeks prior to the study
+42. COVID-19 infection within 3 months",,,,,,,,,,,,,
+NCT05395624,https://clinicaltrials.gov/study/NCT05395624,80 Years,"Inclusion Criteria:
+
+1. Has the ability to understand and sign the written ICF and local medical privacy authorization forms, which must be obtained prior to the conduct of any study related procedures.
+2. Female subjects of non-childbearing potential must be either surgically sterile (hysterectomy, bilateral tubal ligation, salpingectomy, and/or bilateral oophorectomy at least 26 weeks before the Screening Visit) or postmenopausal, defined as spontaneous amenorrhea for at least 2 years, with follicle-stimulating hormone (FSH) in the postmenopausal range at screening, based on the local laboratory's defined ranges.
+3. Female subjects of childbearing potential (i.e., ovulating, premenopausal, and not surgically sterile) and all male subjects must agree to practice abstinence from sexual intercourse or use a medically accepted contraceptive regimen (including hormonal contraceptives) during their participation in the study and for 90 days (males) or 6 months (females) after Day 1. Medically accepted contraceptive methods are defined as those with 90% or greater efficacy and are as follows:
+
+   1. Male subjects: condoms or surgical sterilization of subject at least 26 weeks before the Screening Visit (i.e., vasectomy).
+   2. Female subjects:
+
+      1. Surgical sterilization at least 26 weeks before the Screening Visit (includes hysterectomy or bilateral tubal ligation, bilateral oophorectomy, or salpingectomy);
+      2. Intrauterine device or diaphragm with spermicide for at least 12 weeks before the Screening Visit; or
+      3. Hormonal contraception (oral, implant, injection, ring, or patch) for at least 12 weeks before the Screening Visit.
+4. If male, subjects must agree to abstain from sperm donation through 90 days after the Day 1 Visit.
+5. Female subjects may not be pregnant, lactating, or breastfeeding.
+6. Female subjects of childbearing potential must have negative result for pregnancy test at Screening and Check-in.
+7. Subjects must have an estimated glomerular filtration rate (eGFR) of \>45 mL/min/1.73m2 at Screening.
+8. C-reactive protein level ≤10 mg/dL.
+9. Subjects must be willing and able to abide by all study requirements and restrictions.
+
+   Inclusion Criteria Specific to ALS Subjects:
+10. Adult (Age 18 to 80, inclusive) at the Screening Visit
+11. Sporadic or familial ALS diagnosed as possible, laboratory-supported probable, probable, or definite as defined by the modified El Escorial criteria.
+12. Forced vital capacity (FVC) of ≥50%; or if in the opinion of the investigator can lay flat for up to 90 minutes. If FVC has been performed within the past 6 months, this data may be used at the discretion of the investigator.
+13. For ALS subjects, medication changes within 30 days prior to the Screening Visit should be discussed with the Medical Monitor.
+
+    Inclusion Criteria Specific to AD Subjects
+14. Adult (Age 40 to 80, inclusive) at the Screening Visit
+15. Clinical diagnosis of early stage dementia, Alzheimer type, plus positive Aβ and tau PET imaging, cerebrospinal fluid (CSF) and/or plasma biomarkers consistent with 2018 NIA-AA criteria
+16. MMSE score \>20 at Screening
+17. AD medication changes within 30 days prior to the Screening Visit should be discussed with the Medical Monitor.
+
+    Inclusion Criteria Specific to MS Subjects:
+18. Adult (Age 18 to 70, inclusive) at the Screening Visit
+19. MS medication changes within 30 days prior to the Screening Visit should be discussed with the Medical Monitor.
+
+    Inclusion criteria specific to subjects with RRMS:
+20. Diagnosis of RRMS based on 2017 McDonald criteria
+21. If not newly diagnosed, subjects should have at least 1 documented relapse in the last 24 months.
+22. ""Active disease"" subjects should have at least 1 Gadolinium-enhancing (Gd+) T1-weighted brain or spinal cord lesion at Screening MRI.
+23. ""Disease in remission"" subjects should have no Gd+ T1-weighted brain or spinal cord lesions at Screening MRI and stable clinical symptoms for at least 3 months prior to Day 1.
+24. EDSS score between 2.0 and 5.5 inclusive at Screening
+
+    Inclusion criteria specific to subjects with progressive MS:
+25. Diagnosis of PPMS or SPMS based on 2017 McDonald criteria
+26. EDSS score between 3.0 and 6.5 inclusive at Screening
+27. No evidence of relapse in the prior 6 months
+28. Neurological exam and symptom stability for ≥30 days prior to Day 1
+29. Documented evidence of disability progression in the past 24 months not temporally related to a relapse
+
+    Inclusion Criteria Specific to PD Subjects:
+30. Adult (Age 55 to 80, inclusive) at the Screening Visit
+31. Diagnosis of definite, idiopathic Parkinson's disease according to UK Parkinson's Society Brain Bank diagnostic criteria
+32. PD medication changes within 30 days prior to the Screening Visit should be discussed with the Medical Monitor.
+
+Overall Exclusion Criteria - For All Subjects:
+
+Subjects meeting any of the following criteria will be excluded from this study:
+
+1. Body weight \>120 kg
+2. Evidence of clinically significant or past medical history of hematologic, renal, endocrine, pulmonary, cardiac, gastrointestinal, hepatic, psychiatric, neurologic, immunologic, allergic disease (including multiple or clinically significant drug allergies) or any other condition that, in the opinion of the Investigator, might significantly interfere with the absorption, distribution, metabolism or excretion of study drug or place the subject at an unacceptable risk as a participant in this study
+3. History of recurrent kidney or liver malignancy
+4. Pacemaker or defibrillator or any non-removable metallic foreign objects in the body not compatible with MRI
+5. Inability to lie in a PET/CT or PET/MRI scanner for up to 90 minutes at a time
+6. Laboratory results (serum chemistry, hematology, coagulation and urinalysis) outside the normal range at Screening and Check-In and considered clinically significant in the opinion of the Investigator. Any elevation of aspartate transaminase (AST) and alanine transaminase (ALT) more than 3 times above the upper limit of normal at screening and/or check-in is exclusionary. One retest of an exclusionary laboratory result is allowed at the discretion of the Investigator and with approval from the Medical Monitor.
+7. Resolved acute illness considered clinically significant by the Investigator within 10 days prior to Screening
+8. History of alcoholism or drug abuse within 2 years prior to Screening. No cannabinoid drug use for at least 10 days prior to Day 1.
+9. Positive urine drug test, marijuana test or cotinine test at Screening or Check-In
+10. Any immunizations within the 28 days prior to screening
+11. Received any other investigational medicinal product within 30 days or 5 half-lives (whichever is longer) prior to Day 1
+12. Corticosteroid treatment (e.g., prednisone, solumedrol) within 30 days of Baseline
+13. Treatment with any of the following classes of nonsteroidal anti-inflammatory drugs (NSAIDS): carboxylic acids, enolic acids, cyclooxygenase (COX) II inhibitors within 14 days of Day 1
+14. Lost or donated \>450 mL of whole blood or blood products within 30 days prior to Screening
+15. MRI exclusion criteria: findings that may interfere with interpretation of the PET imaging, including but not limited to significant cortical/subcortical cerebrovascular disease, infectious disease, space-occupying lesions, hydrocephalus or other abnormalities associated with CNS disease not related to ALS, AD, MS or PD
+16. CT exclusion criteria include any medical device or metallic implant that may interfere with image acquisition or affect image reconstruction (e.g., CT attenuation correction).
+17. Investigator has reason to believe that the subject may be unable to fulfill the protocol visit schedule or requirements
+18. Has any finding that, in the view of the Investigator and Medical Monitor, would compromise the subject's safety in the trial
+
+    Exclusion Criteria Specific to MS Subjects:
+19. Clinical signs or laboratory findings suggestive of neuromyelitis optica (NMO) spectrum disorders or myelin oligodendrocyte glycoprotein (MOG)-associated encephalomyelitis (i.e., presence of anti-NMO \[aquaporin-4\] antibodies or anti-MOG antibodies)
+20. Diagnosis of progressive multifocal leukoencephalopathy (PML)
+
+    Exclusion Criteria Specific to PD Subjects:
+21. Secondary, atypical, or genetic parkinsonism
+
+    Exclusion Criteria Specific to HV Subjects:
+22. Clinically relevant finding on physical examination at Screening
+23. Family history of neurological disease that may confound interpretation of imaging results
+24. History of any central nervous system disorder or brain trauma that could cause imaging abnormalities in the opinion of the Principal Investigator and Medical Monitor",,,,,,,,,,,,,
+NCT04229927,https://clinicaltrials.gov/study/NCT04229927,,"Inclusion Criteria:
+
+* A voluntary, written informed consent from the patient or the patient´s representative.
+* Male or female patients ≥ 45 years of age as of the date of informed consent.
+* Diagnosed with probable AD according to the National Institute on Aging-Alzheimer's Association \[NIA-AA (2011)\] criteria.
+* MMSE score of ≥ 5 and ≤ 20 during screening period.
+* CDR-GS of 2 \~ 3 or GDS of 4 \~ 7 during screening period.
+* Ongoing cholinesterase inhibitor therapy with stable dose of 10 mg/day donepezil hydrochloride for more than 12 weeks (inclusive) prior to screening, and can continue this therapy until randomization without any change in the dosage regimen of donepezil hydrochloride.
+
+Exclusion Criteria:
+
+* Magnetic resonance imaging (MRI) or computed tomography (CT) findings obtained within the past 12 months (ie, 48 weeks) from screening or at screening, as a cause of dementia other than probable AD.
+* History of other organic disease, such as vascular dementia, CNS infections (e.g., human immunodeficiency virus \[HIV\], syphilis), head injury, Creutzfeldt-Jakob disease, Niemann-Pick's disease, Huntington's disease, Parkinson's disease, epilepsy, or stroke.
+* Evidence of other neurological disorders which include seizure disorder that may interfere with the patient's cognition or ability to perform the study procedures.
+* Use of Memantine Hydrochloride within 1 month prior to screening",,,,,,,,,,,,,
+NCT05511363,https://clinicaltrials.gov/study/NCT05511363,90 Years,"Inclusion Criteria:
+
+* Is aged 55 to 90 years, inclusive, at Screening
+* Can understand the nature of the study and protocol requirements and provide a signed informed consent form before any study assessments are performed. If the subject is deemed not competent to provide consent, the following requirements for consent must be met.
+
+  i) The subject's legally acceptable representative must provide informed consent; ii) The subject must provide assent or similar where permitted per local law/regulation and as approved by the IRB/IEC.
+* Meets clinical criteria for possible or probable Alzheimer's Disease
+* Has a Magnetic Resonance Imaging (MRI) or Computed Tomography (CT) scan of the brain (completed within the past 5 years) taken during or subsequent to the onset of dementia to rule out other central nervous system (CNS) disease that could account for the dementia syndrome. If not available, a non-contrast brain MRI or non-contrast head CT must be done during screening.
+* Living at the same location for a minimum of 4 weeks before Screening, with the intention of living at the same location throughout the study.
+* Capable of self-locomotion (alone or with the aid of an assistive device) and have an identified caregiver or study partner who, in the investigator's judgment, has frequent and sufficient contact with the participant (ie, ≥ approximately 7 hours per week) on a regular basis to reliably provide accurate information regarding the participant's cognitive, behavioral, and functional status, and is willing to:
+
+  i) Attend all visits and report on participant's status. ii) Oversee participant compliance with medication and study procedures; iii) Participate in the study assessments and provide informed consent to participate in the study.
+* History of psychotic symptoms (meeting International Psychogeriatric Association \[IPA\] criteria) for at least 2 months prior to Screening.
+* Clinical Global Impressions-Severity (CGI-S) scale with a score ≥4 (moderate) at Screening and Baseline. CGI-S requires the assessor to consider aspects of the psychosis prior to providing a global assessment of severity. These aspects include hallucinations and delusions.
+* Subjects are required to meet at least one of the following criteria at Screening and Baseline:
+
+  i) Moderate to severe delusions, defined as Neuropsychiatric Inventory-Clinician (NPI-C): Delusions domain score of ≥2 on two of the eight items OR; ii) Moderate to severe hallucinations, defined as NPI-C: Hallucinations domain score of ≥ 2 on two of the seven items.
+* Mini-Mental State Examination (MMSE) score of 6 to 24, inclusive, at Screening
+* If the subject is taking a cholinesterase inhibitor and/or memantine, they must have been on a stable dose for 6 weeks prior to Screening and be willing to maintain a stable dose for the duration of the study.
+* Participant is willing and able to attend the study visit for the study duration, follow instructions, and comply with the protocol requirements
+* BMI must be within 16 to 40 kg/m2 and participants with a BMI of 16 to \<18 kg/m2 must have a body weight ≥40 kg.
+* A female (as assigned at birth) is eligible to participate if she is not pregnant or breastfeeding. Individual of childbearing potential (IOCBP) must be able and willing to use at least 1 highly effective method of contraception during the study and for at least 1 menstrual cycle (e.g., 30 days) after the last dose of IMP.
+
+Exclusion Criteria:
+
+* Psychotic symptoms that are primarily attributable to a condition other than the Alzheimer's Disease causing dementia
+* History of major depressive episode with psychotic features during the 12 months prior to Screening
+* History of a diagnosis of bipolar disorder, schizophrenia, or schizoaffective disorder
+* Significant or severe medical conditions including pulmonary, hepatic, renal, hematologic, gastrointestinal, endocrine, immunologic, dermatologic, neurologic, cardiovascular or oncologic disease, or any other condition that, in the opinion of the Investigator, could jeopardize the safety of the subject, ability to complete or comply with the study procedures or validity of the study results
+* Significant or severe renal impairment based on a screening cutoff for Estimated Glomerular Filtration Rate (eGFR) of \<50 mL/min
+* History of ischemic stroke within 12 months prior to Screening or any evidence of hemorrhagic stroke
+* History of cerebral amyloid angiopathy, epilepsy, central nervous system neoplasm, unstable thyroid function, or unexplained syncope
+* Any of the following:
+
+  i) New York Heart Association Class 2 congestive heart failure; ii) Grade 2 or greater angina pectoris; iii) Sustained ventricular tachycardia; iv) Ventricular fibrillation; v) Torsade de pointes; vi) Implantable cardiac defibrillator.
+* Myocardial infarction within the 6 months prior to Screening
+* Personal or family history of symptoms of long QT syndrome as evaluated by the investigator
+* Human immunodeficiency virus, cirrhosis, biliary duct abnormalities, active biliary disease, hepatobiliary carcinoma, and/or active hepatic viral infections as indicated by medical history or liver function tests results
+* History or high risk of urinary retention, gastric retention, or narrow-angle glaucoma as evaluated by the investigator
+* Participants with any of the following:
+
+  i) History of bladder stones; ii) History of recurrent urinary tract infections; iii) For male participants:
+  1. Serum prostate specific antigen (PSA) \> 10 ng/mL at Screening
+  2. An IPSS of 5 (almost always) on items 1, 3, 5, or 6
+  3. A sum of scores on IPSS items 1, 3, 5, and 6 of ≥9
+* History of obstructive gastrointestinal disorder, gastric retention, irritable bowel syndrome (with or without constipation) or serious constipation requiring treatment within the last 6 months
+* Risk of suicidal behavior during the study as determined by clinical assessment and/ or C-SSRS
+* Clinically significant abnormal finding on the physical examination, electrocardiogram, or clinical laboratory results at Screening
+* Urine toxicology screen is positive substances other than cannabis or benzodiazepines (both cannabis and short-or medium-acting benzodiazepines are allowed in limited quantities during the study) unless approval has been given by the Medical Monitor
+* Currently receiving monoamine oxidase inhibitors, anticonvulsants (e.g., lamotrigine, divalproex), mood stabilizers (eg, lithium) tricyclic antidepressants (e.g., imipramine, desipramine), or any other psychoactive medications except for as-needed anxiolytics (e.g., lorazepam) and unable to complete the washout:
+
+  i) Selective serotonin reuptake inhibitors and serotonin norepinephrine reuptake inhibitors taken at a stable dose for at least 8 weeks prior to Screening may be permitted; ii) Mirtazapine or trazodone may be used if started at least 8 weeks prior to Screening. If needed, an extension (up to two weeks) of the Screening Period may be allowed with approval of the Sponsor/Medical Monitor.
+* If, in the opinion of the Investigator and/or Sponsor/Medical Monitor, subject is unsuitable for enrollment in the study or subject has any finding that, in the view of the Investigator and/or Sponsor/ Medical Monitor, may compromise the safety of the subject or affect his/her ability to adhere to the protocol visit schedule or fulfill visit requirements
+* Positive test for coronavirus (COVID-19) within 2 weeks before or at Screening; antigen or PCR local testing can be done at the discretion of the Investigator
+* Unable to taper and discontinue a concomitant medication that would preclude participation in the study
+* Prior exposure to KarXT
+* Experienced any significant adverse events due to trospium, including a known hypersensitivity to trospium
+* Participation in another clinical study in which the subject received an experimental or investigational drug within 3 months before Screening or has participated in more than 2 clinical studies in the past year
+* Other protocol-defined Inclusion/Exclusion criteria apply",,,,,,,,,,,,,
+NCT03062449,https://clinicaltrials.gov/study/NCT03062449,,"Inclusion Criteria:
+
+1. Diagnosis of early stage Alzheimer's disease as scored by the ClinicalDementia Rating Scale score of 0.5 -1.0 within the 6 months prior to study enrollment.
+2. Participants able to provide informed consent.
+3. Participants taking NMDA receptor antagonist medications or acetylcholinesterase inhibitor medications must be on a stable dose of these medications for at least 30 days prior to enrolling in this clinical trial.
+4. Participants able to consume study gummy chews throughout the course of the clinical trial.
+
+Exclusion Criteria:
+
+1. Diagnosis or previous history of ischemic stroke, astrocytoma, meningioma or oligodendroma.
+2. Diagnosis or previous history of any other comorbid diagnosis of neurodegenerative disease including amyotrophic lateral sclerosis, Parkinson's disease, Lewy Body Disease, Pick's Disease, Huntington's Disease, or Progressive Supra Nuclear Palsy.
+3. Undergoing any chemotherapy or radiation therapy for any tumor or carcinoma.
+4. Diagnosis or previous history of type I or type II diabetes. Potential subjects with no history of diabetes will be referred to their PCP for a hemoglobin A1C test if they have not had one in the year prior to enrollment.
+5. Diagnosis or previous history of psychiatric illness that in the investigator's opinion would affect the subject's ability to successfully participate in the study.
+6. In the Investigator's opinion, subject would be unable to successfully participate in the study for any reason.",,,,,,,,,,,,,
+NCT07178678,https://clinicaltrials.gov/study/NCT07178678,,"Inclusion Criteria:
+
+* Patients \>= 50 years of age, to reflect the population that will be treated and to avoid younger populations who may be suffering dementia from a cause other than Alzheimer's Disease.
+* Patients with Global Deterioration Scale (GDS) between 3 to 5 points (inclusive).
+* Clinical Dementia Rating (CDR) - GS score 1-2 at screening.
+* Patients with permeable airways.
+* Patients (or caregiver, if the patient cannot) grant consent to participate in the study by signing the informed consent form.
+* Patient with caregiver is physically and mentally willing to collaborate with the investigation.
+* Mini-Mental State Examination (MMSE) score between 14 and 26 (inclusive) at screening
+
+Exclusion Criteria:
+
+* Evident mental disability or other limitation that prevents the patient or caregiver from administering the study evaluations.
+* Patients with neurological symptoms or signs that suggest another cause of dementia.
+* Skull trauma or recent intracranial surgery.
+* Known clotting disorders.
+* Use of anticoagulants, a medication to prevent harmful blood clots (warfarin, heparin or NOAC).
+* Patients where coexistence of another disease or condition that may lead to significant disability (cancer, septic embolism, endocarditis, myeloproliferative disease, creatinine\> 3 mg / dl (265µmol / L), hyperkalemia \> 5.0 mmol / L, chronic/severe liver or kidney or heart disorders.
+* Patients with a history of hypersensitivity to rhEPO.
+* Patients with known allergy to any ingredients of the product.
+* Patients who present nasal irritation (sneezing) or a runny nose before starting treatment.
+* Patients who present asthma attack at the beginning of the treatment.
+* Patients receiving treatment with AChE-I or Memantine who are not stable for 12-weeks prior to screening.
+* Patients receiving treatment with psychoactive that can compromise the clinical trial results or neuropsychological tests.
+* Patients with a history of alcoholism and/or drug dependence.
+* Patients with chronic rhinosinusitis.
+* Have a history of abnormal nasal or sinus symptoms.
+* Have prior skull fracture or abnormality (nasal defect, deviated septum).
+* Have recent nasal trauma (fracture in the last 2 months).
+* Have any prior sinus or nose surgery (rhinoplasty).
+* Have known bleeding problem (low platelets-thrombocytopenia), recurrent nose bleeds (\>3 year).
+* Have acute inflammation inside the nose.
+* Congenital cranial facial disorders.",,,,,,,,,,,,,
