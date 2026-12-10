@@ -23,6 +23,11 @@ for (const file of readdirSync(dataDir).filter((f) => f.endsWith('.json'))) {
   need(`${s.n_trials.toLocaleString('en-US')} trials analysed`, `${file} trial count`)
   need(s.refreshed, `${file} refreshed date`)
   need(s.scope, `${file} scope`)
+  // Every group is listed, not just the top three: HIV is outside the top three for
+  // every condition, so look for its figure in this condition's own line.
+  const hiv = `${s.categories.hiv.label} (${s.categories.hiv.overall.pct.toFixed(1)}%)`
+  const line = html.split('\n').find((l) => l.includes(`: ${s.n_trials.toLocaleString('en-US')} trials analysed. Groups excluded:`))
+  if (!line?.includes(hiv)) problems.push(`missing ${file} HIV figure: ${JSON.stringify(hiv)}`)
 }
 
 // The headline figure, worked out here independently of the build step:

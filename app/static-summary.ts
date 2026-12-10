@@ -76,12 +76,13 @@ export function renderSummary(dataDir: string, readmePath: string): string {
 
   const items = summaries
     .map(({ c, s }) => {
-      const top = rankGroups(c, s.categories)
-        .slice(0, 3)
+      const groups = rankGroups(c, s.categories)
         .map((g) => `${esc(g.label)} (${g.pct.toFixed(1)}%)`)
         .join(', ')
       const note = noteText(c, s.categories)
-      return `<li><strong>${esc(c.name)}</strong>: ${s.n_trials.toLocaleString('en-US')} trials analysed. Most often excluded: ${top}.${note ? ` <em>Note:</em> ${esc(note)}` : ''}</li>`
+      // The app banner's validation sentence, without its pointer to the panel ("See “How accurate…").
+      const checkedOn = c.validation?.detail.split(' See “')[0]
+      return `<li><strong>${esc(c.name)}</strong>: ${s.n_trials.toLocaleString('en-US')} trials analysed. Groups excluded: ${groups}.${checkedOn ? ` ${esc(checkedOn)}` : ''}${note ? ` <em>Note:</em> ${esc(note)}` : ''}</li>`
     })
     .join('\n          ')
 
@@ -156,8 +157,8 @@ export function renderSummary(dataDir: string, readmePath: string): string {
         <h1>LeftOut</h1>
         <p class="tagline">LeftOut shows how often clinical trial eligibility criteria exclude common groups of patients, such as people with kidney disease, HIV or a past cancer, using trials registered on ClinicalTrials.gov.</p>
         <p class="badge"><strong>Preliminary.</strong> ${checked}. Use these to see patterns across trials, not as exact figures to cite.</p>
-        <p>The interactive version (with JavaScript) adds, for each group, breakdowns by phase, lead sponsor, start date and recruiting status; example sentences from the criteria; and, for validated conditions, a “How accurate is this?” panel.</p>
-        <h2>Groups most often excluded, by condition</h2>
+        <p>The interactive version (with JavaScript) adds, for each group, breakdowns by phase, lead sponsor, start date and recruiting status, and example sentences from the criteria.</p>
+        <h2>Groups excluded, by condition</h2>
         <ul>
           ${items}
         </ul>
