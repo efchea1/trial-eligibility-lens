@@ -36,6 +36,28 @@ if (html.includes('{pct:')) problems.push('a condition note placeholder was not 
 const alz = JSON.parse(readFileSync(join(dataDir, 'alzheimers.json'), 'utf-8'))
 need(`Psychiatric history (${alz.categories.psychiatric.overall.pct.toFixed(1)}%) was checked on 30 hand-labelled trials`, "Alzheimer's psychiatric note")
 
+// What the interactive version adds, and the accuracy tables and example sentences.
+need('The interactive version (with JavaScript) adds', 'interactive-version sentence')
+need('<h2>How accurate is this?</h2>', 'accuracy heading')
+const fmt = (x, ci) => (x === null || ci === null ? '–' : `${x.toFixed(2)} (${ci[0].toFixed(2)}–${ci[1].toFixed(2)})`)
+const validationDir = join(dataDir, 'validation')
+for (const file of readdirSync(validationDir).filter((f) => f.endsWith('.json'))) {
+  const k = JSON.parse(readFileSync(join(validationDir, file), 'utf-8')).kidney
+  need(`<th scope="row">${k.label}</th><td class="num">${k.tp + k.fn} of ${k.n_labelled}</td>` +
+    `<td class="num">${fmt(k.precision, k.precision_ci95)}</td><td class="num">${fmt(k.recall, k.recall_ci95)}</td>`,
+    `validation/${file} kidney row`)
+}
+need('<h2>Example sentences</h2>', 'examples heading')
+need('Found automatically, so some may be mistakes', 'examples caveat')
+const examplesDir = join(dataDir, 'examples')
+for (const file of readdirSync(examplesDir).filter((f) => f.endsWith('.json'))) {
+  const ids = Object.values(JSON.parse(readFileSync(join(examplesDir, file), 'utf-8')).categories)
+    .flat()
+    .map((e) => e.nct_id)
+  if (!ids.some((id) => html.includes(`https://clinicaltrials.gov/study/${id}"`)))
+    problems.push(`missing an example sentence from examples/${file}`)
+}
+
 need('Preliminary', 'caveat')
 need('60 hand-labelled lung cancer', 'lung cancer validation note')
 need('30 hand-labelled Alzheimer', "Alzheimer's validation note")

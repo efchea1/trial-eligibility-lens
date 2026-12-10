@@ -32,7 +32,7 @@ eligibility rules routinely exclude older adults, people with kidney or liver
 disease, people living with HIV and people who have had cancer before. FDA
 itself notes that some eligibility criteria have become "commonly accepted
 over time or used as a template across trials", excluding groups such as older
-adults and people with prior cancers or HIV "without strong clinical or
+adults and people with cancer or HIV "without strong clinical or
 scientific justification"
 ([FDA guidance, December 2025](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/enhancing-participation-clinical-trials-eligibility-criteria-enrollment-practices-and-trial-designs),
 p. 4). The patients most likely to take a drug after approval are often the ones
@@ -181,9 +181,25 @@ lung cancer validation sample (section 6).
 
 ![The How accurate is this? box for lung cancer](docs/img/accuracy.png)
 
-| Image | What to notice |
-|---|---|
-| `docs/img/architecture.png` | *(placeholder)* The architecture: the static site on Amplify Gen 3 Hosting, deployed from `main`, and the weekly GitHub Actions refresh |
+**Architecture:**
+
+```mermaid
+flowchart TD
+    API["ClinicalTrials.gov API v2"]
+    subgraph PIPE["Python pipeline: pipeline/run.py"]
+        FETCH["Fetch trial records<br/>(leftout/fetch.py)"]
+        PARSE["Split eligibility criteria into items<br/>(leftout/criteria.py)"]
+        CLASSIFY["Classify exclusions for 13 groups<br/>(leftout/classify.py)"]
+        SUM["Shares with Wilson 95% intervals<br/>(leftout/summarize.py)"]
+        FETCH --> PARSE --> CLASSIFY --> SUM
+    end
+    JSON["JSON summaries<br/>data/summary/, copied to app/public/data/"]
+    APP["React app on AWS Amplify Hosting<br/>(auto-deploys from main)"]
+    REFRESH["Weekly GitHub Actions refresh<br/>paused until Feb 12, 2027 (judging)"]
+    API --> FETCH
+    SUM --> JSON --> APP
+    REFRESH -. "runs the pipeline and checks,<br/>then commits to main" .-> PIPE
+```
 
 ## 4. What broke, and the fix
 
