@@ -12,10 +12,11 @@ Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hac
 > above. For each condition it shows the share of trials that exclude each
 > group; each group opens to show breakdowns by phase, sponsor, start date
 > and recruiting status, and example sentences. All numbers are
-> **preliminary**. The lung cancer classifier has been checked against 60
-> hand-labelled trials in two samples (section 6), and the app's "How
-> accurate is this?" panel shows the scores; the other four conditions have
-> not been validated. A weekly data refresh with safety checks is built, but
+> **preliminary**. The classifier has been checked against 60 hand-labelled
+> lung cancer trials in two samples and 30 hand-labelled Alzheimer's trials
+> in one blind sample (section 6), and the app's "How accurate is this?"
+> panel shows the scores; the other three conditions have not been
+> validated. A weekly data refresh with safety checks is built, but
 > **scheduled refreshes are switched off until judging ends (February 12,
 > 2027)**, so the live figures match this submission; section 5 will be
 > updated to the latest figures at submission. Weekly refreshes resume after
@@ -177,9 +178,9 @@ measured in the hand-labelled validation.
 
 ## 5. What I found (preliminary, as of 2026-12-09)
 
-> **Every figure in this section is preliminary.** Only lung cancer has been
-> checked against hand labels, on a small sample (section 6); the other four
-> conditions have not. Do not cite these numbers yet.
+> **Every figure in this section is preliminary.** Only lung cancer and
+> Alzheimer's disease have been checked against hand labels, on small samples
+> (section 6); the other three conditions have not. Do not cite these numbers yet.
 >
 > These figures are a snapshot from the December 9, 2026 refresh (identical
 > to the December 8 pull), and will be updated to the latest figures at
@@ -227,10 +228,10 @@ Caveats:
    rules that define who the trial is for, and rules that exclude people with
    other conditions such as bipolar disorder or psychosis. It is left out of
    the ranking above and of the app.
-2. **The Alzheimer's psychiatric figure (69.4%) has the same problem and is
-   under review.** The classifier cannot yet tell apart psychiatric rules that
-   relate to the disease being studied from rules that exclude people with a
-   separate psychiatric condition.
+2. **The Alzheimer's psychiatric figure (69.4%) has been checked.** On 30
+   hand-labelled Alzheimer's trials, counting only psychiatric conditions
+   separate from Alzheimer's disease (not symptoms of the dementia itself),
+   precision was 0.95 (0.75–0.99) and recall 0.95 (0.75–0.99); see section 6.
 3. **Alzheimer's third place is effectively a tie.** Kidney function (44.4%)
    and substance use (44.0%, 239 trials) differ by two trials, and their 95%
    intervals almost completely overlap.
@@ -241,10 +242,11 @@ allow some exceptions (usually for skin cancer or cancers treated long ago).
 
 ## 6. Validation
 
-The lung cancer classifier has been checked against two hand-labelled samples
-of 30 trials each. The second sample (v2) is the main result: it was drawn
-after the classifier fixes and was not used to change the classifier. The
-first sample (v1) is kept below as the earlier result.
+Lung cancer has been checked against two hand-labelled samples of 30 trials
+each, and Alzheimer's disease against one blind sample of 30. For lung
+cancer, the second sample (v2) is the main result: it was drawn after the
+classifier fixes and was not used to change the classifier. The first sample
+(v1) is kept below as the earlier result. The Alzheimer's result follows.
 
 ### Main result: second sample (v2), not used for tuning
 
@@ -375,10 +377,145 @@ the fair estimate. Only the categories that changed are shown.
 | Brain metastases | 19 | 0.83 | 0.63–0.93 | 1.00 | 0.83–1.00 |
 | Performance status (ECOG 0–1 only) | 17 | 1.00 | 0.82–1.00 | 1.00 | 0.82–1.00 |
 
+### Alzheimer's disease: one blind sample
+
+**Sample:** 30 Alzheimer's trials
+(`data/validation/alzheimers-final_tolabel.csv`), a simple random sample
+without stratification from the 543 trials with readable inclusion and
+exclusion sections, leaving out the 60 trials of two discarded draws (483
+eligible). To reproduce it, from `pipeline/`:
+
+```bash
+python make_validation_sample.py --slug alzheimers --n 30 --seed 2031 \
+  --exclude ../data/validation/alzheimers_tolabel.csv \
+  --exclude ../data/validation/alzheimers-redraw_tolabel.csv \
+  --name alzheimers-final --split
+```
+
+**Sample history:** two earlier draws were discarded before any labelling
+(seed 2029, commit `d3ad243`; seed 2030, commit `d9715d8`). After each draw,
+Claude Code's changed-files view showed the prediction file, and that output
+was pasted to the label drafter, so labels on those draws would not have been
+blind. Their files are kept for the record; see
+[`ALZHEIMERS_SAMPLE_NOTE.md`](data/validation/ALZHEIMERS_SAMPLE_NOTE.md).
+
+**How it was labelled:**
+
+- The classifier's answers (`data/validation/alzheimers-final_pred.csv`)
+  were committed before labelling began, in a separate file.
+- Labels were drafted by Claude in a fresh incognito chat that saw only the
+  file to label and
+  [`LABEL_CHANGES.md`](data/validation/LABEL_CHANGES.md), never the
+  classifier's predictions. Its judgement calls are in
+  [`alzheimers-final_draft_notes.csv`](data/validation/alzheimers-final_draft_notes.csv).
+- The author reviewed the unsure judgement calls with that chat. Rules
+  decided in that review, before scoring, are in `LABEL_CHANGES.md` under
+  "Alzheimer's labelling rules"; they changed 5 cells.
+- The author's separate planning chat had seen prediction files (pasted from
+  the changed-files view); it advised only on general rules, without trial
+  IDs or labels.
+- Labels were committed (`3981da0`) before scoring. No labels and no
+  classifier code changed after scoring. Results:
+  `data/validation/alzheimers-final_results.json`.
+
+| Category | Positive trials | Precision | 95% range | Recall | 95% range |
+|---|---|---|---|---|---|
+| Upper age limit | 23 | 1.00 | 0.86–1.00 | 1.00 | 0.86–1.00 |
+| Kidney function | 18 | 1.00 | 0.80–1.00 | 0.83 | 0.61–0.94 |
+| Liver function | 16 | 1.00 | 0.77–1.00 | 0.81 | 0.57–0.93 |
+| HIV | 8 | 1.00 | 0.68–1.00 | 1.00 | 0.68–1.00 |
+| Hepatitis B or C | 7 | 1.00 | 0.57–1.00 | 0.71 | 0.36–0.92 |
+| Prior or concurrent cancer | 17 | 1.00 | 0.77–1.00 | 0.76 | 0.53–0.90 |
+| Body weight or BMI | 6 | 1.00 | 0.44–1.00 | 0.50 | 0.19–0.81 |
+| Psychiatric history | 19 | 0.95 | 0.75–0.99 | 0.95 | 0.75–0.99 |
+| Substance use | 15 | 1.00 | 0.78–1.00 | 0.93 | 0.70–0.99 |
+| Pregnancy or breastfeeding | 18 | 1.00 | 0.82–1.00 | 1.00 | 0.82–1.00 |
+| Language | 9 | 1.00 | 0.44–1.00 | 0.33 | 0.12–0.65 |
+
+Brain metastases and performance status are not shown for Alzheimer's (they
+are oncology-only). No trial in the sample excluded either, but the
+classifier flagged brain metastases in 5 trials (below).
+
+**What it shows:**
+
+- **The classifier mostly misses exclusions; it rarely invents them.** Of
+  390 labels, 29 disagree: 23 misses and 6 false flags. Five of the false
+  flags are brain metastases, which is hidden for Alzheimer's, so in the
+  groups shown it is 23 misses against 1 false flag. Section 5's Alzheimer's
+  figures are therefore more likely too low than too high.
+- **4 of the 23 misses come from rules added during review, before
+  scoring:** three "morbid obesity" cells (body weight) and one caregiver
+  language requirement. The classifier was written before these rules.
+- **Language (recall 0.33) and body weight (0.50) miss the most.** Their
+  ranges are wide (9 and 6 positive trials).
+- **Psychiatric history**, the figure that was under review, scored 0.95
+  precision and 0.95 recall, counting only psychiatric conditions separate
+  from Alzheimer's disease.
+
+**Disagreements** (kept as known limitations; the classifier was not
+changed for them):
+
+| Trial | Category | Error | Criteria sentence |
+|---|---|---|---|
+| NCT03919669 | Kidney, liver | Missed | "Evidence of unstable or untreated clinically significant gastrointestinal, cardiovascular, hepatic, renal, … disorder or disease." |
+| NCT05552157 | Kidney, liver | Missed | "Hepatic or renal abnormalities that in the opinion of the investigator would interfere with participation in or analysis of the trial." |
+| NCT03435861 | Kidney, liver | Missed | "Significant cardiovascular, pulmonary, renal, liver, infectious disease, … that would preclude treatment with p38 MAP kinase inhibitor …" |
+| NCT04263519 | Hepatitis B or C | Missed | "… any active infection, active malignancy except non-melanomatous skin cancers, cirrhosis, active hepatitis, …" |
+| NCT03435861 | Hepatitis B or C | Missed | "Infection with hepatitis A, B or C or HIV." |
+| NCT05578443 | Prior or concurrent cancer | Missed | "… Presence of malignant tumor" |
+| NCT06432166 | Prior or concurrent cancer | Missed | "Has had a history within the last 5 years of a primary or recurrent malignant disease with the exception of non-melanoma skin cancers, …" |
+| NCT03919669 | Prior or concurrent cancer | Missed | "… unstable or untreated clinically significant … neoplastic … disorder or disease. Stable, treated … non-metastatic dermatologic or prostatic cancer, etc. are acceptable" |
+| NCT06254469 | Prior or concurrent cancer | Missed | "Preexisting major neurologic or other physical illness that could confound results (e.g., multiple sclerosis, diabetes, cancer)" |
+| NCT04592874 | Brain metastases | False flag | "History or evidence of clinically significant brain disease other than AD." |
+| NCT02246075 | Brain metastases | False flag | "Specific degenerative CNS disease diagnosis other than AD (eg, Huntington's disease, …)" |
+| NCT04263519 | Brain metastases | False flag | "Any specific CNS disease other than suspected AD, such as major clinical stroke, brain tumor, …" |
+| NCT06519357 | Brain metastases | False flag | "Other central nervous system diseases that may cause cognitive impairment (e.g., … brain tumor, …)." |
+| NCT07367815 | Brain metastases | False flag | "Brain disease (other than AD) that may cause dementia" |
+| NCT02884492 | Body weight or BMI | Missed | "Conditions precluding entry into the scanners (e.g. morbid obesity, claustrophobia, etc.)." |
+| NCT05552157 | Body weight or BMI | Missed | "Morbid obesity with significant comorbidities or that would preclude MRI imaging." |
+| NCT02831283 | Body weight or BMI | Missed | "Conditions precluding entry into the scanners (e.g., morbid obesity, claustrophobia, etc.)." |
+| NCT05578443 | Psychiatric history | Missed | "… and the total score of HAMD (24-item version) ≤20 points" (an inclusion cut-off on a depression scale) |
+| NCT02246075 | Psychiatric history | False flag | "Antipsychotics; low doses … are allowed only if given for sleep disturbances, agitation and/or aggression, …" (a drug rule, not a psychiatric condition) |
+| NCT02246075 | Substance use | Missed | "Clinically significant urine drug screen (UDS) or serum alcohol test result in the judgment of the investigator (including medical marijuana)" |
+| NCT02884492 | Language | Missed | "Written and oral fluency in English or Spanish." |
+| NCT02831283 | Language | Missed | "Written and oral fluency in English or Spanish." |
+| NCT05552157 | Language | Missed | "Fluency in DIAN-TU trial approved language …" |
+| NCT02246075 | Language | Missed | "Fluency (oral and written) in the language in which the standardized tests will be administered" |
+| NCT04263519 | Language | Missed | "Education level, English language skills and literacy indicates subject will be able to complete all assessments." |
+| NCT06519357 | Language | Missed | Caregiver requirement: "Can read, understand, and speak the designated language at the study center." |
+
+Rows with two categories count as two disagreements (29 in all).
+
 ### Known limitations
 
-- Only lung cancer is validated, on 60 trials in two samples of 30. Heart
-  failure, type 2 diabetes, Alzheimer's disease and depression are not.
+- Lung cancer is validated on 60 trials (two samples of 30) and Alzheimer's
+  disease on 30 (one sample). Heart failure, type 2 diabetes and depression
+  are not.
+- **Alzheimer's: language and body weight are often missed.** Language
+  recall is 0.33: requirements naming a language ("fluency in English or
+  Spanish", "English language skills"), naming none ("approved language",
+  "the language in which the standardized tests will be administered") or
+  set on the caregiver are not read. Body-weight recall is 0.50: "morbid
+  obesity" is not read as a weight limit.
+- **Organs named in a list of diseases are missed** for kidney and liver
+  ("…hepatic, renal, hematological… disorder", "Hepatic or renal
+  abnormalities"): 3 Alzheimer's trials, 6 cells.
+- **Brain-metastases false flags on broad "other brain disease" rules:** 5
+  of 30 Alzheimer's trials ("Brain disease (other than AD) that may cause
+  dementia", lists that include "brain tumor"). The group is hidden for
+  Alzheimer's, so the app's figures are not affected, but the same wording
+  could appear in cancer trials.
+- **Other Alzheimer's misses:** hepatitis without "B or C" ("active
+  hepatitis", "hepatitis A, B or C"; lung cancer v2 had the same miss);
+  prior cancer worded as "malignant tumor", "neoplastic … disorder" or
+  "cancer" given as an example; a depression-scale cut-off in an inclusion
+  rule (HAMD ≤20); a required drug or alcohol screen. One false flag: an
+  antipsychotic-drug rule read as a psychiatric exclusion.
+- **Some trials only refer to another study's criteria** (4 of 30 in the
+  Alzheimer's sample: NCT03503331, NCT02434666, NCT02406027, NCT04314934),
+  so exclusions that are not written out on ClinicalTrials.gov are missed by
+  the classifier and the labels alike. This is another reason the figures
+  may be too low.
 - **Missed exclusions in v2** (table above):
   - Brain-metastasis rules worded as "unless treated/asymptomatic and
     stable", or set out as conditions brain metastases must meet.
@@ -411,8 +548,10 @@ the fair estimate. Only the categories that changed are shown.
 
   Outside the samples, the search also returns clearly off-topic trials,
   such as traumatic brain injury (NCT04063215) and bile-duct cancer
-  (NCT07691515, NCT07962617). Tightening the search is planned after
-  judging, since it would change the figures and the v2 check.
+  (NCT07691515, NCT07962617). The Alzheimer's search has the same problem:
+  its sample included a COVID-19 vaccine trial (NCT04840992). Tightening the
+  searches is planned after judging, since it would change the figures and
+  the validation checks.
 - **Body weight is falsely flagged when a kidney formula mentions body
   weight,** such as the Cockcroft-Gault creatinine clearance formula
   (e.g. NCT05989542: "(140 - age[yr]) × body weight (kg) × 1.23 …"). In a
@@ -427,7 +566,11 @@ the fair estimate. Only the categories that changed are shown.
   spots with a classifier built with Claude. For v1, the author reviewed the
   12 judgement-call notes, spot-checked 8 other trials and checked the
   psychiatric column; for v2, the author checked the 27 judgement-call notes
-  with AI assistance.
+  with AI assistance. The Alzheimer's labels were also drafted by Claude,
+  in a separate chat that never saw the classifier's predictions, and the
+  author reviewed the unsure judgement calls with that chat. 4 Alzheimer's
+  misses rest on rules added in that review (morbid obesity, a caregiver's
+  language).
 
 Details, labelling rules and the v1 trial-by-trial list:
 [`data/validation/LABEL_CHANGES.md`](data/validation/LABEL_CHANGES.md).

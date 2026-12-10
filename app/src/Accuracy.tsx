@@ -41,9 +41,7 @@ export function Accuracy({ info, order }: { info: AccuracyInfo; order: string[] 
     <details className="accuracy" onToggle={(e) => load(e.currentTarget.open)}>
       <summary>How accurate is this?</summary>
       <p>
-        The classifier was checked against 30 randomly chosen lung cancer trials that were not
-        used to tune it. Labels were drafted by Claude, and the author checked the judgement
-        calls with AI assistance. <strong>Precision</strong>: of the trials flagged as excluding a group, the share
+        {info.intro} <strong>Precision</strong>: of the trials flagged as excluding a group, the share
         that really do. <strong>Recall</strong>: of the trials that really exclude a group, the
         share flagged. Ranges are 95%.
       </p>
@@ -85,7 +83,7 @@ export function Accuracy({ info, order }: { info: AccuracyInfo; order: string[] 
           <li key={n}>{n}</li>
         ))}
         <li>
-          Method, the trial-by-trial mistakes and the earlier sample:{' '}
+          Method, sample history and the trial-by-trial mistakes:{' '}
           <a href={info.more}>README section 6</a>.
         </li>
       </ul>

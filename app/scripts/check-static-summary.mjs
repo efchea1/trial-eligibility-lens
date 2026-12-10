@@ -34,10 +34,11 @@ need(`${top.label} (${top.overall.pct.toFixed(1)}%)`, 'lung cancer top figure')
 // Condition notes are filled in from the data, not typed by hand.
 if (html.includes('{pct:')) problems.push('a condition note placeholder was not filled in')
 const alz = JSON.parse(readFileSync(join(dataDir, 'alzheimers.json'), 'utf-8'))
-need(`psychiatric history figure (${alz.categories.psychiatric.overall.pct.toFixed(1)}%) is under review`, "Alzheimer's psychiatric note")
+need(`Psychiatric history (${alz.categories.psychiatric.overall.pct.toFixed(1)}%) was checked on 30 hand-labelled trials`, "Alzheimer's psychiatric note")
 
 need('Preliminary', 'caveat')
-need('60 hand-labelled', 'validation note')
+need('60 hand-labelled lung cancer', 'lung cancer validation note')
+need('30 hand-labelled Alzheimer', "Alzheimer's validation note")
 need('Do not cite', 'caveat')
 need('https://github.com/efchea1/trial-eligibility-lens', 'repo link')
 need('#6-validation', 'README section 6 link')

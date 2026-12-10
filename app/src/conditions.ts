@@ -8,6 +8,8 @@ export const REPO = 'https://github.com/efchea1/trial-eligibility-lens'
 export type AccuracyInfo = {
   /** Path of the scored validation results, as written by score_validation.py. */
   file: string
+  /** How the sample was drawn and labelled, shown above the table. */
+  intro: string
   /** Sentences shown under the table. */
   notes: string[]
   /** Link to the full method and results. */
@@ -39,6 +41,8 @@ export const CONDITIONS: Condition[] = [
         'On 30 trials not used for tuning, it mostly missed exclusions rather than inventing them, so these figures are more likely slightly too low than too high. See “How accurate is this?” below the table.',
       accuracy: {
         file: '/data/validation/lung-cancer.json',
+        intro:
+          'The classifier was checked against 30 randomly chosen lung cancer trials that were not used to tune it. Labels were drafted by Claude, and the author checked the judgement calls with AI assistance.',
         notes: [
           '30 trials is a small sample, so every range is wide. Body weight (2 trials) is barely measured, and language (no trials) is not measured.',
           'Known weakness: trials that enrol people with brain metastases can be flagged as excluding them.',
@@ -55,7 +59,23 @@ export const CONDITIONS: Condition[] = [
     name: "Alzheimer's disease",
     hidden: ONCOLOGY_ONLY,
     note:
-      'The psychiatric history figure ({pct:psychiatric}) is under review. The classifier cannot yet tell apart psychiatric rules that relate to the disease being studied from rules that exclude people with a separate psychiatric condition.',
+      "Psychiatric history ({pct:psychiatric}) was checked on 30 hand-labelled trials, counting only psychiatric conditions separate from Alzheimer's disease: precision 0.95 (0.75–0.99), recall 0.95 (0.75–0.99).",
+    validation: {
+      headline: "checked against 30 hand-labelled Alzheimer's trials",
+      detail:
+        'On 30 randomly chosen trials, it mostly missed exclusions rather than inventing them (23 misses and 1 false flag in the groups shown), so these figures are more likely too low than too high. See “How accurate is this?” below the table.',
+      accuracy: {
+        file: '/data/validation/alzheimers.json',
+        intro:
+          "The classifier was checked against 30 randomly chosen Alzheimer's trials. Labels were drafted by Claude in a separate chat that never saw the classifier's predictions, and the author reviewed the unsure judgement calls with that chat.",
+        notes: [
+          '30 trials is a small sample, so every range is wide.',
+          'Known weaknesses: language requirements and body-weight limits are often missed (recall 0.33 and 0.50), as are kidney and liver named only in a list of diseases.',
+          "Some trials only refer to another study's criteria (4 of 30 here), so exclusions not written out on ClinicalTrials.gov are missed. One trial in the sample was a COVID-19 vaccine trial, which the ClinicalTrials.gov search returns; it is counted in the figures above.",
+        ],
+        more: `${REPO}#6-validation`,
+      },
+    },
   },
   {
     slug: 'depression',
