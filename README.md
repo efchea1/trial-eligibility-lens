@@ -861,7 +861,28 @@ changed for them):
   within one year" ("cancer treatment" is skipped on purpose, to avoid
   matching cancer therapies), "malignant disease", "brain cancer",
   "neoplastic diseases", "leukemia" and "medullary thyroid carcinoma".
-  Type 2 diabetes and Alzheimer's had similar misses.
+  Type 2 diabetes and Alzheimer's had similar misses. Prior-cancer patterns
+  were written for cancer trials, which usually say "other malignancy".
+  Non-cancer trials usually name cancer plainly, so prior-cancer figures for
+  the four non-cancer conditions are likely too low; measured recall was
+  lung cancer 0.95, Alzheimer's 0.76, type 2 diabetes 0.58, depression 1.00
+  (only 3 trials) and heart failure 0.23. Not fixed, to keep the
+  validations blind; planned after judging with fresh samples.
+- **Registry entries sometimes list an inclusion rule under Exclusion
+  Criteria.** For example, NCT06128980 lists "18 years or older and able to
+  consent" as an exclusion, so the classifier reads it as an upper age
+  limit. This trial is the upper-age example shown on the live heart
+  failure page, and it is wrongly counted in heart failure's upper-age
+  figure (40.2%). It was not in the validation sample, so the sample's
+  1.00/1.00 upper-age score does not reflect it. Across all five
+  conditions, 5 analysed trials are flagged for upper age only because of
+  an exclusion line containing "or older", "or over" or "and over": lung
+  cancer 4, heart failure 1, type 2 diabetes 0, Alzheimer's 0, depression
+  0. All 5 are wrong: four are minimum ages ("19 years of age or older",
+  "18 years or older at the time of screening") and one is a definition of
+  childbearing potential ("… 12 months if aged 56 years or older"). This
+  changes lung cancer's upper-age figure by about 0.1 percentage point and
+  heart failure's by about 0.2. Not fixed, to keep the validations blind.
 - **"Preferentially recruit … people with HIV" was read as an HIV
   exclusion** in a heart failure trial. The sentence is an inclusion
   criterion, but it also contains "not" ("do not use bubble packs and do
