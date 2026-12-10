@@ -2,7 +2,7 @@
 
 **Live app: https://leftout.amplify.app/**
 
-**See who clinical trials shut out, and whether you are one of them.**
+**See who clinical trials shut out.**
 
 Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hackathon · Apache 2.0
 
@@ -16,11 +16,11 @@ Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hac
 > lung cancer trials in two samples, and against 30 hand-labelled trials
 > each for Alzheimer's disease and type 2 diabetes in blind samples (section
 > 6); the app's "How accurate is this?" panel shows the scores. Heart
-> failure and depression have not been validated. A weekly data refresh with safety checks is built, but
-> **scheduled refreshes are switched off until judging ends (February 12,
-> 2027)**, so the live figures match this submission; section 5 will be
-> updated to the latest figures at submission. Weekly refreshes resume after
-> judging.
+> failure and depression have not been validated. A weekly data refresh with
+> safety checks is built, but **scheduled refreshes are switched off until
+> judging ends (February 12, 2027)**, so the live figures match this
+> submission; section 5 will be updated to the latest figures at submission.
+> Weekly refreshes resume after judging.
 
 ---
 
@@ -29,9 +29,13 @@ Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hac
 Clinical trials decide who gets early access to new treatments, and their
 results decide how drugs are used for everyone afterwards. But trial
 eligibility rules routinely exclude older adults, people with kidney or liver
-disease, people living with HIV and people who have had cancer before, often
-because rules are copied from one trial to the next rather than for safety.
-The patients most likely to take a drug after approval are often the ones
+disease, people living with HIV and people who have had cancer before. FDA
+itself notes that some eligibility criteria have become "commonly accepted
+over time or used as a template across trials", excluding groups such as older
+adults and people with prior cancers or HIV "without strong clinical or
+scientific justification"
+([FDA guidance, December 2025](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/enhancing-participation-clinical-trials-eligibility-criteria-enrollment-practices-and-trial-designs),
+p. 4). The patients most likely to take a drug after approval are often the ones
 least likely to have been studied.
 
 The evidence:
@@ -45,9 +49,9 @@ The evidence:
 - **84%** of 297 cancer protocols submitted to FDA in 2015 excluded people
   with known HIV (Jin et al., *J Clin Oncol* 2017;35:3745).
 - FDA's current guidance (*Enhancing Participation in Clinical Trials*,
-  December 2025) says some eligibility criteria have become templates that
-  exclude older adults, people with prior cancers or HIV, and others without
-  strong justification. ASCO and Friends of Cancer Research made the same case
+  December 2025) says eligibility criteria should be broadened as safety
+  experience with a drug grows, and that "any remaining exclusions should be
+  justified" (p. 4). ASCO and Friends of Cancer Research made the same case
   for oncology in 2017 (Kim et al., *J Clin Oncol* 2017;35:3737).
 
 In 2018, a lung cancer specialist described a healthy, active retiree with
@@ -159,13 +163,26 @@ npm run check:switch   # after a build: switches condition in headless Chrome an
 
 ## 3. Screenshots
 
-*To be added once the app is live.*
+Taken from the [live app](https://leftout.amplify.app/) on December 9, 2026.
+
+**The main table:** for lung cancer, the share of 3,802 trials that exclude
+each group, with 95% intervals and the validation banner.
+
+![The lung cancer page: banner, condition picker and the table of excluded groups](docs/img/main-table.png)
+
+**One group opened:** "Prior or concurrent cancer", broken down by phase,
+lead sponsor, start date and recruiting status, with example sentences
+linked to their trials.
+
+![Prior or concurrent cancer opened, showing breakdowns and example sentences](docs/img/group-opened.png)
+
+**"How accurate is this?":** precision and recall for each group, from the
+lung cancer validation sample (section 6).
+
+![The How accurate is this? box for lung cancer](docs/img/accuracy.png)
 
 | Image | What to notice |
 |---|---|
-| `docs/img/exclusion-map.png` | *(placeholder)* How often each group is excluded from lung cancer trials |
-| `docs/img/drill-down.png` | *(placeholder)* The exact criterion text behind one trial's classification |
-| `docs/img/checker.png` | *(placeholder)* The checker run on a labelled example profile |
 | `docs/img/architecture.png` | *(placeholder)* The architecture: the static site on Amplify Gen 3 Hosting, deployed from `main`, and the weekly GitHub Actions refresh |
 
 ## 4. What broke, and the fix
@@ -246,6 +263,10 @@ Caveats:
 3. **Alzheimer's third place is effectively a tie.** Kidney function (44.4%)
    and substance use (44.0%, 239 trials) differ by two trials, and their 95%
    intervals almost completely overlap.
+4. **Kidney figures can include trials that require kidney disease** (the
+   trial enrols those patients) and a known "adrenal" matching bug; in the
+   type 2 diabetes check these caused 3 false flags, partly offset by 2 misses
+   (section 6).
 
 For lung cancer, about a fifth of kidney and liver exclusions name the organ
 but give no objective threshold, and about half of prior-cancer exclusions
@@ -616,6 +637,10 @@ Rows with two categories count as two disagreements (20 in all).
   decided after the classifier was built: a trial that requires kidney
   disease or proteinuria at inclusion enrols that group, and a contraception
   requirement alone does not exclude pregnancy. The classifier counts both.
+- **Planned after judging:** fixing the kidney pattern so that it no longer
+  matches inside "adrenal" and no longer counts trials that require kidney
+  disease at inclusion. Both fixes will be checked on fresh validation
+  samples, because the current samples were used to find them.
 - **Judgement calls the type 2 diabetes drafter flagged:** needle phobia counted as psychiatric, medullary thyroid
   carcinoma as prior cancer, and generic "hepatitis" as hepatitis B or C.
   Other readings would change a few cells.
@@ -728,6 +753,6 @@ current `data/summary/` files.
 - Colombijn JMT, et al. *JAMA Network Open*. 2024;7(3):e240427. doi:10.1001/jamanetworkopen.2024.0427
 - Kim ES, et al. *J Clin Oncol*. 2017;35(33):3737–3744
 - Jin S, Pazdur R, Sridhara R. *J Clin Oncol*. 2017;35(33):3745–3752. doi:10.1200/JCO.2017.73.4186
-- US FDA. *Enhancing Participation in Clinical Trials: Eligibility Criteria, Enrollment Practices, and Trial Designs.* Guidance for Industry, Revision 1, December 2025
+- US FDA. *Enhancing Participation in Clinical Trials — Eligibility Criteria, Enrollment Practices, and Trial Designs.* Guidance for Industry, Revision 1, December 2025. Docket FDA-2019-D-1264. [Guidance page](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/enhancing-participation-clinical-trials-eligibility-criteria-enrollment-practices-and-trial-designs); [PDF](https://www.fda.gov/media/190162/download). The "template" wording is in section II, p. 4.
 - Gerber DE. Clinical trials exclude too many patients. *STAT*, 2018
 - ClinicalTrials.gov API v2
