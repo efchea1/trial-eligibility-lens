@@ -14,9 +14,10 @@ Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hac
 > and recruiting status, and example sentences. All numbers are
 > **preliminary**. The classifier has been checked against 60 hand-labelled
 > lung cancer trials in two samples, and against 30 hand-labelled trials
-> each for Alzheimer's disease, type 2 diabetes and depression in blind
-> samples (section 6); the app's "How accurate is this?" panel shows the
-> scores. Only heart failure has not been validated. A weekly data refresh with
+> each for heart failure, Alzheimer's disease, type 2 diabetes and
+> depression in blind samples (section 6); the app's "How accurate is
+> this?" panel shows the scores. All five conditions have now been checked,
+> on small samples. A weekly data refresh with
 > safety checks is built, but **scheduled refreshes are switched off until
 > judging ends (February 12, 2027)**, so the live figures match this
 > submission; section 5 will be updated to the latest figures at submission.
@@ -221,10 +222,9 @@ measured in the hand-labelled validation.
 
 ## 5. What I found (preliminary, as of 2026-12-09)
 
-> **Every figure in this section is preliminary.** Lung cancer, Alzheimer's
-> disease, type 2 diabetes and depression have been checked against hand
-> labels, on small samples (section 6); only heart failure has not. Do not
-> cite these numbers yet.
+> **Every figure in this section is preliminary.** All five conditions have
+> been checked against hand labels, but only on small samples (section 6).
+> Do not cite these numbers yet.
 >
 > These figures are a snapshot from the December 9, 2026 refresh (identical
 > to the December 8 pull), and will be updated to the latest figures at
@@ -284,6 +284,10 @@ Caveats:
    trial enrols those patients) and a known "adrenal" matching bug; in the
    type 2 diabetes check these caused 3 false flags, partly offset by 2 misses
    (section 6).
+5. **Heart failure prior cancer (20.2%, 114 trials; not in the table above)
+   is likely much too low.** Prior or concurrent cancer is likely much too
+   low for heart failure: in a blind check of 30 trials, the classifier
+   found only 3 of 13 trials that exclude it (recall 0.23). See section 6.
 
 For lung cancer, about a fifth of kidney and liver exclusions name the organ
 but give no objective threshold, and about half of prior-cancer exclusions
@@ -292,12 +296,12 @@ allow some exceptions (usually for skin cancer or cancers treated long ago).
 ## 6. Validation
 
 Lung cancer has been checked against two hand-labelled samples of 30 trials
-each, and Alzheimer's disease, type 2 diabetes and depression against one
-blind sample of 30 each. Only heart failure has not been checked. For lung
-cancer, the second sample (v2) is the main result: it was drawn after the
-classifier fixes and was not used to change the classifier. The first sample
-(v1) is kept below as the earlier result. The Alzheimer's, type 2 diabetes
-and depression results follow.
+each, and Alzheimer's disease, type 2 diabetes, depression and heart failure
+against one blind sample of 30 each, so all five conditions have now been
+checked. For lung cancer, the second sample (v2) is the main result: it was
+drawn after the classifier fixes and was not used to change the classifier.
+The first sample (v1) is kept below as the earlier result. The Alzheimer's,
+type 2 diabetes, depression and heart failure results follow.
 
 ### Main result: second sample (v2), not used for tuning
 
@@ -723,11 +727,153 @@ changed for them):
 
 Rows with two categories count as two disagreements (11 in all).
 
+### Heart failure: one blind sample
+
+**Sample:** 30 heart failure trials
+(`data/validation/heart-failure_tolabel.csv`), a simple random sample
+without stratification from the 565 trials with readable inclusion and
+exclusion sections. To reproduce it, from `pipeline/`:
+
+```bash
+python make_validation_sample.py --slug heart-failure --n 30 --seed 2034 \
+  --name heart-failure --split
+```
+
+**How it was labelled** (details in
+[`HEART_FAILURE_SAMPLE_NOTE.md`](data/validation/HEART_FAILURE_SAMPLE_NOTE.md)):
+
+- The classifier's answers (`data/validation/heart-failure_pred.csv`) were
+  committed before labelling began (`3b09038`), in a separate file.
+- Labels were drafted by Claude in a fresh incognito chat that saw only the
+  file to label and
+  [`LABEL_CHANGES.md`](data/validation/LABEL_CHANGES.md), never the
+  classifier's predictions. Its judgement calls are in
+  [`heart-failure_draft_notes.csv`](data/validation/heart-failure_draft_notes.csv).
+- Heart failure itself, its type, severity, ejection fraction or NYHA class
+  is not one of the groups.
+- The author reviewed the unsure judgement calls with that chat. Rules
+  decided in that review, before scoring, are in `LABEL_CHANGES.md` under
+  "Heart failure labelling rules" (a body-size limit with no weight number,
+  such as fitting in a scanner, does not count; "mental condition" with no
+  psychiatric illness named is not psychiatric; excluding all women of
+  childbearing potential counts as a pregnancy exclusion; a trial that
+  requires kidney disease but also excludes dialysis, kidney transplant or
+  a lower eGFR counts as a kidney exclusion; a catch-all that names
+  psychiatric conditions counts). They changed 2 cells and set 2 that had
+  been left blank.
+- The author's separate Claude planning chat did not see this sample's
+  predictions. During the review, the author shared some of the drafter's
+  questions with it, including criteria text and draft labels (with trial
+  IDs removed); it advised on the general rules, and the decisions were
+  applied in the incognito chat.
+- Labels were committed (`353755c`) before scoring. No labels and no
+  classifier code changed after scoring. Results:
+  `data/validation/heart-failure_results.json`.
+- 3 trials in the sample are not heart failure trials (haemodialysis
+  patients with coronary artery calcification, mechanical aortic valve
+  anticoagulation, type 1 diabetes with kidney disease) and 4 are
+  borderline (dyspnoea with no diagnosis named, V-A ECMO, heart muscle
+  damage after a heart attack, people at risk of heart failure). The search
+  returns them; all are kept and labelled on what is written.
+
+| Category | Positive trials | Precision | 95% range | Recall | 95% range |
+|---|---|---|---|---|---|
+| Upper age limit | 14 | **1.00** | 0.78–1.00 | **1.00** | 0.78–1.00 |
+| Kidney function | 23 | **1.00** | 0.86–1.00 | **1.00** | 0.86–1.00 |
+| Liver function | 8 | 1.00 | 0.68–1.00 | 1.00 | 0.68–1.00 |
+| HIV | 2 | 0.67 | 0.21–0.94 | 1.00 | 0.34–1.00 |
+| Hepatitis B or C | 1 | 1.00 | 0.21–1.00 | 1.00 | 0.21–1.00 |
+| Prior or concurrent cancer | 13 | 1.00 | 0.44–1.00 | **0.23** | 0.08–0.50 |
+| Body weight or BMI | 11 | 0.90 | 0.60–0.98 | 0.82 | 0.52–0.95 |
+| Psychiatric history | 3 | 1.00 | 0.44–1.00 | 1.00 | 0.44–1.00 |
+| Substance use | 5 | 1.00 | 0.57–1.00 | 1.00 | 0.57–1.00 |
+| Pregnancy or breastfeeding | 20 | 1.00 | 0.83–1.00 | 0.95 | 0.76–0.99 |
+| Language | 3 | 1.00 | 0.34–1.00 | 0.67 | 0.21–0.94 |
+
+Brain metastases and performance status are not shown for heart failure
+(they are oncology-only). No trial in the sample excluded either, and the
+classifier flagged neither.
+
+**What it shows:**
+
+- **The classifier mostly misses exclusions; it rarely invents them.** Of
+  390 labels, 16 disagree: 14 misses and 2 false flags, all in the groups
+  shown.
+- **Kidney function and upper age limit, two of heart failure's four most
+  common groups, scored 1.00 for both precision and recall.** All 23 kidney
+  and 14 upper-age trials were found, with no false flags. This includes
+  the two trials that require kidney disease (both also exclude dialysis,
+  a kidney transplant or a lower eGFR, so they count as kidney exclusions).
+- **Prior or concurrent cancer is badly missed (recall 0.23):** 10 of the
+  13 trials that exclude it were not found. The prior-cancer patterns only
+  match cancer words with a qualifier such as "other", "prior", "history
+  of" or "active", or "malignancy" followed by "other than" or "within".
+  They do not match bare "malignancy" or "malignant neoplasms", "end-stage
+  malignancy", "cancer treatment" (excluded on purpose, to skip cancer
+  therapies), "neoplastic disease", or a named cancer such as leukaemia or
+  carcinoma. So heart failure's prior-cancer figure in section 5 (20.2%) is
+  likely much too low.
+- **The rest are single misses and false flags:** a weight limit written as
+  "Weight above 300 lbs", "morbid obesity", "Women of childbearing
+  potential" and a "protocol-derived language" rule were missed; a BMI
+  bound that is one of five optional features was flagged; and a trial
+  that preferentially recruits people with HIV was read as excluding them.
+  The pregnancy miss comes from a rule decided in review (excluding all
+  women of childbearing potential counts); no other disagreement depends
+  on a heart failure review rule.
+
+**Disagreements** (kept as known limitations; the classifier was not
+changed for them):
+
+| Trial | Category | Error | Criteria sentence |
+|---|---|---|---|
+| NCT04551222 | Prior or concurrent cancer | Missed | "History of blood diseases in the past year: Aplastic anemia, … Thrombocytopenia or leukemia." |
+| NCT03629340 | Prior or concurrent cancer | Missed | "11. End-stage malignancy; …" |
+| NCT05084235 | Prior or concurrent cancer | Missed | "Cancer treatment within one year beside prostate cancer and basal cell carcinoma" |
+| NCT03159988 | Prior or concurrent cancer | Missed | "Any other neurological, psychiatric, or medical illness … expected to interfere with cognitive function or memory including … brain cancer …" |
+| NCT02900378 | Prior or concurrent cancer | Missed | "… limited physical activity and/or fatigue due to medical conditions other than HF, such as … malignant disease …" |
+| NCT07855692 | Prior or concurrent cancer | Missed | "14. Patients with malignant neoplasms." |
+| NCT07738276 | Prior or concurrent cancer | Missed | "Personal or first-degree family history of medullary thyroid carcinoma or multiple endocrine neoplasia type 2" |
+| NCT06217302 | Prior or concurrent cancer | Missed | "Cancer treatment (excluding non-melanoma skin cancer …, resected non-metastatic breast or prostate cancer) within one year of screening." |
+| NCT02502747 | Prior or concurrent cancer | Missed | "Known hematologic and neoplastic diseases"; "Life expectancy of less than 2 years from any non-cardiac cause or neoplastic disease" |
+| NCT05093621 | Prior or concurrent cancer | Missed | "Malignancy or other non-cardiac condition limiting life expectancy to \<12 months" |
+| NCT02966028 | Body weight or BMI | Missed | "Weight above 300 lbs (136 kg)" |
+| NCT02923609 | Body weight or BMI | Missed | "diminished functional capacity due to non-cardiac co-morbidities (COPD, PAOD, morbid obesity)" |
+| NCT03629340 | Body weight or BMI | False flag | "Body Mass Index (BMI) ≥ 30 kg/m² …" (one of five metabolic-syndrome features, three required) |
+| NCT03102827 | Pregnancy or breastfeeding | Missed | "Women of childbearing potential" (exclusion) |
+| NCT02966028 | Language | Missed | "… inability to speak and read in the protocol-derived language of that patient's clinical site …" |
+| NCT06029712 | HIV | False flag | "… the investigators will preferentially recruit the following patient groups: people with HIV for a recruitment subgroup …" |
+
+16 disagreements in all.
+
 ### Known limitations
 
-- Lung cancer is validated on 60 trials (two samples of 30), and Alzheimer's
-  disease, type 2 diabetes and depression on 30 each (one sample each).
-  Only heart failure is not.
+- Lung cancer is validated on 60 trials (two samples of 30), and heart
+  failure, Alzheimer's disease, type 2 diabetes and depression on 30 each
+  (one sample each). All five conditions are checked, but every sample is
+  small.
+- **Prior cancer without a qualifier is missed** (heart failure recall
+  0.23). The patterns need a word such as "other", "prior", "history of" or
+  "active" before the cancer word, or "other than" or "within" after
+  "malignancy". Missed in the heart failure sample: "Patients with
+  malignant neoplasms", "Malignancy or other non-cardiac condition
+  limiting life expectancy", "End-stage malignancy", "Cancer treatment
+  within one year" ("cancer treatment" is skipped on purpose, to avoid
+  matching cancer therapies), "malignant disease", "brain cancer",
+  "neoplastic diseases", "leukemia" and "medullary thyroid carcinoma".
+  Type 2 diabetes and Alzheimer's had similar misses.
+- **"Preferentially recruit … people with HIV" was read as an HIV
+  exclusion** in a heart failure trial. The sentence is an inclusion
+  criterion, but it also contains "not" ("do not use bubble packs and do
+  not have daily medication support"), and the classifier counts an inclusion
+  criterion that mentions HIV and contains a negation word as an
+  exclusion.
+- **Heart failure misses:** a weight limit written as "Weight above 300
+  lbs (136 kg)" ("above" is not one of the comparison words the weight
+  pattern accepts; the depression sample missed "Weight\> 440 lbs"),
+  "morbid obesity" as a weight limit (as in Alzheimer's), "Women of
+  childbearing potential" as an exclusion, and "inability to speak and read
+  in the protocol-derived language" (language).
 - **Placeholder maximum ages count as upper age limits.** The classifier
   ignores a maximum age of 100 years or more, but counts "99 Years", which
   usually means no limit. 64 analysed trials have it: lung cancer 43, type 2
@@ -832,7 +978,10 @@ Rows with two categories count as two disagreements (11 in all).
   its sample included a COVID-19 vaccine trial (NCT04840992). So does the
   type 2 diabetes search: its sample included type 1 diabetes, heart failure
   and kidney disease trials. The depression sample included two bipolar
-  depression trials rather than major depressive disorder trials. Tightening the
+  depression trials rather than major depressive disorder trials. The heart
+  failure sample included 3 trials that are not heart failure trials
+  (haemodialysis with coronary calcification, mechanical aortic valve,
+  type 1 diabetes with kidney disease) and 4 borderline ones. Tightening the
   searches is planned after judging, since it would change the figures and
   the validation checks.
 - **Body weight is falsely flagged when a kidney formula mentions body
@@ -849,10 +998,10 @@ Rows with two categories count as two disagreements (11 in all).
   spots with a classifier built with Claude. For v1, the author reviewed the
   12 judgement-call notes, spot-checked 8 other trials and checked the
   psychiatric column; for v2, the author checked the 27 judgement-call notes
-  with AI assistance. The Alzheimer's, type 2 diabetes and depression labels
-  were also drafted by Claude, each in a separate chat that never saw the classifier's
-  predictions, and the author reviewed the unsure judgement calls with that
-  chat. 4 Alzheimer's misses rest on rules added in that review (morbid
+  with AI assistance. The Alzheimer's, type 2 diabetes, depression and heart
+  failure labels were also drafted by Claude, each in a separate chat that
+  never saw the classifier's predictions, and the author reviewed the unsure
+  judgement calls with that chat. 4 Alzheimer's misses rest on rules added in that review (morbid
   obesity, a caregiver's language).
 
 Details, labelling rules and the v1 trial-by-trial list:

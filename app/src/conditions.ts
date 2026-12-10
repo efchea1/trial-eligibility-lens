@@ -56,7 +56,30 @@ export const CONDITIONS: Condition[] = [
       },
     },
   },
-  { slug: 'heart-failure', name: 'Heart failure', hidden: ONCOLOGY_ONLY },
+  {
+    slug: 'heart-failure',
+    name: 'Heart failure',
+    hidden: ONCOLOGY_ONLY,
+    note:
+      'Prior or concurrent cancer ({pct:prior_cancer}) is likely much too low for heart failure: in a blind check of 30 trials, the classifier found only 3 of 13 trials that exclude it (recall 0.23).',
+    validation: {
+      headline: 'checked against 30 hand-labelled heart failure trials',
+      detail:
+        'On 30 randomly chosen trials, it mostly missed exclusions rather than inventing them (14 misses and 2 false flags in the groups shown), so these figures are more likely too low than too high. See “How accurate is this?” below the table.',
+      accuracy: {
+        file: '/data/validation/heart-failure.json',
+        intro:
+          "The classifier was checked against 30 randomly chosen heart failure trials. Labels were drafted by Claude in a separate chat that never saw the classifier's predictions, and the author reviewed the unsure judgement calls with that chat.",
+        notes: [
+          '30 trials is a small sample, so every range is wide. HIV (2 trials) and hepatitis B or C (1 trial) are barely measured.',
+          'Kidney function and upper age limit were found in every trial that has them, with no false flags (precision and recall 1.00).',
+          'Known weaknesses: prior cancer is usually missed (recall 0.23) when it is written without a word such as “other”, “prior” or “history of”, for example “malignant neoplasms”, “end-stage malignancy”, “cancer treatment within one year” or a named cancer such as leukaemia. A weight limit written as “Weight above 300 lbs”, “morbid obesity”, “Women of childbearing potential” and a “protocol-derived language” rule were also missed. One HIV false flag was a trial that preferentially recruits people with HIV.',
+          '3 trials in the sample are not heart failure trials (dialysis patients with coronary calcification, a mechanical heart valve trial, type 1 diabetes with kidney disease) and 4 are borderline (for example people at risk of heart failure, or heart muscle damage after a heart attack); the ClinicalTrials.gov search returns them, and they are counted in the figures above.',
+        ],
+        more: `${REPO}#6-validation`,
+      },
+    },
+  },
   {
     slug: 'type-2-diabetes',
     name: 'Type 2 diabetes',
