@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { Fragment, useEffect, useState } from 'react'
 import { Accuracy } from './Accuracy'
 import { CONDITIONS, DISCLAIMER, noteText, rankGroups, type Condition } from './conditions'
 import { ResultsTable, type Category, type Row } from './ResultsTable'
@@ -16,10 +16,16 @@ function conditionFromHash(): Condition {
   return CONDITIONS.find((c) => c.slug === slug) ?? CONDITIONS[0]
 }
 
+/** The result of loading one condition's summary, tagged with the condition it belongs to. */
+type Loaded = { slug: string; summary?: Summary; error?: string }
+
 function App() {
   const [condition, setCondition] = useState<Condition>(conditionFromHash)
-  const [summary, setSummary] = useState<Summary | null>(null)
-  const [error, setError] = useState<string | null>(null)
+  const [loaded, setLoaded] = useState<Loaded | null>(null)
+  // Only show data loaded for the selected condition, never the previous one's.
+  const current = loaded?.slug === condition.slug ? loaded : null
+  const summary = current?.summary ?? null
+  const error = current?.error ?? null
 
   // Keep the selection in step with the URL, including back/forward.
   useEffect(() => {
@@ -29,18 +35,17 @@ function App() {
   }, [])
 
   useEffect(() => {
-    let current = true
-    setSummary(null)
-    setError(null)
-    fetch(`/data/${condition.slug}.json`)
+    let active = true
+    const slug = condition.slug
+    fetch(`/data/${slug}.json`)
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`)
         return res.json() as Promise<Summary>
       })
-      .then((data) => current && setSummary(data))
-      .catch((err: Error) => current && setError(err.message))
+      .then((data) => active && setLoaded({ slug, summary: data }))
+      .catch((err: Error) => active && setLoaded({ slug, error: err.message }))
     return () => {
-      current = false
+      active = false
     }
   }, [condition])
 
@@ -101,9 +106,12 @@ function App() {
         {!summary && !error && <p>Loading…</p>}
 
         {summary && (
-          <>
+          // One key for the whole block: switching condition replaces the table and the
+          // accuracy panel together (open rows reset). Keys on the children themselves
+          // must differ; ResultsTable and Accuracy once shared condition.slug, and React
+          // then kept old tables on the page.
+          <Fragment key={condition.slug}>
             <ResultsTable
-              key={condition.slug}
               slug={condition.slug}
               nTrials={summary.n_trials}
               rows={rows}
@@ -114,7 +122,6 @@ function App() {
             )}
             {condition.validation && (
               <Accuracy
-                key={condition.slug}
                 info={condition.validation.accuracy}
                 order={rows.map((r) => r.key)}
               />
@@ -123,7 +130,7 @@ function App() {
               Scope: {summary.scope}. Source: ClinicalTrials.gov, refreshed{' '}
               <span className="nowrap">{summary.refreshed}</span>.
             </p>
-          </>
+          </Fragment>
         )}
       </section>
 

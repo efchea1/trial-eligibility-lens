@@ -148,6 +148,15 @@ python make_app_examples.py --data-date 2026-12-08   # example sentences for the
 
 Python 3.11+, standard library only (pytest for the tests).
 
+The app, from `app/`:
+
+```bash
+npm run build          # type-check, build, and check the no-JavaScript summary
+npm run lint
+npm run check:switch   # after a build: switches condition in headless Chrome and
+                       # fails if old tables stay on the page (set CHROME_PATH if needed)
+```
+
 ## 3. Screenshots
 
 *To be added once the app is live.*
