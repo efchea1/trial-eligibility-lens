@@ -1,0 +1,754 @@
+nct_id,url,max_age,criteria,human_age_upper,human_kidney,human_liver,human_hiv,human_hepatitis,human_prior_cancer,human_brain_mets,human_performance,human_weight,human_psychiatric,human_substance,human_pregnancy,human_language
+NCT03380442,https://clinicaltrials.gov/study/NCT03380442,64 Years,"Inclusion Criteria:
+
+1. Major depression of a moderate to severe degree (17+ on the 21-item HAM-D).
+2. No health-related contraindications.
+
+Exclusion Criteria:
+
+1. Current or previously diagnosed psychotic disorder.
+2. Immediate family member with a diagnosed psychotic disorder.
+3. Medically significant condition rendering unsuitability for the study (e.g., diabetes, epilepsy, severe cardiovascular disease, hepatic or renal failure etc.).
+4. History of suicide attempts.
+5. History of mania.
+6. Current 5-HT2A antagonist antidepressant medication.
+7. Blood or needle phobia.
+8. Positive pregnancy test.
+9. Current drug or alcohol dependence.
+10. Lack of appropriate use of contraception.
+11. Breast-feeding.",1,1,1,0,0,0,0,0,0,1,1,1,0
+NCT03738215,https://clinicaltrials.gov/study/NCT03738215,65 Years,"Inclusion Criteria:
+
+* Written informed consent has been obtained.
+* Written documentation has been obtained in accordance with the relevant country and local privacy requirements, where applicable (eg, Written Authorization for Use and Release of Health and Research Study Information \[US sites\] and written Data Protection consent \[EU sites\]).
+* Patient must be an outpatient at the time of Visit 1 (Screening).
+* Patient meets the DSM-5 criteria for MDD based on SCID-5, with a current major depressive episode of at least 8 weeks and not exceeding 24 months in duration at Visit 1/Screening. A diagnosis of MDD with psychotic features will be acceptable.
+* Diagnosis of MDD confirmed through a formal adjudication process.
+* Patient demonstrates ability to follow study instructions and likely to complete all required visits.
+* Patient must have an inadequate response, as measured by the modified ATRQ, to 1 to 3 antidepressants administered during the current episode at an adequate dose (as per package insert) and for at least 6 weeks duration, with at least one dose escalation during the current depressive episode.
+* Only one antidepressant (of sufficient dose per package insert and taken for at least 6 weeks) will be allowed at randomization and patients must agree to continue taking the same ADT dosing regimen through completion of Visit 6/ET. Patients who are taking more than one antidepressant at Screening, regardless of the indication, will need to discontinue all other antidepressants prior to Visit 2 (Baseline).
+* Male and female patients must agree to use a medically acceptable and highly effective method of birth control during the course of the entire study.
+* Women of childbearing potential (only) must have a negative serum β-human chorionic gonadotropin pregnancy test prior to Visit 2.
+
+Exclusion Criteria:
+
+* Diagnosis of any current psychiatric diagnosis other than MDD (including those with current intellectual development disability) with the exception of specific phobias.
+* Patient has a history of intolerance or hypersensitivity to cariprazine or other drugs of the same class or to rescue medications.",1,0,0,0,0,0,0,0,0,1,0,1,0
+NCT05686408,https://clinicaltrials.gov/study/NCT05686408,65 Years,"Inclusion Criteria:
+
+* Female or male aged 18 to 65 years (inclusive).
+* Have a primary DSM-5 diagnosis of current MDD.
+
+  1. The duration of the current MDE must be at least 12 weeks.
+  2. Without psychotic or catatonic features.
+
+Exclusion Criteria:
+
+* Psychiatric History:
+
+  1. Diagnosis of DSM-5-defined lifetime bipolar disorder (I, II, or unspecified), schizophrenia, schizoaffective disorder, MDD with psychotic features, other psychotic disorder, or antisocial personality disorder; current (past month) obsessive-compulsive disorder; current (past month) posttraumatic stress disorder; current (past 3 months) anorexia nervosa; lifetime opioid or lifetime sedative-hypnotic use disorders, as confirmed by the MINI 7.0.2.
+  2. Diagnosis of borderline personality disorder
+  3. Patients with comorbid generalized anxiety disorder (GAD), social anxiety disorder (SAD), or panic disorder are excluded only if the GAD, SAD, or panic disorder is considered the primary psychiatric diagnosis, rather than MDD. (If MDD is the primary diagnosis, patients with comorbid GAD, SAD, and panic disorder are allowed for randomization).
+* Patients with treatment refractory MDD, ie, previously having in their lifetime failed ≥2 treatments with at least 2 different classes of antidepressants of adequate dose, duration, and treatment adherence",1,0,0,0,0,0,0,0,0,1,1,0,0
+NCT04469959,https://clinicaltrials.gov/study/NCT04469959,,"Inclusion Criteria:
+
+1. Age ≥ 60 years
+2. Diagnostic and Statistical Manual-5 (DSM5) diagnosis of Major Depressive Disorder, Persistent Depressive Disorder, or Depression Not Otherwise Specified (NOS)
+3. MADRS score ≥ 15
+4. Decreased processing speed (0.5 SD below age-adjusted norms on the WAIS-IV Coding task or Trail Making Test, Part A) or decreased motor speed (gait speed/average walking speed on 15' course ≤ 1m/s, or 0.5 SD below age-, gender- and education-adjusted norms on the grooved pegboard test)
+5. Capable of providing informed consent and adhering to study procedures
+
+Exclusion Criteria:
+
+1. Diagnosis of substance abuse or dependence (excluding Tobacco Use Disorder) in the past 12 months
+2. Other psychiatric disorders including a history of psychosis, psychotic disorder, mania, or bipolar disorder. Other comorbid psychiatric disorders are allowable if the depressive disorder diagnosis is considered to be the primary problem
+3. Primary neurological disorder, including dementia, stroke, Parkinson's disease, epilepsy, etc
+4. SBT \> 10
+5. MADRS suicide item \> 4 or other indication of acute suicidality
+6. History of inpatient psychiatric hospitalization in the last year;
+7. History of suicidal ideation in the last 6 months, operationalized as a 'yes' response to item 4 or 5 in the ""Suicidal Ideation"" section of the Columbia-Suicide Severity Rating Scale (CSSRS)
+8. Any suicidal behavior in the last year (operationalized as a 'yes' response to any item in the ""Suicidal Behavior"" section of the CSSRS, including actual interrupted, aborted, or preparatory acts)
+9. Current or recent (within the past 2 weeks) treatment with antipsychotics or mood stabilizers, or use of antidepressants where washout is not advisable
+10. History of hypersensitivity, allergy, or intolerance to Carbidopa/levodopa
+11. Any physical or intellectual disability adversely affecting ability to complete assessments
+12. Unstable medical illness
+13. Mobility limiting osteoarthritis of any lower extremity joints, symptomatic lumbar spine disease, or history of joint replacement / spine surgery that limits mobility
+14. Diagnosis of HIV
+15. History of significant radioactivity exposure (nuclear medicine studies or occupational exposure).",0,0,0,1,0,0,0,0,0,1,1,0,0
+NCT06058013,https://clinicaltrials.gov/study/NCT06058013,65 Years,"Key Inclusion criteria:
+
+* Have a primary Diagnostic and Statistical Manual of Mental Disorders Fifth Edition Text Revised (DSM-5-TR) diagnosis of MDD without psychotic features confirmed by Structured Clinical Interview for DSM 5 Disorders, Clinical Trials Version (SCID 5 CT) at screening (this may be a first or recurrent episode).
+* Participant's current major depressive episode must be confirmed by independent assessment.
+* The symptoms of the current MDD episode have been present for more than 4 weeks prior to the Screening Visit, but no longer than 12 months prior to the Screening Visit.
+* Have a MADRS total score of 25 or higher at Screening and Baseline.
+* A change in MADRS total score between Screening and Baseline of ≤20%.
+
+Key Exclusion criteria:
+
+* Have failed 2 or more courses of antidepressant treatment at sufficient doses for at least 6 to 8 weeks for the current MDD episode.
+* Currently or in the past year have been diagnosed with a personality disorder per DSM-5-TR or in the past 3 years have been diagnosed with any of the following DSM-5-TR disorders: anorexia nervosa, bulimia nervosa, or binge eating disorder. Participants with comorbid generalized anxiety disorder, social anxiety disorder, simple phobias, or panic disorder for whom MDD is considered the primary diagnosis are not excluded.
+* Have a lifetime diagnosis of bipolar 1 or 2, schizophrenia, schizoaffective, schizophreniform, obsessive compulsive disorder, or post traumatic stress disorder (PTSD).
+* Have moderate to severe substance or alcohol use disorder, per DSM-5-TR criteria, within the 12 months prior to screening (excluding nicotine).
+* Are actively suicidal (eg, any suicide attempts within the past 12 months) or are at serious suicidal risk as indicated by any current suicidal intent, including a plan, as assessed by the Columbia Suicide Severity Rating Scale (C-SSRS) (score of ""YES"" on suicidal ideation Item 4 or 5 within 3 months prior to Visit 1 \[screening\]) and/or based on clinical evaluation by the Investigator; or are homicidal, in the opinion of the Investigator. Participants who are currently hospitalized for MDD symptoms or suicidality are not allowed into the study. If there is a recent history (within 3 months of screening) of hospitalization due to MDD symptoms, the participant should be discussed with the Medical Monitor for eligibility.",1,0,0,0,0,0,0,0,0,1,1,0,0
+NCT04509882,https://clinicaltrials.gov/study/NCT04509882,65 Years,"Inclusion Criteria:
+
+1. Meets the Diagnostic and Statistical Manual of Mental Disorder, Fifth Edition, Text Revision (DSM-V) criteria for Major Depressive Disorder (MDD); a single or recurrent episode without psychotic features ;Codes are as follows: F32.0、F32.1、F32.2、F33.0、F33.1 、F33.2.
+2. Outpatients or inpatients.
+3. Male or female subjects aged 18-65 years.
+4. Patients have got standard treatment of SSRI/SNRI monotherapy for more than 4 weeks in current episode of depression before trial entry.
+5. MADRS score greater than 20.
+6. Women of childbearing potential must be willing to use acceptable methods of contraception throughout the study period and the following one month.
+7. The patient the patient fully understand and signed the informed consent form
+
+Exclusion Criteria:
+
+1. Patient has survived a suicide attempt or has acute suicidal tendencies (MADRS Item 10 \> 4).
+2. Comorbidity according to DSM-V, axis I except major depressive disorder.
+3. Failed 3 or more adequate antidepressant courses in current episode of depression.
+4. MADRS reduction ratio ≥25% within one week from the screening to the baseline Visit.
+5. Depressive episode secondary to psychiatric illness or somatic disease.
+6. Serious and instable body disease such as cerebrovascular disease, liver and kidney disease, disease of internal secretion (abnormal thyroid function), blood disease; any history of seizures or other organic brain diseases.
+7. History of alcohol or drug abuse over the last 6 months
+8. Allergic history to bear bile pills, or serious drug allergic history.
+9. Pregnant or lactating women and women of childbearing potential throughout the study period; men who have the desire of fertility within six months;
+10. Clinically significant changes in ECG or laboratory tests, including \>1.5X upper limit of normal liver function、over the limit of normal renal function and blood sugar、abnormal cardiac troponins、obvious abnormity in the thyroid function
+11. Treatment with MECT or rTMS in nearly three months.
+12. Treatment with a systematic psychological treatment in nearly three months.",1,1,1,0,0,0,0,0,0,1,1,1,0
+NCT02600507,https://clinicaltrials.gov/study/NCT02600507,75 Years,"Inclusion Criteria:
+
+* male or female subjects of any race, ages 18-75 inclusive, with a clinical diagnosis of Bipolar I or Bipolar II disorder
+* experiencing a current major depressive episode
+* treatment with either lithium or valproate and inadequate therapeutic response of depressive symptoms
+
+Exclusion Criteria:
+
+* any subject unable to provide informed consent
+* any female subject who is pregnant or breastfeeding
+* any subject judged to be medically inappropriate for study participation",1,0,0,0,0,0,0,0,0,0,0,1,0
+NCT03265808,https://clinicaltrials.gov/study/NCT03265808,75 Years,"Inclusion Criteria:
+
+1. Provide written informed consent.
+2. Subjects age \>18 and \<75 years at the time of signing the Informed Consent Form.
+3. Diagnostic and Statistical Manual of Mental Disorder-5 criteria for Alcohol Urge Questionnaire (moderate or severe defined as meeting 4 or more of the 11 criteria) AND a concurrent Diagnostic and Statistical Manual of Mental Disorder-5 recurrent unipolar major depression with HRSD-25 score of 18 or above.
+4. A history of a depressive episode occurring or persisting during a period of one-month abstinence.
+5. Participants should express the desire to reduce or stop alcohol consumption, report 28 or more standard drinks (SD) per week for males or 21 for females over four weeks during the 90 days preceding study enrollment.
+6. Increased inflammation (\[serum C-reactive protein\] ≥3.0 mg/L.
+7. Agree to taper and discontinue antidepressant medications during the 12-week trial.
+8. Able to provide informed consent and comply with study procedures.
+9. Able to read English and understand study instruments.
+10. Entry criteria for depression and alcohol use disorder (moderate or severe) will be established using the Structured Clinical Interview for Diagnostic and Statistical Manual of Mental Disorders (SCID) for categorical diagnosis.
+11. Have a score of ≥18 on the Hamilton Depression Rating Scale for Depression (HAM-D).
+
+Exclusion Criteria:
+
+1. Acute suicidality.
+2. Any lifetime history of bipolar disorder, schizophrenia, or schizoaffective disorder.
+3. Active psychotic disorder, eating disorder, or substance use disorder except for alcohol and tobacco or ""mild"" cannabis use disorder within 6 months of enrollment.
+4. Any lifetime history of autoimmune or immunodeficiency syndrome.
+5. Treatment with any psychotropic (including hypnotic), steroidal, or anti-inflammatory medication (including NSAIDs) within 2 weeks of treatment randomization (6 weeks for fluoxetine).
+6. Any current use of medication that affect alcohol consumption such as acamprosate, disulfiram, naltrexone (po or IM), topiramate, or sedative-hypnotics including benzodiazepines or any psychostimulant.
+7. Being enrolled in an alcohol treatment program (self-help groups participation such as Alcoholics Anonymous or Dual Diagnosis self-help are allowed).
+8. Active medical condition that could cause or exacerbate depressive symptoms (e.g., hypothyroidism, anemia).
+9. Currently pregnant or breast-feeding.
+10. Lack of use of a reliable means of contraception methods. (Female subjects of childbearing potential must undergo a serum or urine pregnancy test at screening and within 36 hours prior to infusion.)
+11. First major depressive episode after 50 years of age.
+12. Any evidence of current infection including serum positive for HIV, hepatitis BsAg or Viremic hepatitis.
+13. Medical conditions with known autoimmune or inflammatory mechanisms including any chronic allergic condition.
+14. Positive urine screens for any drug of abuse other than cannabis at baseline.
+15. Inability to read or understand study forms or informed consent or the presence of any other conditions or factors, which in the opinion of the investigator would make the patient unsuitable for study participation.
+16. Prior history of a suicide attempt, within the past year.
+17. Have hypersensitivity to dimethyl sulfoxide (DMSO).
+18. Have a clinical history of malignancy within 3 years (i.e., subjects with prior malignancy must be disease free for 3 years), except curatively-treated basal cell carcinoma, squamous cell carcinoma, melanoma in situ or cervical carcinoma.
+19. Be serum positive for HIV, hepatitis BsAg or Viremic hepatitis C.
+20. Be currently participating (or participated within the previous 30 days) in an investigational therapeutic or device trial.",1,0,0,1,1,1,0,0,0,1,1,1,1
+NCT07458022,https://clinicaltrials.gov/study/NCT07458022,,"Inclusion Criteria:
+
+All patients of above 18 years diagnosed with DSM who had MDD and receiving SSRI alone and SSRI plus magnesium.
+
+Exclusion Criteria:
+
+Individuals who recently underwent treatment with electroconvulsive therapy, have a history of epilepsy or other severe neurological problems, have experienced a head injury, are cognitively impaired, and have comorbid conditions such as liver, renal, cardiovascular, neurological, or endocrine, or respiratory problems, or are pregnant or nursing mothers",0,1,1,0,0,0,0,0,0,0,0,1,0
+NCT02720198,https://clinicaltrials.gov/study/NCT02720198,65 Years,"Inclusion Criteria:
+
+* Age 18-65 years inclusive
+* Current diagnosis of MDD based on DSM-IV criteria
+* Able to understand study rules and procedures and willing to sign written informed consent for study participation
+* Inadequate response to antidepressants: having a score of ≥14 on the 17-item Hamilton Anxiety Scale (HAMD) and not having a ≥ 50% reduction in HAMD or CGI-S scores from baseline after a retrospective confirmation of an adequate trial of a single antidepressant (defined as a minimum 6-week trial of acceptable therapeutic dose (daily dose ≥ 40 mg of fluoxetine, 40 mg of paroxetine, 20 mg of citalopram, 10 mg of escitalopram, 37.5 mg of paroxetine CR, 150 mg of sertraline, 100 mg of fluvoxamine).
+* If female, nonpregnant/nonlactating status
+* Duration of current MDD ≥ 4 weeks and \< 24 months
+* Not more than 2 treatment failures of adequate antidepressant trials for current episode of MDD
+
+Exclusion Criteria:
+
+* Has previously participated in a levomilnacipran ER or quetiapine XR or quetiapine clinical study in previous 12 months
+
+Has 1 or more the following:
+
+* Current or past history of: manic or hypomanic episode, schizophrenia or any other psychotic disorder defined in the DSM- 5
+* Diagnosis of alcohol or other substance use disorder (except nicotine and caffeine) as defined in the DSM-5 that has not been in sustained full remission for at least 6 months prior to screening (participant must also have negative urine drug screen prior to baseline).
+* Presence or history of a clinically significant neurological disorder (including epilepsy)
+* Poorly controlled Hypertension or Diabetes
+* uncontrolled narrow-angle glaucoma
+* hypersensitivity to levomilnacipran, milnacipran , quetiapine or quetiapine XR
+* Neurodegenerative disorder.
+* Has a thyroid stimulating hormone value outside the normal range at the Screening Visit that is deemed clinically significant by the investigator.
+* Has clinically significant abnormal vital signs as determined by the investigator.
+* Has a clinical significant abnormal electrocardiogram.
+* Has screening laboratory values greater than 2.5 times the upper or lower limits of normal range or judged to be clinically significant
+* Has a disease or takes medication that, in the opinion of the investigator, could interfere with the assessments of safety, tolerability, or efficacy or prevent the individual from completing the study.
+* Female subjects of childbearing potential not on adequate contraception methods in the opinion of the investigator
+
+  o If the female is childbearing, she must agree to use appropriate contraceptive measures for the duration of the study and for one month afterwards. Medically acceptable contraceptives include: (1) surgical sterilization (such as tubal ligation of hysterectomy), (2) approved hormonal contraceptives (such as birth control pills, patches, implants, or injections), (3) barrier methods (such as condom or diaphragm) used with a spermicide, or (4) an intrauterine device (IUD). Contraceptive measures such as Plan B ™, sold for emergency use after unprotected sex, are not acceptable methods for routine use. If the female does become pregnant during this study she must inform the study physician immediately.
+* Has a significant risk of suicide according to Columbia Suicide Severity Rating Scale (CSSRS) or in the clinical judgment of the investigator
+* History of suicide attempt in the previous 12 months
+* MDD with postpartum onset, psychotic features or seasonal features
+* Hamilton Anxiety Scale (HAM-A) baseline score ≥ 24
+* Failure of ≥ 3 adequate trials of different antidepressants for the current episode of MDD
+* ≥ 3 episodes major depression in previous 12 months or ≥ 8 lifetime episodes of MDD
+* Current or previous use of an atypical or typical antipsychotic agent for augmentation of major depression or treatment of psychotic depression, mania psychosis, or agitation. Previous use of antipsychotics for insomnia will be permitted.",1,0,0,0,0,0,0,0,0,1,1,1,0
+NCT03051945,https://clinicaltrials.gov/study/NCT03051945,65 Years,"Inclusion Criteria:
+
+* Age 18-65
+* DSM-5 major depressive disorder
+* Current moderate-to-severe, treatment-resistant, depressive episode
+* Patient Health Questionnaire (PHQ-9) total score ≥ 10
+* PHQ-9 item score ≥ 2 on ""Little interest or pleasure"" item
+* PHQ-9 item score ≥ 2 on ""Feeling down, depressed, or hopeless"" item
+* Medical documentation of depression for at least 2 months
+* Inadequate response to at least one adequate antidepressant medication trial in the current episode
+
+Exclusion Criteria:
+
+* Current episode duration \>5 years
+* Moderate-to-severe DSM-5 substance use disorder (past year)
+* Cognitive disorder (past year)
+* Post-traumatic stress disorder (past year)
+* Obsessive compulsive disorder (past year)
+* Personality disorder (past year)
+* Positive urine drug screen
+* Psychotic symptoms
+* Mania
+* Significant neurologic disorder or injury
+* Breastfeeding or pregnancy
+* Imminent suicide risk
+* Current use of CYP3A4 inhibitors (e.g., ketoconazole or erythromycin)
+* Other unstable psychiatric or medical condition requiring a higher level of care
+* Contraindication to ketamine, MRI, or PET",1,0,0,0,0,0,0,0,0,1,1,1,0
+NCT05002309,https://clinicaltrials.gov/study/NCT05002309,25 Years,"Inclusion Criteria:
+
+* Age 12-25 years
+* Diagnosis of major depressive disorder, onset of the major depressive disorder within the last 12 months. Depression considered the most significant problem in need of treatment.
+* An additional inclusion criterion for entering Stage 1 (active intervention) is a minimum moderate depression severity (CDRS-R≥40; MADRS≥20) that justifies the need for treatment. Individuals who fulfill general inclusion criteria but are below the depression severity threshold for active intervention will still be eligible to participate in follow-up assessments.
+* Verbal ability sufficient to participate in psychological treatment.
+
+Exclusion Criteria:
+
+* Personal history of a manic or hypomanic episode, diagnosis of a psychotic disorder, pervasive developmental disorder or autism spectrum disorder, intellectual disability, mental disorders secondary to neurological or other medical condition, active substance use disorder.
+* Previous trial of any treatment for major depressive disorder lasting 4 weeks or longer, current use of antipsychotic, antidepressant or mood-stabilizer medication.
+* Recent (past 6 weeks) change in any psychotropic medication (including stimulants, hypnotics, anxiolytics) or receipt of 4 of more sessions of cognitive-behavioural therapy.
+* Pregnancy or breastfeeding. If participants become pregnant or learn of pregnancies during the study, we will consult with Dr. Tanya Tulipan and jointly make the best decision for the participant with the option to either continue or end study treatment.
+* No one will be excluded based on sex, gender, race, ethnicity, or living arrangements.",1,0,0,0,0,0,0,0,0,1,1,1,0
+NCT03692910,https://clinicaltrials.gov/study/NCT03692910,65 Years,"Inclusion Criteria:
+
+1\. Participant had a documented history of hypomanic or manic episode and a diagnosis of bipolar I or bipolar II disorder with a current major depressive episode.
+
+Exclusion Criteria:
+
+1. Participant had a history of suicide attempt.
+2. Participant had current suicidal ideation with plans.
+3. Participant had a history of rapid cycling bipolar disorder.",1,0,0,0,0,0,0,0,0,1,0,0,0
+NCT05061719,https://clinicaltrials.gov/study/NCT05061719,65 Years,"Inclusion Criteria:
+
+1. In the opinion of the Investigator, patients must have safely completed the lead-in study.
+2. Patient is taking their ADT as prescribed from the lead-in study.
+
+Exclusion Criteria:
+
+1. In the opinion of the Investigator, the patient is unable to comply with study procedures or judged to be inappropriate for the study.
+2. In the opinion of the Investigator, the patient has a significant risk for suicidal behavior during the course of her/his participation in the study or is considered to be an imminent danger to her/himself or others, and/or:
+
+   1. At the Screening/Baseline Visit, the patient scores ""yes"" on Suicidal Ideation Items 4 or 5 of the C SSRS ""Since Last Visit"" version;
+   2. At the Screening/Baseline visit, the patient scores ≥ 5 on the MADRS Item 10 (Suicidal Thoughts).
+3. Based on the Investigator's clinical judgement, any abnormal clinical laboratory test or ECG results obtained throughout the lead-in study that are considered clinically significant and preclude safe participation in the study.",1,0,0,0,0,0,0,0,0,1,0,0,0
+NCT07845604,https://clinicaltrials.gov/study/NCT07845604,,"Inclusion Criteria:
+
+* Provision of signed and dated informed consent form
+* Stated willingness to comply with all study procedures and availability for the duration of the study
+* Male or female, aged 18+ years
+* Meet DSM-5 criteria for Major Depressive Disorder
+* baseline serum TNF-alpha (average of two samples in the same week) greater than 1.5 pg/mL
+* Taking a steady dose of Lexapro (escitalopram) for at least 4 weeks
+* Ability to take oral medication and physician-administered subcutaneous injection and be willing to adhere to the study protocol
+* For females of reproductive potential: use of highly effective contraception for at least 1 month
+* Access to a phone or computer with a camera
+
+Exclusion Criteria:
+
+1. Pregnant or breastfeeding
+2. Active, chronic or recurrent infection
+3. Known malignancy
+4. Current use of immune modulating medications
+5. Immunocompromised, current autoimmune condition or history of severe immune condition (e.g., history of cancer, HIV/AIDS)
+6. History of, or positive test for, Hepatitis B surface antigen or core antibody positivity or tuberculosis (TB)
+7. Congestive heart failure
+8. History of demyelinating disease (multiple sclerosis (MS), optic neuritis, Guillain-Barre syndrome)
+9. History of seizure disorder
+10. Symptomatic hyponatremia
+11. Monoamine oxidase inhibitors (MAOI) use within 14 days
+12. Recent use of Rituxan (rituximab)
+13. Concomitant use of:
+
+    1. Immunosuppressants
+    2. Kineret (anakinra)
+    3. Orencia (abatacept)
+    4. Remicade (infliximab)
+    5. Enbrel (etanercept)
+    6. Cimzia (certolizumab pegol)
+    7. Simponi (golimumab)
+    8. Imuran (azathioprine)
+    9. Purinethol (6-mercaptopurine)
+    10. Linezolid
+    11. IV methylene blue
+    12. Pimozide
+    13. Antiplatelet agents
+    14. Strong anticoagulants (e.g. warfarin, large doses of NSAIDs)
+    15. Other SSRIs, SNRIs, tryptophan
+14. Clinically relevant substance use disorder
+15. Known allergic reactions to components of adalimumab and/or escitalopram
+16. Treatment with another investigational drug or other intervention while participating in the study",0,0,0,1,1,1,0,0,0,0,1,1,0
+NCT06228391,https://clinicaltrials.gov/study/NCT06228391,75 Years,"Inclusion Criteria:
+
+* Willingness/able to sign informed consent.
+* Able to read and write in English.
+* Male or female Veterans aged 18-55 years old.
+* Remote history of TBI mild-moderate that is ≥12 weeks post-injury (chronic period) that met at minimum the 2021 VA/DoD Clinical Practice Guideline for the Management and Rehabilitation of Post-Acute Mild Traumatic Brain Injury (i.e., new onset or worsening of at least one of the following clinical signs immediately following the event: loss or decreased of consciousness, period of posttraumatic amnesia, period of being dazed and confused, and neurologic deficits).
+* Lifetime history of treatment resistance to at least one adequate trial of an antidepressant as determined by the Massachusetts General Hospital Antidepressant Treatment History Questionnaire (MGH-ATRQ).
+* FDA-approved antidepressant, trazodone, atypical neuroleptic, prazosin, or clonidine with stable treatment, as determined by the study clinician, for at least 4 weeks prior to randomization. Following randomization, changes to doses may be allowable at the investigator's discretion
+
+Exclusion Criteria:
+
+* Ketamine treatment within the last 6 months
+
+  * Lifetime history of psychosis-related disorder, current episode of mania/hypomania/mixed assessed by the Mini-International Neuropsychiatric Interview (MINI 7.0 for DSM-5).
+  * History of penetrating head wounds or severe traumatic brain injury (Glasgow Coma Scale \&lt;9; loss of consciousness \&gt;24hr; post-traumatic amnesia\&gt;7 days).
+  * Severe substance and/or alcohol use disorder (DSM-5-TR) within six months of initial assessment; presence of illicit drugs (except cannabis) by positive urine toxicology at screening.
+  * Intellectual disability or pervasive developmental disorder; dementia of any type.
+  * Any disorder that, based on the Principal Investigator\&#39;s judgement, would increase risk (e.g., unstable cardiac conditions) or protocol adherence (e.g., severe personality disorder).
+  * For women: pregnancy (confirmed by lab test), initiation of female hormonal treatments within 3 months of screening, or inability/ unwillingness to use a medically accepted contraceptive method during the study. Women who are surgically sterile or have been post-menopausal for at least 1 year will not be excluded
+  * At screening, resting blood pressure (sitting or supine) lower than 90/60 or higher than 150/90, or resting heart rate lower than 45/min or higher than 100/min.
+  * Imminent risk of suicidal/homicidal ideation and/or behavior with intent and/or plan.
+  * Concurrent participation in a cognitive rehabilitation program, however patient will have a TBI clinician involved in directed services.
+  * Subjects on a prohibited medication: monoamine oxidase inhibitors, memantine, long acting benzodiazepines (i.e., Chlordiazepoxide, Diazepam, Flurazepam)",1,0,0,0,0,0,0,0,0,1,1,1,1
+NCT04466345,https://clinicaltrials.gov/study/NCT04466345,60 Years,"Inclusion Criteria:
+
+1. Informed consent before study-related activity
+2. Individuals between the ages of 18 and 60 who meet Diagnostic and Statistical Manual of Mental Disorders, 5th Edition (DSM-5) criteria for MDD
+3. Overweight (i.e. BMI ≥ 25 kg/m2)
+4. Below-average (i.e. \>1 SD below norm) performance in the Trail Making Test-B (TMTB)
+
+Exclusion Criteria:
+
+1. Current, or in the past 4 weeks, treatment with other oral hypoglycemic agents and/or insulin
+2. Diagnosis of possible or probable Alzheimer's Disease, Mild Cognitive Impairment, or any other dementia
+3. History of neurological disorder, or evidence of neurologic or other physical illness that could produce cognitive deterioration
+4. Severe mood episode, defined as a Hamilton Depression Rating Scale (HAMD-17) score of \>23
+5. Actively suicidal or evaluated as being a suicide risk (operationalized as a score of ≥3 on HAMD-17 suicide item and/or by clinical assessment).
+6. Substance use disorder within 3 months before screening or a positive baseline toxicology screen
+7. DSM-5 diagnosis of obsessive compulsive disorder, posttraumatic stress disorder (current or within the last year), or borderline personality disorder as assessed by a study investigator
+8. Presence of absolute or relative contraindication to semaglutide (e.g. hypersensitivity to semaglutide, hepatic impairment, renal impairment with chronic kidney disease stage 3 and above, personal or familial history of medullary thyroid cancer or Multiple Endocrine Neoplasia syndrome type 2)
+9. History of diabetic retinopathy
+10. History of pancreatitis or pancreatic cancer
+11. Presence of clinically unstable general medical illness
+12. Pregnancy or breastfeeding women",1,1,1,0,0,1,0,0,1,1,1,1,0
+NCT02951988,https://clinicaltrials.gov/study/NCT02951988,65 Years,"Inclusion Criteria:
+
+* Meet Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) criteria for MDD
+* Current major depressive episode of at least 8 weeks and not exceeding 18 months in duration at Screening
+* Have no more than partial response (\< 50% improvement) to ongoing treatment with a protocol-allowed antidepressant
+* If female of childbearing potential, have a negative serum β-human chorionic gonadotropin (β-hCG) pregnancy test.
+
+Exclusion Criteria:
+
+* DSM-5-based diagnosis of any disorder other than MDD that was the primary focus of treatment within 6 months before Screening
+* Lifetime history of meeting DSM-5 criteria for:
+* Schizophrenia spectrum or other psychotic disorder
+* Bipolar or related disorder
+* Major neurocognitive disorder
+* Neurodevelopmental disorder of greater than mild severity or of a severity that impacts the participant's ability to consent, follow study directions, or otherwise safely participate in the study
+* Dissociative disorder
+* Posttraumatic stress disorder
+* MDD with psychotic features
+* Significant suicide risk, as judged by the Investigator.",1,0,0,0,0,0,0,0,0,1,0,1,0
+NCT03078322,https://clinicaltrials.gov/study/NCT03078322,65 Years,"Inclusion Criteria:
+
+* Diagnosed with MDD, single or recurrent, and currently experiencing a MDE of at least 8 weeks in duration.
+* Has a history of inadequate response to at least 1 approved antidepressant including at least 1 and no more than 3 during the current depressive episode.
+* Meet the threshold on the total HAMD-17 score of \> 20
+* If female, a status of nonchildbearing potential or use of an acceptable form of birth control.
+* Body mass index between 18 to 40 kg/m2.
+* Other criteria may apply
+
+Exclusion Criteria:
+
+* History of bipolar disorder, schizophrenia or schizoaffective disorders, or any history of psychotic symptoms in the current or previous depressive episodes.
+* Any Axis I or Axis II Disorder, which at screening is clinically predominant to their MDD or has been predominant to their MDD at any time within 6 months prior to screening.
+* Women who are pregnant or breastfeeding or a positive pregnancy test at screening or baseline.
+* Currently taking a prohibited adjunct therapy. Such drugs must be washed out for at least 4 weeks prior to baseline.
+* Current diagnosis of moderate or severe substance use (including alcohol) disorder (abuse or dependence, as defined by DSM-5), with the exception of nicotine dependence, at screening or within 6 months prior to screening.
+* In the opinion of the investigator, the subject has a significant risk for suicidal behavior
+* Has received electroconvulsive therapy, or had repetitive transcranial magnetic stimulation in the current episode.
+* Has received vagus nerve stimulation at any time prior to screening.
+* Any current or past history of any physical condition, which in the investigator's opinion might put the subject at risk or interfere with study results interpretation.",1,0,0,0,0,0,0,0,1,1,1,1,0
+NCT03487198,https://clinicaltrials.gov/study/NCT03487198,65 Years,"Inclusion Criteria:
+
+1. The subject who are able to provide signed written informed consent.
+2. Male and female outpatients 18 to 65 years of age, inclusive, at the time of signing the informed consent.
+3. Subjects with both a diagnosis of MDD, and in a current Major Depressive Episode, according to the diagnostic criteria in DSM-IV-TR and confirmed by the Mini International Neuropsychiatric Interview (MINI). The current Major Depressive Episode must be ≥ 8 weeks in duration.
+4. Subjects must have reported a history for the current Major Depressive Episode of an inadequate response to at least one and no more than three standard antidepressant treatments (including any antidepressants being received during Screening period, if the antidepressants treatment meets criteria of standard treatment). For the most recent antidepressant treatment, the subject must not report ≥ 50% improvement.
+
+   Standard treatment is defined as: an antidepressant treatment for at least 6 weeks in duration (at least 3 weeks if combined treatment) at a minimum effective dose (or higher) according to prescription drug labels. At least once of 1 to 3 standard treatments is monotherapy for more than 6 weeks.
+
+   An inadequate response is defined as: \< 50% reduction in depressive symptom severity, as measured by the subject's self-report score on Visual Analogue Scale (VAS).
+5. Subjects with a HAM-D17 Total Score ≥ 18 at the Screening and Baseline visits.
+
+Phase B (Double-blind Randomization Phase)
+
+At the end of Phase A (Week 8 visit), the subjects entering Phase B should also meet all of the following inclusion criteria (criteria for incomplete response):
+
+1. HAM-D17 total score ≥14 at the end of phase A.
+2. \< 50% reduction in HAM-D17 total score at the end of phase A (end of Week 8) relative to baseline.
+3. A CGI-I score ≥ 3 at Weeks 2, 4, 6, and 8.
+
+Exclusion Criteria:
+
+1. Females of childbearing potential and male subjects who are not willing to or cannot practice contraceptive methods during the trial and for 30 days after the last dose.
+2. Females who are breast-feeding or lactating and who have a positive pregnancy test result (Urine or serum test) prior to screening or randomization (within 72 hours).
+3. Subjects who report treatment with adjunctive antipsychotic medication with an antidepressant during the current Major Depressive Episode.
+4. Subjects who report allergies or an intolerability to all protocol-specified ADTs or subjects with contraindication for protocol-specified ADTs described in their prescription drug labels.
+5. Subjects who have had an ECT treatment history at any time in the past or at present, or who have had a vagus nerve stimulation or deep brain stimulation device implanted for management of treatment-resistant depression.
+6. Subjects with a current need for hospitalization or who have been hospitalized within four weeks prior to screening for the current Major Depressive Episode.
+7. Subjects with a current Axis I (DSM-IV-TR) diagnosis of:
+
+   * Delirium, dementia, amnestic or other cognitive disorder
+   * Schizophrenia, schizoaffective disorder, or other psychotic disorder
+   * Bipolar I or II disorder
+   * Eating disorder (including anorexia nervosa or bulimia)
+   * Obsessive compulsive disorder
+   * Panic disorder
+   * Post-traumatic stress disorder
+8. Subjects with a current Axis II (DSM-IV-TR) diagnosis of borderline, antisocial, paranoid, schizoid, schizotypal or histrionic personality disorder.
+9. Subjects experiencing hallucinations, delusions or any psychotic symptomatology in the current Major Depressive Episode.
+10. Subjects who have met DSM-IV-TR criteria for substance abuse or dependence within the past 180 days prior to screening; including alcohol and benzodiazepines, but excluding caffeine and nicotine.
+11. Subjects receiving new onset psychotherapy (individual, group, marriage, or family therapy) within 6 weeks of screening or at any time during participation in the trial.
+12. Subjects who present a serious risk of suicide.
+
+    * Subjects who answer ""Yes"" on the C-SSRS Suicidal Ideation Item 4 and whose most recent episode meeting criteria for this C-SSRS Item 4 occurred within the last 6 months; OR
+    * Subjects who answer ""Yes"" on the C-SSRS Suicidal Ideation Item 5 and whose most recent episode meeting criteria for this C-SSRS Item 5 occurred within the last 6 months; OR
+    * Subjects who answer ""Yes"" on any of the 5 C-SSRS Suicidal Behavior Items (actual attempt, interrupted attempt, aborted attempt, preparatory acts or behaviors, or suicidal behavior) and whose most recent episode meeting criteria for any of these 5 C-SSRS Suicidal Behavior Items occurred within the last 2 years; OR
+    * Subjects who, in the opinion of the investigator, present a serious risk of suicide.
+13. Medical history or clinical evidence (abnormal clinical significant laboratory test, vital signs, or ECG findings, judged by investigator) shows the health condition of the subject may cause an undue adverse event or interfere with assessments of safety/efficacy during the course of the trial.
+14. Subjects with a history of ischemic heart disease or myocardial infarction, congestive heart failure (whether controlled or uncontrolled), angioplasty, stenting, or coronary artery bypass surgery.
+15. Subjects with insulin-dependent diabetes mellitus (IDDM, i.e., any subjects using insulin) and uncontrolled non-IDDM are excluded. Subjects with non-IDDM may be eligible for the trial if their condition is stable as determined by satisfying ALL of the following criteria:
+
+    * Glycosylated hemoglobin (HbA1c) \< 7.0%, AND
+    * Screening glucose must be ≤ 125 mg/dL or ≤ 6.94 mmol/L (fasting) or \<200 mg/dL or \<11.1 mmol/L (non-fasting). If the non-fasting screening glucose is ≥ 200 mg/dL or ≥ 11.1 mmol/L, subjects must be retested in a fasted state and the retest value must be ≤ 125 mg/dL or ≤ 6.94 mmol/L, AND
+    * Subject has been maintained on a stable regimen of oral anti-diabetic medication(s) for at least 28 days prior to screening or diabetes has been well-controlled by diet for at least 28 days prior to screening, AND
+    * Subject has not had any hospitalizations within the 12 months prior to screening due to diabetes or complications related to diabetes, AND
+    * Subject's diabetes is not newly diagnosed during screening for the trial.
+16. Subjects with hypothyroidism or hyperthyroidism (unless condition has been stabilized with medications for at least the past 90 days) and/or an abnormal result for free T4 at screening. Eligibility of subjects excluded based on an abnormal free T4 result can be discussed with the medical monitor if, in the investigator's judgment, the subject is a suitable candidate for the trial.
+17. Subjects with a history of neuroleptic malignant syndrome (NMS) or 5-HT syndrome.
+18. Subjects with a history of true allergic response (i.e., not intolerance) to more than one class of medications.
+19. Subjects with epilepsy or a history of seizures, except for a single seizure episode, for instance childhood febrile seizure, post traumatic, or alcohol withdrawal.
+20. Subjects with uncontrolled hypertension (diastolic blood pressure \[DBP\] \> 95 mmHg in any position) or symptomatic hypotension, or orthostatic hypotension which is defined as a decrease of ≥ 30 mmHg in systolic blood pressure (SBP) and/or a decrease of ≥ 20 mmHg in DBP after at least 3 minutes standing compared to the previous supine blood pressure, OR development of symptoms.
+21. The following laboratory test and ECG results are exclusionary:
+
+    * QTc ≥ 450 msec (for males) or ≥ 470 msec (for females) in ECG
+    * Platelets ≤75×109/L (7,5000/mm3)
+    * Hemoglobin ≤90 g/L (9 g/dL)
+    * Neutrophils ≤1×109/L (1,000/ mm3)
+    * AST or ALT \> 2 ×upper limit of normal (ULN)
+    * Creatinine ≥ 2 mg/dL
+    * Creatine phosphokinase (CPK) \> 3 × ULN
+    * HbA1c ≥ 7.0%
+22. Treatment with MAOI (e.g., Nardil® \[phenelzine\]) within the 2 weeks prior to the start of Phase A.
+23. Use of benzodiazepines and/or hypnotics (including non-benzodiazepine sleep aids) within 1 week prior to the start of Phase A, but excluding short-acting non-benzodiazepine sleep aids (ie, zolpidem, zaleplon, zopiclone, and eszopiclone only).
+24. Subjects who participated in a clinical trial within the past 90 days or who participated in more than two clinical trials within the past year.
+25. Any subject who, in the opinion of the investigator, should not participate in the trial. Such as, any subject who is impossible to compliance with the protocol, or who would be likely to require prohibited concomitant medication/therapy during the trial.",1,1,1,0,0,0,0,0,0,1,1,1,0
+NCT03002077,https://clinicaltrials.gov/study/NCT03002077,65 Years,"Inclusion Criteria:
+
+* Meet Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) criteria for MDD
+* Current major depressive episode of at least 8 weeks and not exceeding 18 months in duration at Screening
+* Have no more than partial response (\< 50% improvement) to ongoing treatment with a protocol-allowed antidepressant
+* If female of childbearing potential, have a negative serum β-human chorionic gonadotropin (β-hCG) pregnancy test.
+
+Exclusion Criteria:
+
+* DSM-5-based diagnosis of any disorder other than MDD that was the primary focus of treatment within 6 months before Screening
+* Lifetime history of meeting DSM-5 criteria for:
+* Schizophrenia spectrum or other psychotic disorder
+* Bipolar or related disorder
+* Major neurocognitive disorder
+* Neurodevelopmental disorder of greater than mild severity or of a severity that impacts the participant's ability to consent, follow study directions, or otherwise safely participate in the study
+* Dissociative disorder
+* Posttraumatic stress disorder
+* MDD with psychotic features
+* Significant suicide risk, as judged by the Investigator.",1,0,0,0,0,0,0,0,0,1,0,1,0
+NCT07523048,https://clinicaltrials.gov/study/NCT07523048,65 Years,"Inclusion Criteria:
+
+1. Capable of providing voluntary, written, informed consent prior to study enrollment.
+2. Male or female between the age of 18 to 65 years, inclusive.
+3. Meets DSM-5-TR criteria for a Major Depressive Disorder and currently experiencing a Major Depressive Episode (MDE) without psychotic features. Diagnosis will be confirmed using the Mini-International Neuropsychiatric Interview (MINI) conducted by a delegated physician or trained research study staff.
+4. Must present with a current MDE with moderate to severe intensity, as determined by the Montgomery-Åsberg Depression Rating Scale (MADRS) total score equal to or greater than 21 and Clinical Global Impression Scale-Severity (CGI-S) total score equal to or greater than 4.
+5. Lifetime history of less than five prior adequate trials of a pharmacologic treatment for depression.
+6. Deemed safe and eligible by the study doctor, study investigator, trained research staff and/or fMRI technicians/trained staff to participate in fMRI scans according to intake screening form and (if applicable) related medical documentation (e.g., doctor notes, medical charts documenting medical/dental implants, pacemakers).
+7. Access to reliable internet for the entire study period and an internet-based device (i.e., a smartphone, laptop, desktop or tablet).
+8. Must have the ability to speak and read English. This is due to the diagnostic and study assessments being administered in English.
+9. Note: there is no inclusion/exclusion based on prior history of manual-based psychotherapy (e.g., cognitive behavioural therapy).
+
+Exclusion Criteria:
+
+1. Currently has symptoms of mania or hypomania or mixed state bipolar disorder, as determined by the Young Mania Rating Scale (YMRS) score greater than 12.
+2. Current symptoms of psychosis or a substance use disorder within the past 12 months. Other select secondary psychiatric comorbidities (e.g. anxiety disorders, trauma-related disorders) will not be excluded according to the clinical judgment of an investigator.
+3. Lifetime history of a primary psychotic disorder (including, but not limited to, schizophrenia or schizoaffective disorder).
+4. Failure of five or more prior trials of pharmacological treatment for depression.
+5. Lifetime history of failure of electroconvulsive therapy (ECT) or repetitive transcranial magnetic stimulation (rTMS).
+6. Lifetime history of treatment with intravenous racemic ketamine and/or intranasal esketamine for depression.
+7. History of non-response to a prior trial of dextromethorphan-bupropion
+8. Hypersensitive to bupropion in any formulation
+9. Duration of current MDE greater than 2 years
+10. Recreational cannabis use daily, weekly or cannabis use disorder.
+11. History of neurological disorders (including, but not limited to, uncontrolled seizure disorder, history of stroke within past 12 months, major head injuries, aneurysmal vascular disease \[including thoracic and abdominal aorta, intracranial, and peripheral arterial vessels\], arteriovenous malformation, or intracerebral hemorrhage).
+12. Are actively suicidal (e.g., any suicide attempts within the past 12 months) or are at serious suicidal risk as indicated by any current suicidal intent, including a plan, as assessed by the Columbia-Suicide Severity Rating Scale (C-SSRS) (score of ""YES"" on suicidal ideation Item 4 or 5 within 3 months prior to Visit 1 \[Screening\]) and/or based on clinical evaluation by the Investigator; or are homicidal, in the opinion of the Investigator. Participants who are currently hospitalized for MDD symptoms or suicidality are not allowed into the study.
+13. Pregnant or breastfeeding women or women who intend to become pregnant in the next 6 months. Patients who are sexually active must agree to use a highly effective contraceptive method (as outlined in section 9.7).
+14. Current or history of severe hepatic or renal impairment.
+15. Use of prohibited concomitant medications \[e.g., antidepressants, monoamine oxidase inhibitors (MAOIs), CYP2B6 or CYP2D6 inhibitors\]. See section 9 for details on contraindications, side effects, prohibited concomitant medication, warnings and precautions with the investigational agent.
+16. Any medical or psychiatric history that may exclusionary for fMRI scanning, including but not limited to:
+
+    1. Cardiac pacemaker
+    2. Surgical aneurysm clips
+    3. Neurostimulator
+    4. Implanted pumps
+    5. Metal fragments in body/eyes
+    6. Pregnancy
+    7. Nitroglycerin patch
+    8. Certain cochlear implants
+    9. Weight\> 440 lbs
+17. Presence of any contraindications for dextromethorphan-bupropion (DXM/BUP):
+
+    1. Seizure: Do not use DXM/BUP in patients with a seizure disorder.
+    2. Current or prior diagnosis of bulimia or anorexia nervosa: A higher incidence of seizure was observed in such patients treated with bupropion.
+    3. Undergoing abrupt discontinuation of alcohol, benzodiazepines, barbiturates, and antiepileptic drugs: Due to risk of seizure.
+    4. Monoamine Oxidase Inhibitors (MAOIs): Do not use DXM/BUP concomitantly with, or within 14 days of stopping, an MAOI due to the risk of serious and possibly fatal drug interactions, including hypertensive crisis and serotonin syndrome. Conversely, at least 14 days must be allowed after stopping DXM/BUP before starting an MAOI antidepressant. Do not use DXM/BUP with reversible MAOIs such as linezolid or intravenous methylene blue.
+    5. Hypersensitivity: Do not use in patients with known hypersensitivity to dextromethorphan, bupropion, or any component of DXM/BUP.
+
+Anaphylactoid/anaphylactic reactions and Stevens-Johnson syndrome have been reported with bupropion. Arthralgia, myalgia, fever with rash, and other serum sickness-like symptoms suggestive of delayed hypersensitivity have also been reported with bupropion.",1,1,1,0,0,0,0,0,1,1,1,1,1
+NCT03715127,https://clinicaltrials.gov/study/NCT03715127,60 Years,"Inclusion Criteria:
+
+* Capable of giving informed consent
+* Informed consent as documented by signature
+* Male and female in- and outpatients 18 years to 60 years of age
+* Right-handedness
+* DSM-IV-diagnosis of mild or moderate major depressive episode without psychotic features (based on clinical assessment and confirmed by the SCID Interview)
+* Score of ≥ 10 and ≤40 on the Montgomery-Asberg Depression Rating Scale (MADRS) at both screening and baseline visits.
+* Drug free from any psychotropic medication for at least two weeks (or five weeks for fluoxetine) before enrolling in the study
+* Judged clinically not to be a serious suicide risk
+* Good physical health with no unstable medical conditions, as determined by medical history, physical examination, routine blood labs, electrocardiogram, urineanalysis, and urine toxicology
+* Normal level of language comprehension and German or Swiss-German as first language
+* Willing to refrain from drinking alcohol the day before testing days, from drinking alcohol and caffeinated drinks during the testing days and from consuming psychoactive substances 2 weeks before enrolling in the study and for the remainder of the study
+* Women of childbearing potential must be using an effective, established method of contraception for the entire study duration, such as oral, injectable, or implantable contraceptives, or intrauterine contraceptive devices. Note: female participants who are surgically sterilised / hysterectomised or post-menopausal for longer than 2 years are not considered as being of child bearing potential.
+* Have a family member or friend who can pick them up and stay with them overnight after the psilocybin administration sessions (driving is forbidden at drug treatment days)
+
+Exclusion Criteria:
+
+* Lifetime history of bipolar disorder (I, II, not otherwise specified)
+* Lifetime history of schizophrenia, schizoaffective disorder, or psychosis not otherwise specified
+* History of DSM-IV drug or alcohol dependence or abuse (except for caffeine or nicotine) within three months prior to enrollment
+* Comorbid Axis I anxiety disorder diagnoses will be permitted if they do not require current treatment
+* Family history of schizophrenia or schizoaffective disorder, or bipolar disorder type 1 (first or second degree relatives)
+* Lifetime history of hallucinogen use on more than 10 occasions
+* Getting psychotherapeutic or psychological treatment from third parties during the study is forbidden
+* Abnormal electrocardiogram
+* Any unstable illness as determined by history or laboratory tests
+* BMI \<17 or \>35
+* Uncorrected hypo- or hyperthyroidism
+* Women who are pregnant or breast feeding, or have the intention to become pregnant during the course of the study
+* Contraindications to magnetic resonance imaging (MRI safety form)
+* During the study, new use or dose changes of already existing concomitant medication without prior informing the investigators is forbidden
+* Allergy, hypersensitivity, or other adverse reaction to previous use of psilocybin or other hallucinogens
+* High risk of adverse emotional or behavioral reaction based on investigator's clinical evaluation (e.g., evidence of serious personality disorder, antisocial behavior, serious current stressors, lack of meaningful social support)
+* Participation in another study with investigational drug within the 30 days preceding and during the present study",1,0,0,0,0,0,0,0,1,1,1,1,1
+NCT05774665,https://clinicaltrials.gov/study/NCT05774665,65 Years,"Inclusion Criteria:
+
+* Age: 18 to 65 years
+* Patients with treatment-resistant MDD who have not responded to at least 2 and no more than 5 antidepressant trials of at least 8 weeks duration during the current episode and have been on a current stable antidepressant regiment for at least 4 weeks. The diagnosis of MDD will be confirmed using the MINI and the historical failure to respond to antidepressant therapy will be documented using the Antidepressant Treatment Response Questionnaire (ATRQ), with failure to respond defined as less than 50% improvement by subject history.
+* hs-CRP ≥ 3 mg/L and ≤ 10 mg/L
+* BMI \>25 kg/m2 and ≤ 40 kg/m2
+* 17-item Hamilton Depression Rating Scale (HAM-D) score ≥15, and \<25% decrease in score between screen and baseline
+
+Exclusion Criteria:
+
+Diagnostic Exclusions:
+
+* Meeting lifetime DSM-5 criteria for: a neurocognitive disorder, psychotic disorder, bipolar disorder, obsessive compulsive disorder, bulimia nervosa, or anorexia nervosa in the 3 months prior to the screening; any substance use disorder (except for nicotine or caffeine use disorder).
+* Patients who, in the investigator's judgment, pose a current, serious suicidal or homicidal risk
+* Presence of a serious or unstable medical illness, including insulin-dependent diabetes mellitus or bleeding disorder which, in the investigator's opinion, could compromise response to treatment, participant safety, or interpretation of study results.
+* Currently breastfeeding, pregnant women, or women of childbearing ability, who do NOT agree to use a study approved method of birth control (described in the MOP) for the duration of the study.
+* Currently or within 90 days of screen participating in another clinical trial (excluding large natural cohort trials such as 'All of Us').
+
+Treatment and Concomitant Medication Exclusions:
+
+* Failure to respond during the course of the current major depressive episode to \>5 adequate antidepressant trials
+* Current use of antipsychotic medications or lithium
+* Having received ketamine therapy within 90 days of the screening visit
+* Patients who have initiated psychotherapy ≤ 90 days prior to screening.Having received electroconvulsive therapy during the current depressive episode or within 6 months of the screening visit
+* Concomitant use of any psychotropic agents within 2 weeks of the baseline visit, except for the ongoing antidepressant, prescription hypnotics, diphenhydramine, or a stable daily dose of a benzodiazepine.
+* Concomitant medications that might confound the biomarker findings within 1 week of the baseline visit and during the trial, including: regular (i.e. more than three times per week) ingestion of non-steroidal anti-inflammatory drugs (NSAIDs) or cyclooxygenase (COX)-2 inhibitors; any use of oral steroids, immunosuppressants, interferon, chemotherapy, or anticoagulants.
+
+Omega-3 Exclusions:
+
+* A history of severe sensitivity to soy products, fish products, or PUFA supplements
+* Patients who had taken supplements enriched with n-3 fatty acids within 60 days of the screening visit or who, at baseline, were consuming a diet containing \> 3 g/day of n-3 fatty acids, or who consume \> 2 meals of fatty fish per week.
+* Having taken a supplement of ≥1 g/day of n-3 fatty acids for ≥6 weeks during the current major depressive episode
+* Patients who have had either a poor response or intolerable side effects from n-3s in the past.
+* Patients with the following conditions: - Patients with the following conditions: history of atrial fibrillation or atrial flutter, left ventricle hypertrophy, stroke, cardiovascular disease (including coronary artery disease, heart failure, and moderate or severe valve disease or prior valve procedure), uncontrolled hypertension, Crohn's disease, Irritable Bowel Syndrome-diarrhea type, history of gastric bypass surgery, history of cholecystectomy, recent/current history of bulimia with purging, use of prokinetic medications that affect GI transit time, and small intestinal bacterial overgrowth (SIBO)
+* Sustained atrial fibrillation or atrial flutter of greater than 30 seconds detected by Holter monitor between V1 (screen) and V2 (baseline)",1,0,0,0,0,0,0,0,1,1,1,1,0
+NCT03430869,https://clinicaltrials.gov/study/NCT03430869,90 Years,"Inclusion Criteria:
+
+1. Enrolled subjects will be 50 to 90 years of age. They should understand the content of consent and sign consent after the explanation of the benefits and possible side effects of this trial
+2. Patients with a clinical diagnosis of major depressive disorder according to the DSM -5 criteria (APA, 2013).
+3. Comparison subjects evaluated for lifetime absence of psychiatric illness by MINI interview (Sheehan et al., 1998).
+4. Fertile females must avoid becoming pregnant and must use adequate contraceptive methods for 30 days after administration of study radiotracer.
+
+Exclusion Criteria:
+
+1. Any subject has clinically definite diagnosis of dementia before study recruitment according to the NIA-AA criteria for possible or probable clinically-defined AD dementia ( McKhann, 2011) or the DSM -5 criteria for any type of dementia (APA, 2013).
+2. Any subject has clinically significant or unstable medical diseases including metabolic, renal, liver, lung or cardiovascular disorders including metabolic, renal, liver, lung or cardiovascular disorders
+3. Any subject has a current or past history of clinically significant neurological insults affecting brain structure or function like completed stroke, head injury or epilepsy
+4. Any subject has current alcohol or other substances abuse and/ or dependence within the recent one year, or previously prolonged history of substances abuse
+5. Any females who is pregnant or lactating
+6. General MRI, and/or PET exclusion criteria including subjects who are pregnant, or had received brain aneurysm surgery, or implanted pacemaker, mechanical valves or cochlear implant.
+7. Any subjects with history of severe allergic or anaphylactic reactions particularly to the study medication, or any subjects who are recognized as high risk of adverse effects by principle investigator.",1,1,1,0,0,0,0,0,0,0,1,1,0
+NCT06514742,https://clinicaltrials.gov/study/NCT06514742,64 Years,"Inclusion Criteria:
+
+* Be medically stable based on physical examination (including a brief neurologic examination), medical history, vital signs (including blood pressure), and 12-lead electrocardiogram (ECG) performed at screening and double blind (DB) baseline
+* Meet diagnostic and statistical manual of mental disorders-5th edition (DSM-5) diagnostic criteria for recurrent or single episode major depressive disorder (MDD), without psychotic features (DSM-5 296.22, 296.23, 296.32, or 296.33), based upon clinical assessment and confirmed by the structured clinical interview for DSM-5 axis I disorders-clinical trials version (SCID-CT)
+* Have symptoms of anhedonia based on clinical assessment and confirmed by presence of anhedonia (positive response to MDE module symptom Item 2) on the SCID-CT at screening
+* Have had an inadequate response to at least 1 and up to 5 (inclusive) oral antidepressant treatments, administered at an adequate dose
+* Is currently receiving and tolerating well any one of the following selective serotonin reuptake inhibitor or serotonin-norepinephrine reuptake inhibitor (SSRI or SNRI) antidepressants at screening, in any approved formulation and available in the participating country/territory: citalopram, duloxetine, escitalopram, fluvoxamine, fluoxetine, milnacipran, levomilnacipran, paroxetine, sertraline, venlafaxine, or desvenlafaxine at a stable dose (at or above the minimum therapeutic dose per Massachusetts general hospital antidepressant treatment response questionnaire (MGH ATRQ) for at least 6 weeks. The current antidepressant cannot be the first antidepressant treatment for the first lifetime episode of depression
+
+Exclusion Criteria:
+
+* Has had no response (treatment failure) to 2 or more consecutive antidepressant treatments administered at an adequate dose (at or above the minimum therapeutic dose) and duration (at least 6 weeks) in the current episode of depression including the current SSRI/SNRI (that is the one to be continued in the treatment phases) assessed using the MGH ATRQ
+* Has one or more of the following diagnoses: (1) a current or prior (lifetime) DSM-5 diagnosis of: (a) a psychotic disorder or MDD with psychotic features, (b) bipolar or related disorders, (c) intellectual disability, (d) autism spectrum disorder, (e) borderline personality disorder, (f) antisocial personality disorder, (g) histrionic personality disorder, (h) narcissistic personality disorders, (i) somatoform disorders; (2) A primary DSM-5 diagnosis (which has been the primary focus of psychiatric treatment within the past 2 years) of: (a) panic disorder, (b) generalized anxiety disorder, (c) social anxiety disorder, (d) specific phobia; (3) A current (in the past year) DSM-5 diagnosis of: (a) obsessive-compulsive disorder, (b) post-traumatic stress disorder, (c) anorexia nervosa, (d) bulimia nervosa
+* Has a history or evidence of clinically meaningful noncompliance with current antidepressant therapy
+* Has a history of moderate-to-severe substance use disorder including alcohol use disorder according to DSM-5 criteria within 6 months before screening
+* Has in the current depressive episode had vagal nerve stimulation or deep brain stimulation device in the current episode or has had an inadequate response to an adequate course of intravenous or intranasal ketamine or esketamine (greater than \[\>\] 2 treatments), or electroconvulsive therapy (that is at least 7 treatments)
+* Has homicidal ideation/intent, per the investigator's clinical judgment, or has suicidal ideation with some intent to act within 3 months prior to the start of the screening phase, per the investigator's clinical judgment or based on the columbia suicidality severity rating scale (C-SSRS), corresponding to a response of ""Yes"" on Item 4 (active suicidal ideation with some intent to act, without specific plan) or Item 5 (active suicidal ideation with specific plan and intent) for suicidal ideation on the C-SSRS, or a history of suicidal behavior within the past 6 months prior to the start of the screening phase. Participants reporting suicidal ideation with intent to act or suicidal behavior at DB baseline should be excluded",1,0,0,0,0,0,0,0,0,1,1,0,0
+NCT07621237,https://clinicaltrials.gov/study/NCT07621237,,"Inclusion Criteria:
+
+* Primary DSM-5 diagnosis of current MDD.
+* The duration of the current MDE must be between 6 weeks and 18 months.
+* Without psychotic or catatonic features.
+* Capable of reading and understanding English and able to provide written informed consent to participate.
+
+Exclusion Criteria:
+
+* Diagnosis of DSM-5-defined lifetime bipolar disorder (I, II, or unspecified), schizophrenia, schizoaffective disorder, MDD with psychotic features, other psychotic disorder, or antisocial personality disorder; current (past month) obsessive-compulsive disorder; current (past month) posttraumatic stress disorder; current (past 3 months) anorexia nervosa,
+* Diagnosis of borderline personality disorder that is known, suspected
+* Participants with comorbid generalized anxiety disorder (GAD), social anxiety disorder (SAD), or panic disorder are excluded only if the GAD, SAD, or panic disorder is considered the primary psychiatric diagnosis, rather than MDD.
+* Participants with treatment refractory MDD, ie, previously having failed in their lifetime ≥2 treatments (due to inadequate efficacy) with at least 2 different classes of antidepressants of adequate dose, duration, and treatment adherence.
+* History of substance use disorder and/or alcohol use disorder during the preceding 12 months
+* Use of antidepressants (including ketamine/esketamine, St. John's Wort, S-adenosyl methionine, and/or trazodone used as an antidepressant) within 4 weeks of Baseline (Visit 2), except for fluoxetine, which must not be within 6 weeks of Baseline (Visit 2)",0,0,0,0,0,0,0,0,0,1,1,0,1
+NCT03039192,https://clinicaltrials.gov/study/NCT03039192,64 Years,"Inclusion Criteria:
+
+* Participant must meet Diagnostic and Statistical Manual of Mental Disorders (5th edition) (DSM-5) diagnostic criteria for Major Depressive Disorder (MDD), without psychotic features, based upon clinical assessment and confirmed by the Mini International Psychiatric Interview (MINI)
+* In the physician's opinion, acute psychiatric hospitalization is clinically warranted due to participant's imminent risk of suicide
+* Participants must have current suicidal ideation with intent, confirmed by a ""Yes"" response to Question B3 \[Think (even momentarily) about harming or of hurting or of injuring yourself: with at least some intent or awareness that you might die as a result; or think about suicide (ie, about killing yourself)?\] and Question B10 \[Intend to act on thoughts of killing yourself?\] obtained from the MINI. Note: the response to B3 must refer to the present, whereas the response to B10 may reflect the past 24 hours. If the screening period is longer than 24 hours, assessment of B3 and B10 of MINI must be repeated prior to randomization to confirm eligibility
+* Participant has a Montgomery Asberg Depression Rating Scale (MADRS) total score of greater than (\>) 28 predose on Day 1
+* As part of standard of care treatment, participant agrees to be hospitalized voluntarily for a recommended period of 5 days after randomization (may be shorter or longer if clinically warranted in the investigator's opinion) and take prescribed non-investigational antidepressant therapy(ies) for at least the duration of the double-blind treatment phase (Day 25)
+* Participant is comfortable with self-administration of intranasal medication and able to follow instructions provided
+
+Exclusion Criteria:
+
+* Participant has a current DSM-5 diagnosis of bipolar (or related disorders), antisocial personality disorder, or obsessive compulsive disorder
+* Participant currently meets DSM-5 criteria for borderline personality disorder. Participant not meeting full DSM-5 criteria for borderline personality disorder but exhibiting recurrent suicidal gestures, threats, or self-mutilating behaviors should also be excluded
+* Participant has a current clinical diagnosis of autism, dementia, or intellectual disability
+* Participant has a current or prior DSM-5 diagnosis of a psychotic disorder, or MDD with psychotic features
+* Participant meets the DSM-5 severity criteria for moderate or severe substance or alcohol use disorder, (except for nicotine or caffeine), within the 6 months before screening. A history (lifetime) of ketamine, phencyclidine (PCP), lysergic acid diethylamide (LSD), or 3, 4-methylenedioxy-methamphetamine (MDMA) hallucinogen-related use disorder is exclusionary",1,0,0,0,0,0,0,0,0,1,1,0,0
+NCT03726658,https://clinicaltrials.gov/study/NCT03726658,65 Years,"Inclusion Criteria:
+
+* Written informed consent from the participant has been obtained prior to any study-related procedures
+* Meet DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, 5th Edition) criteria (American Psychiatric Association, 2013). for MDD (based on confirmation from the modified SCID), with a current major depressive episode of at least 8 weeks and not exceeding 18 months in duration at Visit 1.
+* Have a negative serum β-human chorionic gonadotropin (β-hCG) pregnancy test at screening (Visit 1) if a WOCBP (Women of Childbearing Potential).
+* Female participants willing to minimize the risk of becoming pregnancy for the duration of the clinical study and follow-up period. A female participant is eligible to participate if she is not pregnant, not breastfeeding, and at least one of the following conditions applies:
+* Not a WOCBP (Women of Childbearing Potential). OR
+* A WOCBP (Women of Childbearing Potential). who agrees to follow the contraceptive guidance in during the treatment period and for at least 4 to 5 weeks after the last dose of study treatment.
+* Male participants willing to minimize the risk of inducing pregnancy for the duration of the clinical study and follow-up period. A male participant must agree to use contraception during the treatment period and for at least 10 weeks after the last dose of study treatment and refrain from donating sperm during this period.
+* Able, as assessed by the investigator, and willing to follow study instructions and likely to complete all required study visits.
+
+Exclusion Criteria:
+
+Psychiatric and Treatment-Related Criteria
+
+* DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, 5th Edition) based diagnosis of any disorder other than MDD that was the primary focus of treatment within 6 months before Visit 1. Comorbid generalized anxiety disorder, social anxiety disorder, or specific phobias are acceptable provided they play a secondary role in the balance of symptoms and are not the primary driver of treatment decisions.
+* Lifetime history of meeting DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, 5th Edition)criteria for:
+* Schizophrenia spectrum or other psychotic disorder
+* Bipolar or related disorder
+* Major neurocognitive disorder
+* Neurodevelopmental disorder of greater than mild severity or of a severity that impacts the participant's ability to consent, follow study directions, or otherwise safely participate in the study
+* Dissociative disorder
+* Posttraumatic stress disorder
+* MDD with psychotic features
+* History of meeting DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, 5th Edition) criteria for alcohol or substance use disorder (other than nicotine or caffeine) within the 6 months before Screening (Visit 1).
+* History (based on participant report and/or medical records, and investigator judgment) of the following:
+* Inadequate response to ECT, a monoamine oxidase inhibitor, ketamine, or adjunctive treatment with an antipsychotic
+* Treatment with clozapine or any depot antipsychotic
+* ECT, vagus nerve stimulation, transcranial magnetic stimulation, or any experimental central nervous system treatment during the current episode or in the 6 months before Screening (Visit 1) whichever is longer)
+* Tardive dyskinesia, serotonin syndrome, or neuroleptic malignant syndrome
+* Having received:
+* Anticonvulsant/mood stabilizer, within 1 year prior to Screening (Visit 1)
+* Antipsychotic in the current episode, with the exception of quetiapine given for insomnia ≤ 50 mg/day provided it can be safely discontinued prior to Visit 2
+* Combination therapy of more than 2 ADTs in the current episode if given for depression at adequate dose and duration
+* ADT augmentation agent in the current episode
+* Lifetime history of nonresponse to ≥ 2 antidepressants after adequate trials (adequate treatment is defined as at least 6 weeks at an adequate dose(s) based on approved package insert recommendations).
+* Positive result at Screening (Visit 1) from the UDS (Urine Drug Screen) test for any prohibited medication. Exception: Participants with a positive UDS (Urine Drug Screen) at Screening for opiates, cannabinoids, or episodic use of benzodiazepines may be allowed in the study provided:
+* The drug was used for a legitimate medical purpose;
+* The drug can be safely discontinued prior to participation in the study (except for episodic use of benzodiazepines which may be continued); and
+* A repeat UDS is negative for these substances prior to enrollment (except for episodic use of benzodiazepines which may be continued)
+* Part B participants who have regularly been using benzodiazepines (even for legitimate medical purposes) for more than 2 months should not be included in the study if there is doubt that the medication can be safely discontinued during screening.
+* A suicide attempt within the past year
+* Prior participation in any investigational study of AGN-241751
+* Initiation or termination of psychotherapy for depression within the 3 months preceding Screening (Visit 1), or plans to initiate, terminate, or change such therapy during the course of the study. (Support meetings or counseling \[eg, marital counseling\] are allowed provided they are no more frequent than weekly and do not have treatment of depression as their objective.)
+* Ongoing treatment with phototherapy, or termination of phototherapy within 1 month of Visit 1.
+* Known allergy or sensitivity to the study medication or its components.
+* Hypothyroidism or hyperthyroidism, unless stabilized on appropriate pharmacotherapy with no change in dosage for at least 1 month before Screening (Visit 1)
+* History of seizure disorder, stroke, significant head injury, tumor of the central nervous system, or any other condition that predisposes to seizure.
+* Known HIV infection
+* Part B: Previously diagnosed hearing loss; current hearing aid users (within the last 6 months), or history of gross hearing loss, such as conductive hearing loss, congenital hearing loss, sudden hearing loss, hearing loss due to recent noise or occupational exposure.
+* Current enrollment in an investigational drug or device study or participation in such a study within 6 months of entry into this study (or within 3 months of entry into this study (Part B).
+* Part B: Prior participation in any investigational study of AGN-241751, rapastinel, ketamine, or esketamine. Part B participants should not have participated in Part A at any time, and Part A participants should not have participated in Part B at any time (ie, Part A is not a contingent step to participate in Part B).
+* Employee, or immediate relative of an employee, of the sponsor, any of its affiliates or partners, or the study center
+* Inability to speak, read, and understand the English language sufficiently to understand the nature of the study, to provide written informed consent, or to allow the completion of all study assessments.",1,0,0,1,0,0,0,0,0,1,1,1,1
+NCT07963748,https://clinicaltrials.gov/study/NCT07963748,65 Years,"Inclusion Criteria:
+
+* Unipolar major depressive disorder with a current depressive episode, confirmed by clinical evaluation and the Mini International Neuropsychiatric Interview Plus.
+* MADRS total score of at least 25.
+* Inadequate response to at least two antidepressants during the participant's lifetime, each taken for at least four weeks at an adequate therapeutic dose, assessed using the Antidepressant Treatment History Form.
+* Receiving regular psychiatric care.
+* Ability to provide written informed consent and comply with study procedures.
+
+Exclusion Criteria:
+
+* Bipolar disorder.
+* A primary psychotic disorder or current psychotic symptoms.
+* A current moderate or severe substance use disorder other than nicotine, or a history of recreational ketamine use.
+* Use of an opioid antagonist.
+* Uncontrolled cardiovascular or cerebrovascular disease.
+* Myocardial infarction or stroke within the preceding six months.
+* Pregnancy or breastfeeding.
+* Dementia.
+* Hypersensitivity to ketamine or esketamine.
+* Clinically significant hepatic or renal dysfunction.
+* Another medical condition in which an increase in blood pressure would pose unacceptable risk.
+* ECT or any form of transcranial magnetic stimulation within the preceding eight weeks.
+* Initiation or modification of psychotherapy within the preceding eight weeks.",1,1,1,0,0,0,0,0,0,1,1,1,0

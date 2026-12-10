@@ -209,3 +209,65 @@ the rules and the criteria text; no classifier output was seen or considered.
 
 These cells were blank in the first draft and were filled by the rules. No cell
 that already had a label changed.
+
+## Depression labelling rules (decided during review, before scoring)
+
+Settled 2026-12-10 while reviewing unsure cases on `depression_tolabel.csv`.
+Labels were drafted by Claude and reviewed by the author. Every decision used only
+the rules and the criteria text; no classifier output was seen or considered.
+
+### Rules added
+1. **Psychiatric (depression trials):** the depression itself (diagnosis, severity,
+   scores, duration, treatment history such as ECT) is not a psychiatric exclusion.
+   Count 1 only for a separate psychiatric condition or for suicidality as defined in
+   the Alzheimer's rules.
+2. **Substance use disorder vs psychiatric:** a substance use disorder alone sets
+   human_substance = 1 and human_psychiatric = 0; they are separate groups, with no
+   double counting. If a sentence names both a psychiatric condition and substance
+   use, both are 1.
+3. **Psychiatric (dementia):** dementia and other cognitive impairment are
+   neurocognitive, not psychiatric = 0.
+4. **Control-only criteria:** a criterion that applies only to healthy control
+   subjects does not exclude patients = 0. This is distinct from donor-only
+   exclusions and the caregiver rule, which both decide whether the patient can
+   enrol.
+5. **Weight:** any lower or upper weight or BMI limit = 1, because it shuts some
+   people out by weight. T2D rule 4 (condition required at inclusion = 0) covers
+   required diseases or conditions, not weight cut-offs.
+   **Applies from the depression sample onwards.** Earlier samples were labelled
+   before this rule and were not re-checked against it, so their committed scores
+   stand.
+6. **Prior cancer:** needs cancer, malignancy or neoplastic disease named, or
+   something clearly malignant. An unqualified "tumor" (e.g. "tumor of the central
+   nervous system") may be benign = 0. Matches the Alzheimer's
+   "space-occupying lesion" rule.
+
+### Cells set by these rules (4)
+
+| NCT ID | Column | Label | Rule |
+|---|---|---|---|
+| NCT07845604 | human_psychiatric | 0 | 2 |
+| NCT03430869 | human_psychiatric | 0 | 2, 3, 4 |
+| NCT04466345 | human_weight | 1 | 5 |
+| NCT03726658 | human_prior_cancer | 0 | 6 |
+
+These cells were blank in the first draft and were filled by the rules. No cell
+that already had a label changed. Rule 1 was applied throughout the first draft
+(e.g. NCT07458022 human_psychiatric = 0). Rules 2 and 3 confirmed existing labels:
+NCT03265808 and NCT07523048 name a psychiatric condition and substance use in one
+sentence (both columns 1), and NCT07963748 keeps psychiatric = 1 from bipolar and
+psychotic disorder, not from dementia.
+
+### Open items
+- NCT02600507 and NCT03692910 are bipolar depression trials (bipolar disorder
+  required). Decide whether they belong in a depression sample.
+- NCT03487198 human_pregnancy = 1 reads "breast-feeding or lactating and who have a
+  positive pregnancy test" as "or".
+- NCT03380442 is also named in Known limitations; check whether it appeared in an
+  earlier labelled sample.
+- NCT05061719 is an extension study whose lead-in criteria are not in the text;
+  labelled only on what is written.
+- Not yet settled, no cell depends on it: whether intellectual disability, autism
+  and other neurodevelopmental disorders count as psychiatric, and whether "MDD with
+  psychotic features" counts as psychosis. Every trial that names these also
+  excludes another named psychiatric disorder.
