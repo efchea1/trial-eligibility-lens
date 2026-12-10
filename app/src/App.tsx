@@ -74,7 +74,7 @@ function App() {
         {condition.validation ? (
           <>
             <strong>Preliminary — {condition.validation.headline}.</strong>{' '}
-            {condition.validation.detail} Do not cite these figures yet.
+            {condition.validation.detail} Use these to see patterns across trials, not as exact figures to cite.
           </>
         ) : (
           <>

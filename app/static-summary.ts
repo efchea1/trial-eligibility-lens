@@ -155,7 +155,7 @@ export function renderSummary(dataDir: string, readmePath: string): string {
   return `<main class="static-summary">
         <h1>LeftOut</h1>
         <p class="tagline">LeftOut shows how often clinical trial eligibility criteria exclude common groups of patients, such as people with kidney disease, HIV or a past cancer, using trials registered on ClinicalTrials.gov.</p>
-        <p class="badge"><strong>Preliminary.</strong> ${checked}; the other conditions have not been validated. Do not cite these figures yet.</p>
+        <p class="badge"><strong>Preliminary.</strong> ${checked}. Use these to see patterns across trials, not as exact figures to cite.</p>
         <p>The interactive version (with JavaScript) adds, for each group, breakdowns by phase, lead sponsor, start date and recruiting status; example sentences from the criteria; and, for validated conditions, a “How accurate is this?” panel.</p>
         <h2>Groups most often excluded, by condition</h2>
         <ul>
