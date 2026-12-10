@@ -73,8 +73,8 @@ function App() {
           </>
         ) : (
           <>
-            <strong>Preliminary — not yet validated.</strong> Only lung cancer and
-            Alzheimer's disease have been checked against hand labels so far. Do not cite these figures.
+            <strong>Preliminary — not yet validated.</strong> Only lung cancer,
+            Alzheimer's disease and type 2 diabetes have been checked against hand labels so far. Do not cite these figures.
           </>
         )}
       </p>

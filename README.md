@@ -13,10 +13,10 @@ Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hac
 > group; each group opens to show breakdowns by phase, sponsor, start date
 > and recruiting status, and example sentences. All numbers are
 > **preliminary**. The classifier has been checked against 60 hand-labelled
-> lung cancer trials in two samples and 30 hand-labelled Alzheimer's trials
-> in one blind sample (section 6), and the app's "How accurate is this?"
-> panel shows the scores; the other three conditions have not been
-> validated. A weekly data refresh with safety checks is built, but
+> lung cancer trials in two samples, and against 30 hand-labelled trials
+> each for Alzheimer's disease and type 2 diabetes in blind samples (section
+> 6); the app's "How accurate is this?" panel shows the scores. Heart
+> failure and depression have not been validated. A weekly data refresh with safety checks is built, but
 > **scheduled refreshes are switched off until judging ends (February 12,
 > 2027)**, so the live figures match this submission; section 5 will be
 > updated to the latest figures at submission. Weekly refreshes resume after
@@ -179,9 +179,10 @@ measured in the hand-labelled validation.
 
 ## 5. What I found (preliminary, as of 2026-12-09)
 
-> **Every figure in this section is preliminary.** Only lung cancer and
-> Alzheimer's disease have been checked against hand labels, on small samples
-> (section 6); the other three conditions have not. Do not cite these numbers yet.
+> **Every figure in this section is preliminary.** Only lung cancer,
+> Alzheimer's disease and type 2 diabetes have been checked against hand
+> labels, on small samples (section 6); heart failure and depression have
+> not. Do not cite these numbers yet.
 >
 > These figures are a snapshot from the December 9, 2026 refresh (identical
 > to the December 8 pull), and will be updated to the latest figures at
@@ -244,10 +245,11 @@ allow some exceptions (usually for skin cancer or cancers treated long ago).
 ## 6. Validation
 
 Lung cancer has been checked against two hand-labelled samples of 30 trials
-each, and Alzheimer's disease against one blind sample of 30. For lung
-cancer, the second sample (v2) is the main result: it was drawn after the
-classifier fixes and was not used to change the classifier. The first sample
-(v1) is kept below as the earlier result. The Alzheimer's result follows.
+each, and Alzheimer's disease and type 2 diabetes against one blind sample of
+30 each. For lung cancer, the second sample (v2) is the main result: it was
+drawn after the classifier fixes and was not used to change the classifier.
+The first sample (v1) is kept below as the earlier result. The Alzheimer's
+and type 2 diabetes results follow.
 
 ### Main result: second sample (v2), not used for tuning
 
@@ -487,11 +489,127 @@ changed for them):
 
 Rows with two categories count as two disagreements (29 in all).
 
+### Type 2 diabetes: one blind sample
+
+**Sample:** 30 type 2 diabetes trials
+(`data/validation/type-2-diabetes_tolabel.csv`), a simple random sample
+without stratification from the 1,036 trials with readable inclusion and
+exclusion sections. To reproduce it, from `pipeline/`:
+
+```bash
+python make_validation_sample.py --slug type-2-diabetes --n 30 --seed 2032 \
+  --name type-2-diabetes --split
+```
+
+**How it was labelled** (details in
+[`TYPE2_DIABETES_SAMPLE_NOTE.md`](data/validation/TYPE2_DIABETES_SAMPLE_NOTE.md)):
+
+- The classifier's answers (`data/validation/type-2-diabetes_pred.csv`)
+  were committed before labelling began (`aae93ce`), in a separate file.
+- Labels were drafted by Claude in a fresh incognito chat that saw only the
+  file to label and
+  [`LABEL_CHANGES.md`](data/validation/LABEL_CHANGES.md), never the
+  classifier's predictions. Its judgement calls are in
+  [`type-2-diabetes_draft_notes.csv`](data/validation/type-2-diabetes_draft_notes.csv).
+- The author reviewed the unsure judgement calls with that chat. Rules
+  decided in that review, before scoring, are in `LABEL_CHANGES.md` under
+  "Type 2 diabetes labelling rules"; they set 13 cells that had been left
+  blank and changed no other label.
+- Labels were committed (`8ea9f7f`) before scoring. No labels and no
+  classifier code changed after scoring. Results:
+  `data/validation/type-2-diabetes_results.json`.
+- Several trials in the sample are not type 2 diabetes trials (type 1
+  diabetes, heart failure, kidney disease). The search returns them, and
+  they are labelled on what is written.
+
+| Category | Positive trials | Precision | 95% range | Recall | 95% range |
+|---|---|---|---|---|---|
+| Upper age limit | 17 | 1.00 | 0.82–1.00 | 1.00 | 0.82–1.00 |
+| Kidney function | 19 | 0.85 | 0.64–0.95 | 0.89 | 0.69–0.97 |
+| Liver function | 16 | 1.00 | 0.78–1.00 | 0.88 | 0.64–0.97 |
+| HIV | 7 | 1.00 | 0.61–1.00 | 0.86 | 0.49–0.97 |
+| Hepatitis B or C | 10 | 1.00 | 0.65–1.00 | 0.70 | 0.40–0.89 |
+| Prior or concurrent cancer | 12 | 1.00 | 0.65–1.00 | 0.58 | 0.32–0.81 |
+| Body weight or BMI | 15 | 1.00 | 0.80–1.00 | 1.00 | 0.80–1.00 |
+| Psychiatric history | 8 | 1.00 | 0.61–1.00 | 0.75 | 0.41–0.93 |
+| Substance use | 6 | 1.00 | 0.61–1.00 | 1.00 | 0.61–1.00 |
+| Pregnancy or breastfeeding | 14 | 0.93 | 0.70–0.99 | 1.00 | 0.78–1.00 |
+| Language | 0 | – | – | – | – |
+
+Brain metastases and performance status are not shown for type 2 diabetes
+(they are oncology-only). No trial in the sample excluded either; the
+classifier flagged brain metastases in 1 trial (below).
+
+**What it shows:**
+
+- **The classifier mostly misses exclusions; it rarely invents them.** Of
+  390 labels, 20 disagree: 15 misses and 5 false flags. One false flag is
+  brain metastases, which is hidden for type 2 diabetes, so in the groups
+  shown it is 15 misses against 4 false flags.
+- **3 of the 4 false flags in the groups shown come from labelling rules 4
+  and 7, decided after the classifier was built:** a trial that requires
+  kidney disease or proteinuria at inclusion enrols that group (kidney = 0),
+  and a contraception requirement alone does not exclude pregnancy.
+- **The fourth is a pattern bug:** "renal" matches inside "adrenal", so
+  "History of adrenal insufficiency" was read as renal insufficiency. It is
+  not fixed, to keep this validation blind.
+- **Prior cancer misses the most** (recall 0.58).
+
+**Disagreements** (kept as known limitations; the classifier was not
+changed for them):
+
+| Trial | Category | Error | Criteria sentence |
+|---|---|---|---|
+| NCT05144984 | Kidney, liver | Missed | "Presence or history of any clinically relevant respiratory, metabolic, renal, hepatic cardiovascular, gastrointestinal, or endocrinological conditions (except conditions associated with T2D)" |
+| NCT03170518 | Kidney | Missed | "History of hereditary glucose-galactose malabsorption or primary renal glucosuria" |
+| NCT04556760 | Kidney | False flag | "History of adrenal insufficiency." ("renal" matched inside "adrenal") |
+| NCT06051565 | Kidney | False flag | "Patients who have been diagnosed with chronic kidney disease (CKD) …" (inclusion; the trial enrols this group) |
+| NCT04531163 | Kidney | False flag | "Patients with proteinuria ≥ 30 mg /dl." (inclusion; the trial enrols this group) |
+| NCT04531163 | Liver | Missed | "Presence of liver and heart diseases." |
+| NCT04314622 | HIV | Missed | "Positive test results in HBsAg, HCVAB, HIVAB or TPAB." |
+| NCT04556760 | Hepatitis B or C | Missed | "… known significant infection or positivity at Visit 1, including hepatitis A, B, or C, HIV, tuberculosis …" |
+| NCT02561078 | Hepatitis B or C | Missed | "… liver disease (except nonalcoholic fatty liver disease), cirrhosis, acute or chronic hepatitis, or alanine aminotransferase …" |
+| NCT04450407 | Hepatitis B or C | Missed | "Have acute or chronic hepatitis, or obvious clinical signs or symptoms of any other liver disease" |
+| NCT03172494 | Prior or concurrent cancer | Missed | "Personal or family history of medullary thyroid carcinoma (MTC) or multiple endocrine neoplasia type 2 (MEN2)" |
+| NCT07843862 | Prior or concurrent cancer | Missed | "Personal or family history of medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia type 2 (MEN2)" |
+| NCT02943486 | Prior or concurrent cancer | Missed | "Previous or current diagnoses with one of the following: cancer, symptomatic coronary artery disease, brain disease, kidney failure, blood disorders" |
+| NCT06731075 | Prior or concurrent cancer | Missed | "Patient has active or history of neoplastic disease (except for adequately treated non-invasive basal cell …) within the past 5 years …" |
+| NCT04314622 | Prior or concurrent cancer | Missed | "History of the severe cardiovascular conditions, gastrointestinal diseases, blood system diseases, pancreatitis, or malignant tumors." |
+| NCT02943486 | Brain metastases | False flag | The same "… brain disease …" list (no metastases named) |
+| NCT03449251 | Psychiatric history | Missed | "Needle phobia" |
+| NCT05368402 | Psychiatric history | Missed | "any condition, including unstable diet and disordered eating behaviour, that in the judgment of the investigator will adversely affect …" |
+| NCT02681094 | Pregnancy or breastfeeding | False flag | "Women of childbearing potential (WOCBP) must be using an acceptable method of contraception to avoid pregnancy …" (contraception only) |
+
+Rows with two categories count as two disagreements (20 in all).
+
 ### Known limitations
 
-- Lung cancer is validated on 60 trials (two samples of 30) and Alzheimer's
-  disease on 30 (one sample). Heart failure, type 2 diabetes and depression
-  are not.
+- Lung cancer is validated on 60 trials (two samples of 30), and Alzheimer's
+  disease and type 2 diabetes on 30 each (one sample each). Heart failure
+  and depression are not.
+- **Placeholder maximum ages count as upper age limits.** The classifier
+  ignores a maximum age of 100 years or more, but counts "99 Years", which
+  usually means no limit. 64 analysed trials have it: lung cancer 43, type 2
+  diabetes 11, heart failure 8, Alzheimer's 1, depression 1. Upper-age
+  figures may therefore be up to about 1 percentage point too high. Not
+  fixed.
+- **Type 2 diabetes misses:**
+  - Diseases named in a list: kidney and liver in "…respiratory, metabolic,
+    renal, hepatic cardiovascular… conditions", "primary renal glucosuria",
+    "liver and heart diseases".
+  - Cancer written as "malignant tumors" or "neoplastic disease", or listed
+    among other diseases (prior-cancer recall 0.58).
+  - "HIVAB" (an HIV antibody test) and "hepatitis A, B, or C".
+- **"renal" matches inside "adrenal":** "History of adrenal insufficiency"
+  was flagged as a kidney exclusion. This is a known pattern bug, not fixed,
+  to keep the validation blind.
+- **3 type 2 diabetes false flags come from labelling rules 4 and 7,**
+  decided after the classifier was built: a trial that requires kidney
+  disease or proteinuria at inclusion enrols that group, and a contraception
+  requirement alone does not exclude pregnancy. The classifier counts both.
+- **Judgement calls the type 2 diabetes drafter flagged:** needle phobia counted as psychiatric, medullary thyroid
+  carcinoma as prior cancer, and generic "hepatitis" as hepatitis B or C.
+  Other readings would change a few cells.
 - **Alzheimer's: language and body weight are often missed.** Language
   recall is 0.33: requirements naming a language ("fluency in English or
   Spanish", "English language skills"), naming none ("approved language",
@@ -550,7 +668,9 @@ Rows with two categories count as two disagreements (29 in all).
   Outside the samples, the search also returns clearly off-topic trials,
   such as traumatic brain injury (NCT04063215) and bile-duct cancer
   (NCT07691515, NCT07962617). The Alzheimer's search has the same problem:
-  its sample included a COVID-19 vaccine trial (NCT04840992). Tightening the
+  its sample included a COVID-19 vaccine trial (NCT04840992). So does the
+  type 2 diabetes search: its sample included type 1 diabetes, heart failure
+  and kidney disease trials. Tightening the
   searches is planned after judging, since it would change the figures and
   the validation checks.
 - **Body weight is falsely flagged when a kidney formula mentions body
@@ -567,11 +687,11 @@ Rows with two categories count as two disagreements (29 in all).
   spots with a classifier built with Claude. For v1, the author reviewed the
   12 judgement-call notes, spot-checked 8 other trials and checked the
   psychiatric column; for v2, the author checked the 27 judgement-call notes
-  with AI assistance. The Alzheimer's labels were also drafted by Claude,
-  in a separate chat that never saw the classifier's predictions, and the
-  author reviewed the unsure judgement calls with that chat. 4 Alzheimer's
-  misses rest on rules added in that review (morbid obesity, a caregiver's
-  language).
+  with AI assistance. The Alzheimer's and type 2 diabetes labels were also
+  drafted by Claude, each in a separate chat that never saw the classifier's
+  predictions, and the author reviewed the unsure judgement calls with that
+  chat. 4 Alzheimer's misses rest on rules added in that review (morbid
+  obesity, a caregiver's language).
 
 Details, labelling rules and the v1 trial-by-trial list:
 [`data/validation/LABEL_CHANGES.md`](data/validation/LABEL_CHANGES.md).

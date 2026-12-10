@@ -57,7 +57,28 @@ export const CONDITIONS: Condition[] = [
     },
   },
   { slug: 'heart-failure', name: 'Heart failure', hidden: ONCOLOGY_ONLY },
-  { slug: 'type-2-diabetes', name: 'Type 2 diabetes', hidden: ONCOLOGY_ONLY },
+  {
+    slug: 'type-2-diabetes',
+    name: 'Type 2 diabetes',
+    hidden: ONCOLOGY_ONLY,
+    validation: {
+      headline: 'checked against 30 hand-labelled type 2 diabetes trials',
+      detail:
+        'On 30 randomly chosen trials, it mostly missed exclusions rather than inventing them (15 misses and 4 false flags in the groups shown), so these figures are more likely too low than too high. See “How accurate is this?” below the table.',
+      accuracy: {
+        file: '/data/validation/type-2-diabetes.json',
+        intro:
+          "The classifier was checked against 30 randomly chosen type 2 diabetes trials. Labels were drafted by Claude in a separate chat that never saw the classifier's predictions, and the author reviewed the unsure judgement calls with that chat.",
+        notes: [
+          '30 trials is a small sample, so every range is wide. Language (no trials) is not measured.',
+          'Known weaknesses: diseases named only in a list are often missed, as are cancer written as “malignant tumors” or “neoplastic disease” (prior-cancer recall 0.58), and hepatitis or HIV written as “hepatitis A, B, or C” or “HIVAB”.',
+          'Upper age limit counts a maximum age of 99 years, which usually means no limit; for type 2 diabetes this adds about 1 percentage point.',
+          'Several trials in the sample are not type 2 diabetes trials (type 1 diabetes, heart failure, kidney disease); the ClinicalTrials.gov search returns them, and they are counted in the figures above.',
+        ],
+        more: `${REPO}#6-validation`,
+      },
+    },
+  },
   {
     slug: 'alzheimers',
     name: "Alzheimer's disease",

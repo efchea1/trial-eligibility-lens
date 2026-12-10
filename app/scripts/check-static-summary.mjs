@@ -39,6 +39,7 @@ need(`Psychiatric history (${alz.categories.psychiatric.overall.pct.toFixed(1)}%
 need('Preliminary', 'caveat')
 need('60 hand-labelled lung cancer', 'lung cancer validation note')
 need('30 hand-labelled Alzheimer', "Alzheimer's validation note")
+need('30 hand-labelled type 2 diabetes', 'type 2 diabetes validation note')
 need('Do not cite', 'caveat')
 need('Independent project, not affiliated with NIH or ClinicalTrials.gov. Not medical advice.', 'disclaimer footer')
 need('phase 2 or 3 (including phase 1/2 and 2/3)', 'phase scope wording')

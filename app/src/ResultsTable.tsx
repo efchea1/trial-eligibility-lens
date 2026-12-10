@@ -17,8 +17,18 @@ type Example = { nct_id: string; title: string; sentence: string }
 type Examples = { data_date: string; categories: Record<string, Example[]> }
 
 /** The breakdowns in the summary file, with labels that say what each group includes. */
-const BREAKDOWNS: { key: keyof Category; title: string; names?: Record<string, string> }[] = [
-  { key: 'by_phase', title: 'By phase' },
+const BREAKDOWNS: {
+  key: keyof Category
+  title: string
+  /** Shown under the title. */
+  note?: string
+  names?: Record<string, string>
+}[] = [
+  {
+    key: 'by_phase',
+    title: 'By phase',
+    note: 'Phase 1/2 trials are counted under Phase 2, and phase 2/3 under Phase 3.',
+  },
   { key: 'by_sponsor_class', title: 'By lead sponsor' },
   {
     key: 'by_start_period',
@@ -41,12 +51,15 @@ function Breakdowns({ cat }: { cat: Category }) {
   return (
     <>
       <div className="breakdowns">
-        {BREAKDOWNS.map(({ key, title, names }) => {
+        {BREAKDOWNS.map(({ key, title, note, names }) => {
           const groups = cat[key] as Record<string, Estimate> | undefined
           if (!groups) return null
           return (
             <table key={key} className="mini">
-              <caption>{title}</caption>
+              <caption>
+                {title}
+                {note && <span className="caption-note">{note}</span>}
+              </caption>
               <thead>
                 <tr>
                   <th scope="col">Group</th>
