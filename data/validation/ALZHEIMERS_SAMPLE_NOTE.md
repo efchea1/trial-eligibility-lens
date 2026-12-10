@@ -29,7 +29,21 @@ record. Do not label or score them.
   them.
 - Its predictions were not shared with the label drafter.
 
-Score it once it is labelled. From `pipeline/`:
+### Labelling
+
+- Labels were drafted in a fresh incognito Claude chat that saw only
+  `alzheimers-final_tolabel.csv` and `LABEL_CHANGES.md`. Its notes on
+  judgement calls are in `alzheimers-final_draft_notes.csv`.
+- The author reviewed all the unsure judgement calls with that chat.
+- Rules decided during that review, before scoring, are listed in
+  `LABEL_CHANGES.md` under "Alzheimer's labelling rules"; they changed 5
+  cells, listed there.
+- The author's separate Claude planning chat (not this Claude Code session)
+  had seen prediction files, because Claude Code's changed-files view
+  displayed them and that output was pasted into it; it advised only on
+  general rules, without trial IDs or labels.
+
+To score it, from `pipeline/`:
 
     python score_validation.py --slug alzheimers-final \
       --labels ../data/validation/alzheimers-final_tolabel.csv \

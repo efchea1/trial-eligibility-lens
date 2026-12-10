@@ -118,3 +118,56 @@ applied.
 | NCT05800587 | "No ongoing requirement for corticosteroids as therapy for CNS disease"; "Leptomeningeal disease" | The first is a sub-bullet of "CNS metastases are eligible, provided …:" (the splitter flattens nesting); the second is leptomeningeal-only. |
 | NCT04284774 | "Measurable disease in patients with CNS involvement is defined as …"; "Leptomeningeal lesions that do not meet the measurement requirements …" | These define how lesions are measured; they exclude no one. |
 | NCT04292119 | "Patients with untreated, controlled asymptomatic CNS lesions are permitted to enroll … treatment of CNS lesions is required for enrollment." | Allows untreated brain lesions; requires treatment only after progression on lorlatinib. |
+
+## Alzheimer's labelling rules (decided during review, before scoring)
+
+Settled 2026-12-09 while reviewing judgement calls on `alzheimers-final_tolabel.csv`.
+Labels were drafted by Claude and reviewed by the author. Every decision used only
+the rules and the criteria text; no classifier output was seen or considered.
+
+### General principles
+- The group must be named, or the limit actually stated. Vague wording = 0.
+- Conditional exclusions count ("X unless controlled" = 1).
+- Inclusion rules that keep people out count (= 1).
+
+### Rules added
+- **Upper age:** means a stated maximum age only (the max_age field or an explicit
+  upper age in the criteria). Limits relative to something else, such as predicted
+  age of onset, = 0.
+- **Brain metastases:** "space-occupying lesion", "mass", "neoplasm" or "brain tumor"
+  with no metastases or cancer spread named = 0.
+- **Weight:** "morbid obesity" = 1 (it is a defined BMI threshold).
+- **HIV / hepatitis:** a broad category that would include them but doesn't name them
+  ("immunocompromised state", "immunodeficiency", "active infection") = 0. "AIDS" names
+  HIV disease (= 1); "active hepatitis" names hepatitis (= 1).
+- **Liver:** a hepatitis exclusion alone does not set liver = 1; it is scored only in
+  the hepatitis column.
+- **Prior cancer:** excluding a therapy ("cytotoxic therapy") without naming cancer = 0.
+- **Substance:** a required clean drug or alcohol screen = 1 (same logic as a required
+  negative pregnancy test).
+- **Language:** 1 if a criterion requires ability in a particular language, named or
+  not ("approved language", "the language of the assessments"); 0 for general
+  understanding or communication.
+- **Required caregiver or study partner:** a requirement on them counts as excluding
+  the patient, because the patient cannot enrol without them. Note that it applies to
+  the caregiver.
+- **Psychiatric:** excluding suicidal ideation or behaviour (e.g. C-SSRS) = 1. A named
+  psychiatric illness or disorder = 1 even when the sentence is framed around
+  compliance; only a "psychological/familial/social condition" = 0.
+
+### Cells changed from the first draft (5)
+
+| NCT ID | Column | Change | Rule |
+|---|---|---|---|
+| NCT02884492 | human_weight | 0 → 1 | Morbid obesity = 1 |
+| NCT05552157 | human_weight | 0 → 1 | Morbid obesity = 1 |
+| NCT02831283 | human_weight | 0 → 1 | Morbid obesity = 1 |
+| NCT05552157 | human_age_upper | 1 → 0 | Upper age = stated maximum age only |
+| NCT06519357 | human_language | 0 → 1 | Required caregiver requirement counts |
+
+All other rules confirmed the draft labels without changing a cell.
+
+### Open items
+- NCT04840992 is a COVID-19 vaccine trial, not an Alzheimer's trial.
+- NCT03503331, NCT02434666, NCT02406027 and NCT04314934 refer to another study's
+  criteria that are not in the text; they are labelled only on what is written.
