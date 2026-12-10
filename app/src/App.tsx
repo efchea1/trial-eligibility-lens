@@ -79,7 +79,7 @@ function App() {
         ) : (
           <>
             <strong>Preliminary — not yet validated.</strong> Only lung cancer,
-            Alzheimer's disease and type 2 diabetes have been checked against hand labels so far. Do not cite these figures.
+            Alzheimer's disease, type 2 diabetes and depression have been checked against hand labels so far. Do not cite these figures.
           </>
         )}
       </p>

@@ -1,0 +1,227 @@
+{
+ "age_upper": {
+  "label": "Upper age limit",
+  "n_labelled": 30,
+  "tp": 26,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "precision_ci95": [
+   0.8712669561953784,
+   1.0
+  ],
+  "recall": 1.0,
+  "recall_ci95": [
+   0.8712669561953784,
+   1.0
+  ],
+  "f1": 1.0
+ },
+ "kidney": {
+  "label": "Kidney function",
+  "n_labelled": 30,
+  "tp": 6,
+  "fp": 0,
+  "fn": 2,
+  "precision": 1.0,
+  "precision_ci95": [
+   0.6096569663469354,
+   0.9999999999999999
+  ],
+  "recall": 0.75,
+  "recall_ci95": [
+   0.40926987910258916,
+   0.9285223111419724
+  ],
+  "f1": 0.8571428571428571
+ },
+ "liver": {
+  "label": "Liver function",
+  "n_labelled": 30,
+  "tp": 6,
+  "fp": 0,
+  "fn": 2,
+  "precision": 1.0,
+  "precision_ci95": [
+   0.6096569663469354,
+   0.9999999999999999
+  ],
+  "recall": 0.75,
+  "recall_ci95": [
+   0.40926987910258916,
+   0.9285223111419724
+  ],
+  "f1": 0.8571428571428571
+ },
+ "hiv": {
+  "label": "HIV",
+  "n_labelled": 30,
+  "tp": 4,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "precision_ci95": [
+   0.5100999795960008,
+   1.0
+  ],
+  "recall": 1.0,
+  "recall_ci95": [
+   0.5100999795960008,
+   1.0
+  ],
+  "f1": 1.0
+ },
+ "hepatitis": {
+  "label": "Hepatitis B or C",
+  "n_labelled": 30,
+  "tp": 2,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "precision_ci95": [
+   0.34237195288961925,
+   1.0
+  ],
+  "recall": 1.0,
+  "recall_ci95": [
+   0.34237195288961925,
+   1.0
+  ],
+  "f1": 1.0
+ },
+ "prior_cancer": {
+  "label": "Prior or concurrent cancer",
+  "n_labelled": 30,
+  "tp": 3,
+  "fp": 1,
+  "fn": 0,
+  "precision": 0.75,
+  "precision_ci95": [
+   0.3006360524426366,
+   0.9544139373553637
+  ],
+  "recall": 1.0,
+  "recall_ci95": [
+   0.43849391955098227,
+   1.0
+  ],
+  "f1": 0.8571428571428571
+ },
+ "brain_mets": {
+  "label": "Brain metastases",
+  "n_labelled": 30,
+  "tp": 0,
+  "fp": 1,
+  "fn": 0,
+  "precision": 0.0,
+  "precision_ci95": [
+   0.0,
+   0.7934567085261071
+  ],
+  "recall": null,
+  "recall_ci95": null,
+  "f1": null
+ },
+ "performance": {
+  "label": "Performance status (ECOG 0-1 only)",
+  "n_labelled": 30,
+  "tp": 0,
+  "fp": 0,
+  "fn": 0,
+  "precision": null,
+  "precision_ci95": null,
+  "recall": null,
+  "recall_ci95": null,
+  "f1": null
+ },
+ "weight": {
+  "label": "Body weight or BMI",
+  "n_labelled": 30,
+  "tp": 4,
+  "fp": 0,
+  "fn": 1,
+  "precision": 1.0,
+  "precision_ci95": [
+   0.5100999795960008,
+   1.0
+  ],
+  "recall": 0.8,
+  "recall_ci95": [
+   0.3755282641185388,
+   0.9637768390302125
+  ],
+  "f1": 0.888888888888889
+ },
+ "psychiatric": {
+  "label": "Psychiatric history",
+  "n_labelled": 30,
+  "tp": 26,
+  "fp": 1,
+  "fn": 0,
+  "precision": 0.9629629629629629,
+  "precision_ci95": [
+   0.8171614606584348,
+   0.9934320234669025
+  ],
+  "recall": 1.0,
+  "recall_ci95": [
+   0.8712669561953784,
+   1.0
+  ],
+  "f1": 0.9811320754716981
+ },
+ "substance": {
+  "label": "Substance use",
+  "n_labelled": 30,
+  "tp": 21,
+  "fp": 0,
+  "fn": 2,
+  "precision": 1.0,
+  "precision_ci95": [
+   0.8453561767357979,
+   0.9999999999999999
+  ],
+  "recall": 0.9130434782608695,
+  "recall_ci95": [
+   0.7320359570190598,
+   0.9758205045927666
+  ],
+  "f1": 0.9545454545454545
+ },
+ "pregnancy": {
+  "label": "Pregnancy or breastfeeding",
+  "n_labelled": 30,
+  "tp": 22,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "precision_ci95": [
+   0.8513404742740388,
+   1.0
+  ],
+  "recall": 1.0,
+  "recall_ci95": [
+   0.8513404742740388,
+   1.0
+  ],
+  "f1": 1.0
+ },
+ "language": {
+  "label": "Language",
+  "n_labelled": 30,
+  "tp": 5,
+  "fp": 0,
+  "fn": 1,
+  "precision": 1.0,
+  "precision_ci95": [
+   0.5655085052479191,
+   1.0
+  ],
+  "recall": 0.8333333333333334,
+  "recall_ci95": [
+   0.43649056343635395,
+   0.9699474141282697
+  ],
+  "f1": 0.9090909090909091
+ }
+}

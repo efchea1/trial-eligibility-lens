@@ -6,7 +6,7 @@
 
 Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hackathon · Apache 2.0
 
-> **Status (December 9, 2026):** the data pipeline works and has been run on
+> **Status (December 10, 2026):** the data pipeline works and has been run on
 > lung cancer, heart failure, type 2 diabetes, Alzheimer's disease and
 > depression trials. The web app is live on AWS Amplify Hosting at the link
 > above. For each condition it shows the share of trials that exclude each
@@ -14,9 +14,9 @@ Repository: `trial-eligibility-lens` · Built for the AWS Amplify Your Ideas hac
 > and recruiting status, and example sentences. All numbers are
 > **preliminary**. The classifier has been checked against 60 hand-labelled
 > lung cancer trials in two samples, and against 30 hand-labelled trials
-> each for Alzheimer's disease and type 2 diabetes in blind samples (section
-> 6); the app's "How accurate is this?" panel shows the scores. Heart
-> failure and depression have not been validated. A weekly data refresh with
+> each for Alzheimer's disease, type 2 diabetes and depression in blind
+> samples (section 6); the app's "How accurate is this?" panel shows the
+> scores. Only heart failure has not been validated. A weekly data refresh with
 > safety checks is built, but **scheduled refreshes are switched off until
 > judging ends (February 12, 2027)**, so the live figures match this
 > submission; section 5 will be updated to the latest figures at submission.
@@ -221,10 +221,10 @@ measured in the hand-labelled validation.
 
 ## 5. What I found (preliminary, as of 2026-12-09)
 
-> **Every figure in this section is preliminary.** Only lung cancer,
-> Alzheimer's disease and type 2 diabetes have been checked against hand
-> labels, on small samples (section 6); heart failure and depression have
-> not. Do not cite these numbers yet.
+> **Every figure in this section is preliminary.** Lung cancer, Alzheimer's
+> disease, type 2 diabetes and depression have been checked against hand
+> labels, on small samples (section 6); only heart failure has not. Do not
+> cite these numbers yet.
 >
 > These figures are a snapshot from the December 9, 2026 refresh (identical
 > to the December 8 pull), and will be updated to the latest figures at
@@ -261,17 +261,18 @@ status) are not counted for the non-cancer conditions.
 | **Alzheimer's disease** (543 of 553) | Upper age limit | 72.0% | 68.1–75.6 | 391 |
 | | Psychiatric history ² | 69.4% | 65.4–73.2 | 377 |
 | | Kidney function ³ | 44.4% | 40.3–48.6 | 241 |
-| **Depression** (454 of 466) ¹ | Upper age limit | 88.3% | 85.0–91.0 | 401 |
+| **Depression** (454 of 466) | Psychiatric history ¹ | 97.6% | 95.7–98.6 | 443 |
+| | Upper age limit | 88.3% | 85.0–91.0 | 401 |
 | | Pregnancy or breastfeeding | 70.9% | 66.6–74.9 | 322 |
-| | Substance use | 59.0% | 54.4–63.5 | 268 |
 
 Caveats:
 
-1. **Psychiatric history is hidden for depression.** In depression trials,
-   psychiatric rules mix two things the classifier cannot yet tell apart:
-   rules that define who the trial is for, and rules that exclude people with
-   other conditions such as bipolar disorder or psychosis. It is left out of
-   the ranking above and of the app.
+1. **The depression psychiatric figure (97.6%) has been checked.** On 30
+   hand-labelled depression trials, counting only psychiatric conditions
+   other than the depression itself (such as bipolar disorder or psychosis),
+   precision was 0.96 (0.82–0.99) and recall 1.00 (0.87–1.00); see section
+   6. The classifier never counted the depression itself. Until that check,
+   this group was hidden for depression.
 2. **The Alzheimer's psychiatric figure (69.4%) has been checked.** On 30
    hand-labelled Alzheimer's trials, counting only psychiatric conditions
    separate from Alzheimer's disease (not symptoms of the dementia itself),
@@ -291,11 +292,12 @@ allow some exceptions (usually for skin cancer or cancers treated long ago).
 ## 6. Validation
 
 Lung cancer has been checked against two hand-labelled samples of 30 trials
-each, and Alzheimer's disease and type 2 diabetes against one blind sample of
-30 each. For lung cancer, the second sample (v2) is the main result: it was
-drawn after the classifier fixes and was not used to change the classifier.
-The first sample (v1) is kept below as the earlier result. The Alzheimer's
-and type 2 diabetes results follow.
+each, and Alzheimer's disease, type 2 diabetes and depression against one
+blind sample of 30 each. Only heart failure has not been checked. For lung
+cancer, the second sample (v2) is the main result: it was drawn after the
+classifier fixes and was not used to change the classifier. The first sample
+(v1) is kept below as the earlier result. The Alzheimer's, type 2 diabetes
+and depression results follow.
 
 ### Main result: second sample (v2), not used for tuning
 
@@ -628,11 +630,104 @@ changed for them):
 
 Rows with two categories count as two disagreements (20 in all).
 
+### Depression: one blind sample
+
+**Sample:** 30 depression trials (`data/validation/depression_tolabel.csv`),
+a simple random sample without stratification from the 454 trials with
+readable inclusion and exclusion sections. To reproduce it, from
+`pipeline/`:
+
+```bash
+python make_validation_sample.py --slug depression --n 30 --seed 2033 \
+  --name depression --split
+```
+
+**How it was labelled** (details in
+[`DEPRESSION_SAMPLE_NOTE.md`](data/validation/DEPRESSION_SAMPLE_NOTE.md)):
+
+- The classifier's answers (`data/validation/depression_pred.csv`) were
+  committed before labelling began (`71f74a7`), in a separate file.
+- Labels were drafted by Claude in a fresh incognito chat that saw only the
+  file to label and
+  [`LABEL_CHANGES.md`](data/validation/LABEL_CHANGES.md), never the
+  classifier's predictions. Its judgement calls are in
+  [`depression_draft_notes.csv`](data/validation/depression_draft_notes.csv).
+- Psychiatric history counts only psychiatric conditions other than the
+  depression itself; the diagnosis, its severity scores and treatment
+  history (such as ECT) are not exclusions.
+- The author reviewed the unsure judgement calls with that chat. Rules
+  decided in that review, before scoring, are in `LABEL_CHANGES.md` under
+  "Depression labelling rules" (substance use disorder alone is not
+  psychiatric, dementia is not psychiatric, rules for healthy control
+  subjects only do not exclude patients, any weight or BMI bound counts, an
+  unqualified "tumor" is not cancer); they set 4 cells that had been left
+  blank and changed no other label.
+- Labels were committed (`abb0053`) before scoring. No labels and no
+  classifier code changed after scoring. Results:
+  `data/validation/depression_results.json`.
+- Two trials in the sample study bipolar depression (they require bipolar I
+  or II disorder) rather than major depressive disorder. The search returns
+  them, and they are labelled on what is written.
+
+| Category | Positive trials | Precision | 95% range | Recall | 95% range |
+|---|---|---|---|---|---|
+| Upper age limit | 26 | 1.00 | 0.87–1.00 | 1.00 | 0.87–1.00 |
+| Kidney function | 8 | 1.00 | 0.61–1.00 | 0.75 | 0.41–0.93 |
+| Liver function | 8 | 1.00 | 0.61–1.00 | 0.75 | 0.41–0.93 |
+| HIV | 4 | 1.00 | 0.51–1.00 | 1.00 | 0.51–1.00 |
+| Hepatitis B or C | 2 | 1.00 | 0.34–1.00 | 1.00 | 0.34–1.00 |
+| Prior or concurrent cancer | 3 | 0.75 | 0.30–0.95 | 1.00 | 0.44–1.00 |
+| Body weight or BMI | 5 | 1.00 | 0.51–1.00 | 0.80 | 0.38–0.96 |
+| Psychiatric history | 26 | 0.96 | 0.82–0.99 | 1.00 | 0.87–1.00 |
+| Substance use | 23 | 1.00 | 0.85–1.00 | 0.91 | 0.73–0.98 |
+| Pregnancy or breastfeeding | 22 | 1.00 | 0.85–1.00 | 1.00 | 0.85–1.00 |
+| Language | 6 | 1.00 | 0.57–1.00 | 0.83 | 0.44–0.97 |
+
+Brain metastases and performance status are not shown for depression (they
+are oncology-only). No trial in the sample excluded either; the classifier
+flagged brain metastases in 1 trial (below).
+
+**What it shows:**
+
+- **The classifier mostly misses exclusions; it rarely invents them.** Of
+  390 labels, 11 disagree: 8 misses and 3 false flags. One false flag is
+  brain metastases, which is hidden for depression, so in the groups shown
+  it is 8 misses against 2 false flags.
+- **Psychiatric history scored precision 0.96 and recall 1.00.** The
+  classifier never counted the depression itself as a psychiatric
+  exclusion. Its one psychiatric false flag is a criterion for healthy
+  comparison subjects, labelled 0 under the control-only rule decided in
+  review. On this check, the group is shown for depression again.
+- **Kidney and liver named in a list of diseases are missed again** (4 of
+  the 8 misses, in 2 trials), as in the Alzheimer's and type 2 diabetes
+  samples.
+- **The other false flag in the groups shown is a pattern bug:**
+  "malignant" matches inside "neuroleptic malignant syndrome", a drug
+  reaction, so it was read as prior cancer. Like the "adrenal" bug, it is
+  not fixed, to keep this validation blind.
+
+**Disagreements** (kept as known limitations; the classifier was not
+changed for them):
+
+| Trial | Category | Error | Criteria sentence |
+|---|---|---|---|
+| NCT07458022 | Kidney, liver | Missed | "… have comorbid conditions such as liver, renal, cardiovascular, neurological, or endocrine, or respiratory problems …" |
+| NCT03430869 | Kidney, liver | Missed | "Any subject has clinically significant or unstable medical diseases including metabolic, renal, liver, lung or cardiovascular disorders …" |
+| NCT03487198 | Prior or concurrent cancer | False flag | "Subjects with a history of neuroleptic malignant syndrome (NMS) or 5-HT syndrome." ("malignant" matched; a drug reaction) |
+| NCT04509882 | Brain metastases | False flag | "… any history of seizures or other organic brain diseases." (no metastases named) |
+| NCT07523048 | Body weight or BMI | Missed | "Weight\> 440 lbs" |
+| NCT03430869 | Psychiatric history | False flag | "Comparison subjects evaluated for lifetime absence of psychiatric illness by MINI interview …" (applies only to healthy comparison subjects) |
+| NCT05686408 | Substance use | Missed | "… lifetime opioid or lifetime sedative-hypnotic use disorders, as confirmed by the MINI 7.0.2." |
+| NCT03430869 | Substance use | Missed | "Any subject has current alcohol or other substances abuse and/ or dependence within the recent one year …" |
+| NCT03715127 | Language | Missed | "Normal level of language comprehension and German or Swiss-German as first language" |
+
+Rows with two categories count as two disagreements (11 in all).
+
 ### Known limitations
 
 - Lung cancer is validated on 60 trials (two samples of 30), and Alzheimer's
-  disease and type 2 diabetes on 30 each (one sample each). Heart failure
-  and depression are not.
+  disease, type 2 diabetes and depression on 30 each (one sample each).
+  Only heart failure is not.
 - **Placeholder maximum ages count as upper age limits.** The classifier
   ignores a maximum age of 100 years or more, but counts "99 Years", which
   usually means no limit. 64 analysed trials have it: lung cancer 43, type 2
@@ -649,6 +744,19 @@ Rows with two categories count as two disagreements (20 in all).
 - **"renal" matches inside "adrenal":** "History of adrenal insufficiency"
   was flagged as a kidney exclusion. This is a known pattern bug, not fixed,
   to keep the validation blind.
+- **"malignant" matches inside "neuroleptic malignant syndrome":** this
+  drug reaction was flagged as prior cancer in a depression trial. Like the
+  "adrenal" bug, it is a known pattern bug, not fixed, to keep the
+  validation blind.
+- **Criteria about healthy control subjects can be read as excluding
+  patients.** In a depression imaging study that also enrols healthy
+  comparison subjects, "Comparison subjects evaluated for lifetime absence
+  of psychiatric illness" was flagged as a psychiatric exclusion, though it
+  applies only to the comparison subjects.
+- **Depression misses:** "lifetime opioid or lifetime sedative-hypnotic use
+  disorders" and "substances abuse" (substance use; lung cancer v2 missed
+  "substances abuse" too), "German or Swiss-German as first language"
+  (language) and an upper weight limit written as "Weight\> 440 lbs".
 - **3 type 2 diabetes false flags come from labelling rules 4 and 7,**
   decided after the classifier was built: a trial that requires kidney
   disease or proteinuria at inclusion enrols that group, and a contraception
@@ -668,7 +776,10 @@ Rows with two categories count as two disagreements (20 in all).
   obesity" is not read as a weight limit.
 - **Organs named in a list of diseases are missed** for kidney and liver
   ("…hepatic, renal, hematological… disorder", "Hepatic or renal
-  abnormalities"): 3 Alzheimer's trials, 6 cells.
+  abnormalities"): 3 Alzheimer's trials, 6 cells. The depression sample
+  missed them again ("comorbid conditions such as liver, renal …",
+  "medical diseases including metabolic, renal, liver …"): 2 trials, 4
+  cells.
 - **Brain-metastases false flags on broad "other brain disease" rules:** 5
   of 30 Alzheimer's trials ("Brain disease (other than AD) that may cause
   dementia", lists that include "brain tumor"). The group is hidden for
@@ -720,7 +831,8 @@ Rows with two categories count as two disagreements (20 in all).
   (NCT07691515, NCT07962617). The Alzheimer's search has the same problem:
   its sample included a COVID-19 vaccine trial (NCT04840992). So does the
   type 2 diabetes search: its sample included type 1 diabetes, heart failure
-  and kidney disease trials. Tightening the
+  and kidney disease trials. The depression sample included two bipolar
+  depression trials rather than major depressive disorder trials. Tightening the
   searches is planned after judging, since it would change the figures and
   the validation checks.
 - **Body weight is falsely flagged when a kidney formula mentions body
@@ -737,8 +849,8 @@ Rows with two categories count as two disagreements (20 in all).
   spots with a classifier built with Claude. For v1, the author reviewed the
   12 judgement-call notes, spot-checked 8 other trials and checked the
   psychiatric column; for v2, the author checked the 27 judgement-call notes
-  with AI assistance. The Alzheimer's and type 2 diabetes labels were also
-  drafted by Claude, each in a separate chat that never saw the classifier's
+  with AI assistance. The Alzheimer's, type 2 diabetes and depression labels
+  were also drafted by Claude, each in a separate chat that never saw the classifier's
   predictions, and the author reviewed the unsure judgement calls with that
   chat. 4 Alzheimer's misses rest on rules added in that review (morbid
   obesity, a caregiver's language).

@@ -105,9 +105,26 @@ export const CONDITIONS: Condition[] = [
   {
     slug: 'depression',
     name: 'Depression',
-    hidden: [...ONCOLOGY_ONLY, 'psychiatric'],
+    hidden: ONCOLOGY_ONLY,
     note:
-      'Psychiatric history is not shown for depression. In these trials, psychiatric rules mix two things the classifier cannot yet tell apart: rules that define who the trial is for, and rules that exclude people with other conditions such as bipolar disorder or psychosis.',
+      'Psychiatric history ({pct:psychiatric}) was checked on 30 hand-labelled trials, counting only psychiatric conditions other than the depression itself: precision 0.96 (0.82–0.99), recall 1.00 (0.87–1.00).',
+    validation: {
+      headline: 'checked against 30 hand-labelled depression trials',
+      detail:
+        'On 30 randomly chosen trials, it mostly missed exclusions rather than inventing them (8 misses and 2 false flags in the groups shown), so these figures are more likely too low than too high. See “How accurate is this?” below the table.',
+      accuracy: {
+        file: '/data/validation/depression.json',
+        intro:
+          "The classifier was checked against 30 randomly chosen depression trials. Labels were drafted by Claude in a separate chat that never saw the classifier's predictions, and the author reviewed the unsure judgement calls with that chat.",
+        notes: [
+          '30 trials is a small sample, so every range is wide. Hepatitis B or C (2 trials) and prior cancer (3 trials) are barely measured.',
+          'The classifier never counted the depression itself as a psychiatric exclusion. Its one psychiatric false flag was a rule for healthy comparison subjects, which does not exclude patients.',
+          'Known weaknesses: kidney and liver named only in a list of diseases are often missed (recall 0.75), as are substance rules worded as “opioid … use disorders” or “substances abuse” and a language rule worded as “as first language”. “Neuroleptic malignant syndrome”, a drug reaction, was counted as prior cancer.',
+          'Two trials in the sample study bipolar depression rather than major depressive disorder; the ClinicalTrials.gov search returns them, and they are counted in the figures above.',
+        ],
+        more: `${REPO}#6-validation`,
+      },
+    },
   },
 ]
 
