@@ -171,3 +171,41 @@ All other rules confirmed the draft labels without changing a cell.
 - NCT04840992 is a COVID-19 vaccine trial, not an Alzheimer's trial.
 - NCT03503331, NCT02434666, NCT02406027 and NCT04314934 refer to another study's
   criteria that are not in the text; they are labelled only on what is written.
+
+## Type 2 diabetes labelling rules (decided during review, before scoring)
+
+Settled 2026-12-09 while reviewing unsure cases on `type-2-diabetes_tolabel.csv`.
+Labels were drafted by Claude and reviewed by the author. Every decision used only
+the rules and the criteria text; no classifier output was seen or considered.
+
+### Rules added
+1. **Upper age:** a max_age of 99 or above = 0. It bars nobody; it is a placeholder for no limit.
+2. **Kidney:** a named kidney treatment (dialysis, kidney transplant) = 1.
+3. **Liver:** a named non-viral liver disease (cirrhosis, liver failure) = 1. Viral hepatitis stays in the hepatitis column only.
+4. **Condition required at inclusion:** a trial that requires the condition (e.g. CKD or proteinuria) = 0 for that column. It enrols that group rather than excluding it.
+5. **Substance:** smoking, tobacco and caffeine restrictions = 0. The column means alcohol or drug misuse.
+6. **Prior cancer:** "active malignancy" or "active/untreated cancer" = 1. The column covers prior or concurrent cancer.
+7. **Pregnancy:** a contraception requirement that doesn't exclude pregnancy = 0.
+8. **Psychiatric:** "disordered eating behaviour" = 1, because eating disorders are psychiatric conditions and conditional exclusions count. Drug exclusions such as antidepressants = 0.
+9. **Liver (biliary):** bile-duct disease (e.g. "biliary duct obstruction") is not liver disease = 0, because the group must be named. This confirmed the draft label for NCT04632862 and changed no cell.
+
+### Cells set by these rules (13)
+
+| NCT ID | Column | Label | Rule |
+|---|---|---|---|
+| NCT02681094 | human_age_upper | 0 | 1 |
+| NCT02735837 | human_kidney | 1 | 2 |
+| NCT06051565 | human_liver | 1 | 3 |
+| NCT06051565 | human_kidney | 0 | 4 |
+| NCT04531163 | human_kidney | 0 | 4 |
+| NCT02735837 | human_substance | 0 | 5 |
+| NCT03449251 | human_substance | 0 | 5 |
+| NCT02274740 | human_substance | 0 | 5 |
+| NCT04531163 | human_substance | 0 | 5 |
+| NCT03449251 | human_prior_cancer | 1 | 6 |
+| NCT04450407 | human_prior_cancer | 1 | 6 |
+| NCT02681094 | human_pregnancy | 0 | 7 |
+| NCT05368402 | human_psychiatric | 1 | 8 |
+
+These cells were blank in the first draft and were filled by the rules. No cell
+that already had a label changed.
