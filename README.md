@@ -64,7 +64,8 @@ them all.
 
 1. **Fetcher** (`pipeline/leftout/fetch.py`): pulls trial records from the
    public ClinicalTrials.gov API v2. Scope: interventional drug or biologic
-   trials, phase 2 or 3, start date 2015 or later.
+   trials, phase 2 or 3 (including phase 1/2 and 2/3), start date 2015 or
+   later.
 2. **Criteria parser** (`pipeline/leftout/criteria.py`): splits each trial's
    eligibility text into inclusion and exclusion items.
 3. **Exclusion classifier** (`pipeline/leftout/classify.py`): rule-based
@@ -189,9 +190,9 @@ measured in the hand-labelled validation.
 > this section; `data/REFRESH_LOG.md` records every refresh.
 
 Scope for all five conditions: interventional drug or biologic trials, phase
-2 or 3, with readable eligibility sections and a start date of January 2015
-or later, as recorded when the data was last refreshed from
-ClinicalTrials.gov on December 9, 2026. 61 of the 6,400 analysed trials
+2 or 3 (including phase 1/2 and 2/3), with readable eligibility sections and
+a start date of January 2015 or later, as recorded when the data was last
+refreshed from ClinicalTrials.gov on December 9, 2026. 61 of the 6,400 analysed trials
 (about 1%) have start dates after December 9, 2026, so those dates are
 planned. Trials of every status are counted, including 273 withdrawn trials
 (4.3%) that never enrolled anyone, as well as terminated, suspended and
@@ -584,6 +585,13 @@ never committed and should not be cited. Earlier committed figures for lung
 cancer kidney (67.4%) and liver (67.2%) were superseded on December 8, 2026,
 when generic "adequate organ function" stopped counting. Cite only the
 current `data/summary/` files.
+
+## Data and disclaimer
+
+- **Data source:** trial records from ClinicalTrials.gov, run by the U.S. National Library of Medicine (NLM), used under its [terms and conditions](https://clinicaltrials.gov/about-site/terms-conditions). The date the data was pulled is shown in the app and in section 5.
+- **Not affiliated:** LeftOut is an independent project. It is not affiliated with or endorsed by NLM, NIH, FDA, ClinicalTrials.gov or any trial sponsor. Listing a study on ClinicalTrials.gov does not mean the U.S. government has evaluated it.
+- **Not medical advice:** LeftOut reports how often trial rules exclude groups of people. It cannot tell anyone whether they qualify for a trial. Only the trial team can decide that; talk to your doctor about trial options.
+- **Preliminary figures:** the classifier makes mistakes (section 6). Check the original trial record before relying on any single result.
 
 ## Sources
 

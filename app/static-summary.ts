@@ -6,7 +6,7 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import type { Plugin } from 'vite'
-import { CONDITIONS, REPO, noteText, rankGroups } from './src/conditions.ts'
+import { CONDITIONS, DISCLAIMER, REPO, noteText, rankGroups } from './src/conditions.ts'
 
 type Summary = {
   n_trials: number
@@ -70,6 +70,7 @@ export function renderSummary(dataDir: string, readmePath: string): string {
         </ul>
         <p class="note">Scope: ${esc(scope)}. Source: ClinicalTrials.gov, refreshed <span class="nowrap">${esc(dates)}</span>.</p>
         <p class="note">Code and method: <a href="${REPO}">GitHub repository</a> · <a href="${sectionLink(readme, 5)}">README section 5 (what I found)</a> · <a href="${sectionLink(readme, 6)}">README section 6 (validation)</a>. Turn on JavaScript for the interactive version.</p>
+        <footer class="note">${esc(DISCLAIMER)}</footer>
       </main>`
 }
 

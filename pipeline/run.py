@@ -19,7 +19,8 @@ from leftout.fetch import fetch_studies, load, save
 from leftout.summarize import summarize, trial_meta
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-SCOPE = ("Interventional drug or biologic trials, phase 2 or 3, with a start date of January 2015 "
+SCOPE = ("Interventional drug or biologic trials, phase 2 or 3 (including phase 1/2 and 2/3), "
+         "with a start date of January 2015 "
          "or later as recorded when the data was pulled, any trial status (withdrawn trials included)")
 
 

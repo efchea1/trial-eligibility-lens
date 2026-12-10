@@ -5,6 +5,10 @@
 
 export const REPO = 'https://github.com/efchea1/trial-eligibility-lens'
 
+/** Footer line shown in the app and in the no-JavaScript summary. */
+export const DISCLAIMER =
+  'Independent project, not affiliated with NIH or ClinicalTrials.gov. Not medical advice.'
+
 export type AccuracyInfo = {
   /** Path of the scored validation results, as written by score_validation.py. */
   file: string

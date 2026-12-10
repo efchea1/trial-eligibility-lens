@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Accuracy } from './Accuracy'
-import { CONDITIONS, noteText, rankGroups, type Condition } from './conditions'
+import { CONDITIONS, DISCLAIMER, noteText, rankGroups, type Condition } from './conditions'
 import { ResultsTable, type Category, type Row } from './ResultsTable'
 
 type Summary = {
@@ -126,6 +126,8 @@ function App() {
           </>
         )}
       </section>
+
+      <footer className="note">{DISCLAIMER}</footer>
     </main>
   )
 }

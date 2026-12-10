@@ -1566,5 +1566,5 @@
  "condition": "Alzheimer disease",
  "refreshed": "2026-12-09",
  "n_fetched": 553,
- "scope": "Interventional drug or biologic trials, phase 2 or 3, with a start date of January 2015 or later as recorded when the data was pulled, any trial status (withdrawn trials included)"
+ "scope": "Interventional drug or biologic trials, phase 2 or 3 (including phase 1/2 and 2/3), with a start date of January 2015 or later as recorded when the data was pulled, any trial status (withdrawn trials included)"
 }

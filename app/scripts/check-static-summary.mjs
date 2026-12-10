@@ -40,6 +40,8 @@ need('Preliminary', 'caveat')
 need('60 hand-labelled lung cancer', 'lung cancer validation note')
 need('30 hand-labelled Alzheimer', "Alzheimer's validation note")
 need('Do not cite', 'caveat')
+need('Independent project, not affiliated with NIH or ClinicalTrials.gov. Not medical advice.', 'disclaimer footer')
+need('phase 2 or 3 (including phase 1/2 and 2/3)', 'phase scope wording')
 need('https://github.com/efchea1/trial-eligibility-lens', 'repo link')
 need('#6-validation', 'README section 6 link')
 for (const tag of ['name="description"', 'property="og:title"', 'property="og:description"',
