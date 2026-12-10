@@ -271,3 +271,83 @@ psychotic disorder, not from dementia.
   and other neurodevelopmental disorders count as psychiatric, and whether "MDD with
   psychotic features" counts as psychosis. Every trial that names these also
   excludes another named psychiatric disorder.
+
+## Heart failure labelling rules (decided during review, before scoring)
+
+Settled 2026-12-10 while reviewing judgement calls on `heart-failure_tolabel.csv`.
+Labels were drafted by Claude and reviewed by the author. Every decision used only
+the rules and the criteria text; no classifier output was seen or considered.
+
+**All rules below apply from the heart failure sample onwards.** Earlier samples
+were labelled before these rules and were not re-checked against them, so their
+committed scores stand.
+
+### Rules added
+1. **Weight (physical-fit limits):** a body-size limit with no weight number, such
+   as fitting in a scanner, = 0. A stated numeric weight or BMI limit counts
+   (depression rule 5). A scanner bore size is not a weight limit.
+2. **Psychiatric ("mental condition"):** "mental condition" or mental incapacity
+   with no psychiatric illness named = 0. It covers cognitive impairment as much as
+   psychiatric illness.
+3. **Pregnancy (WOCBP):** excluding all women of childbearing potential = 1,
+   because it excludes every pregnant woman. A contraception requirement alone
+   stays 0 (T2D rule 7).
+4. **Kidney (condition required at inclusion):** when a trial requires a kidney
+   condition (e.g. haemodialysis or CKD) but also excludes dialysis, kidney
+   transplant or a lower eGFR, kidney = 1. T2D rule 4 (= 0) still applies when
+   there is no such exclusion. The T2D cells set by T2D rule 4 (NCT06051565 and
+   NCT04531163, human_kidney) were not re-checked against this rule.
+5. **Psychiatric (catch-all):** a catch-all that names psychiatric as a category
+   ("medical, psychiatric or laboratory abnormality", "unstable psychiatric
+   disease") = 1; conditional exclusions count. Unlike rule 2, "psychiatric" names
+   the group.
+6. **Condition being studied (heart failure trials):** heart failure itself, its
+   type, severity, ejection fraction or NYHA class is not one of the groups.
+   Applied throughout the first draft; it set no cell.
+
+### Cells changed from the first draft (2)
+
+| NCT ID | Column | Change | Rule |
+|---|---|---|---|
+| NCT02966028 | human_kidney | 0 → 1 | 4 (excludes a scheduled kidney transplant) |
+| NCT06217302 | human_kidney | 0 → 1 | 4 (excludes dialysis, kidney transplant and eGFR <20) |
+
+The other seven trials labelled kidney = 0 have no dialysis, transplant or eGFR
+exclusion and stay 0.
+
+### Cells set by these rules (2)
+
+| NCT ID | Column | Label | Rule |
+|---|---|---|---|
+| NCT03159988 | human_weight | 0 | 1 |
+| NCT02502747 | human_psychiatric | 0 | 2 |
+
+These cells were blank in the first draft and were filled by the rules.
+
+### Cells confirmed without change (3)
+
+| NCT ID | Column | Label | Rule |
+|---|---|---|---|
+| NCT03102827 | human_pregnancy | 1 | 3 |
+| NCT04551222 | human_psychiatric | 1 | 5 |
+| NCT03629340 | human_psychiatric | 1 | 5 |
+
+### Sample composition
+All 30 trials are kept in the sample, including those below.
+- Not heart failure trials: NCT02966028 (haemodialysis patients with coronary
+  artery calcification), NCT04142658 (mechanical aortic valve anticoagulation),
+  NCT06217302 (type 1 diabetes with CKD).
+- Borderline: NCT02454751 (dyspnoea, no diagnosis named), NCT03841084 (V-A ECMO,
+  cardiogenic shock or cardiac arrest), NCT02502747 (post-MI LV dysfunction),
+  NCT05084235 (at risk of HF, no HF required).
+
+### Open items
+- Criteria incomplete, labelled only on what is written: NCT03043651 (extension
+  of TDE-HF-301), NCT02900378 (key criteria only), NCT03448406 ("further
+  exclusion criteria applies"), NCT03629340 (items missing from the text).
+- NCT06979362 and NCT06979375 have near-identical criteria, so they are not
+  independent (see Known limitations).
+- Labelled under existing rules, not separately decided: NCT03629340
+  human_weight = 0 (BMI ≥30 is one optional feature of five); NCT06029712
+  human_pregnancy = 1 (same "or" reading as NCT03487198); NCT07188805
+  human_age_upper = 1 (stated maximum age of a paediatric trial).

@@ -1,0 +1,752 @@
+nct_id,url,max_age,criteria,human_age_upper,human_kidney,human_liver,human_hiv,human_hepatitis,human_prior_cancer,human_brain_mets,human_performance,human_weight,human_psychiatric,human_substance,human_pregnancy,human_language
+NCT04551222,https://clinicaltrials.gov/study/NCT04551222,,"Inclusion Criteria:
+
+* Have documented heart failure as a treated inpatient or outpatient diagnosis in the medical record.
+* Left ventricular ejection 40% within the past 12 months either by echocardiogram, cardiac MRI, cardiac CT, nuclear imaging or cardiac catheterization.
+
+NYHA class II-III
+
+* On stable GDMT for at least 2 weeks (including at least an EBM dose of betablocker and RAAS inhibition) consistent with the EPHESUS trial criteria \[16\] or having a documented allergy or adverse reaction to betablocker and/or RAAS inhibition.
+* Age 18 years or older.
+
+Exclusion Criteria:
+
+* Acute coronary syndrome or cardiac revascularization within the past 3 months.
+* End stage renal disease with renal replacement therapy or creatinine clearance less than 30 ml/min \[17\].
+* Cardiac resynchronization therapy within the past 3 months.
+* Constrictive pericarditis or restrictive cardiomyopathy on cardiac imaging study (echocardiogram cardiac MRI, cardiac CT) within the last 12 months.
+* Ablation for cardiac arrhythmias within the past month.
+* Peripartum cardiomyopathy diagnosed within past 6 months. If LVEF is still 40% after 6 months of diagnosis, they can be enrolled into the study.
+* Uncorrected cyanotic congenital heart disease.
+* Severe right sided valvular disease and/or greater than moderate degree of stenotic or regurgitant left valvular disease.
+* Terminal illness with expected survival of less than 12 months.
+* Women who are pregnant, breast feeding, or plan to become pregnant during the study. All women in childbearing age will undergo baseline and quarterly urine pregnancy tests to ensure absence of pregnancy since the cardiometabolic assessments will be different during pregnancy.
+* Oral therapy with probenecid for any indication during the preceding 3 months.
+* Hypersensitivity to probenecid based on prior exposure.
+* Inability to provide informed consent or study procedures due to dementia, unstable psychiatric disease, or other cause (e.g. inability to do perform exercise testing).
+* Acute gout attack within the previous 3 months.
+* History of uric acid kidney stones within the last year. Patient will be removed from the study if they develop urate kidney stones.
+* History of blood diseases in the past year: Aplastic anemia, Hemolytic anemia, Leukopenia, Neutropenia, Pancytopenia, Thrombocytopenia or leukemia.
+* Creatinine clearance (eGFR) \<30 ml/min.",0,1,0,0,0,1,0,0,0,1,0,1,0
+NCT03043651,https://clinicaltrials.gov/study/NCT03043651,85 Years,"Inclusion Criteria:
+
+1\. The subject participated in Study TDE-HF-301, remained on study drug, was compliant with study procedures and assessments during Study TDE-HF-301, and completed through Week 24 of that study.
+
+Exclusion Criteria:
+
+1. The subject was pregnant or lactating.
+2. The subject was prematurely discontinued from Study TDE-HF-301 for any reason.
+3. The subject developed a concurrent illness or condition during Study TDE-HF-301, which, in the opinion of the Investigator, represented a risk to the subject's overall health if they enrolled in this study.",1,0,0,0,0,0,0,0,0,0,0,1,0
+NCT02317458,https://clinicaltrials.gov/study/NCT02317458,80 Years,"Inclusion Criteria:
+
+1. Age ≥ 18 and \< 80 years.
+2. Systolic dysfunction with LVEF ≤ 35% as assessed by echocardiography.
+3. Ischemic heart failure ineligible for further revascularization. Ischemic heart failure is defined as history of myocardial infarction or evidence of clinically significant coronary disease associated with LV systolic dysfunction leading to HF. The patient must not be a candidate for revascularization in the judgment of the investigator, based on the absence of unstable coronary-related symptoms and either non-invasive testing or coronary angiography within 24 months prior to screening.
+4. Total MLHFQ score \> 30.
+5. Ability to perform a Six-Minute Walk Test \> 100 m and ≤ 375 m.
+6. History of hospitalization for HF within 12 months prior to screening or treatment in an out-patient clinic with intravenous therapy (including vasodilators, positive inotropic agents, vasopressors or diuretics) for worsening HF within 12 months prior to screening. Be or must have been diagnosed within the previous 12 months in NYHA class III or IV or INTERMACS class 4, 5, 6 or 7, and at the time of inclusion, must be at least in NYHA class II or greater. If in NYHA class II, 2 or more HF worsening events or NT-ProBNP \> 1000 pg/mL requiring hospitalization or outpatient IV therapy during the prior 12 months are required.
+7. Use of ACE inhibitor and/or ARB or sacubitril/valsartan (Entresto™); and beta blocker, for at least 3 months prior to screening visit, unless intolerant or contraindicated.
+8. Stable dosing of ACE inhibitor or ARB or sacubitril/valsartan (Entresto™) and beta blocker, aldosterone blocker, and diuretics for at least one month prior to screening visit, defined as ≤50% change in total dose of each agent.
+9. Willing and able to give written informed consent.
+
+Exclusion Criteria:
+
+1. Women who are pregnant, confirmed by a positive urine or serum hCG laboratory test at screening.
+2. Women of child-bearing potential without a negative serum or urine pregnancy test at screening or who are not practicing a reliable form of birth control. Women who are postmenopausal (12 months of spontaneous amenorrhea or 6 months of spontaneous amenorrhea with serum FSH level \> 40 mIU/mL or 6 weeks post-surgical bilateral oophorectomy) or surgically sterile are not considered to be of child-bearing potential. Reliable contraception includes surgical sterilization, hormonal contraception, or double-barrier methods.
+3. Men refusing to exercise a reliable form of contraception unless partner is unable to conceive.
+4. Acute coronary syndrome leading to myocardial infarction or unstable angina within 90 days of screening.
+5. Percutaneous coronary intervention (PCI) within 90 days prior to screening, or CABG surgery within 180 days prior to screening.
+6. Patient on a cardiac transplant list or previously received any solid organ transplant.
+7. Previously underwent cardiac surgery with remodeling procedure, left ventricular assist device placement or cardiomyoplasty. This exclusion does not apply to patients who underwent ventricularplasty without placements device \>1 year ago.
+8. Patient has undergone cardiac resynchronization therapy (CRT) within 6 months (180 days) prior to screening.
+9. Severe uncontrolled HF requiring need for intravenous diuretics or inotropic support within 1 month prior to screening.
+10. Inability to perform a Six-Minute Walk Test due to physical limitations other than HF including:
+
+    1. Severe peripheral vascular disease
+    2. Severe pulmonary disease or chronic obstructive pulmonary disease (COPD) with FEV1 \<30% predicted
+    3. Orthopedic limitations, severe muscular diseases, any other joint or muscular disease or neurological disorder (such as an old stroke or neuropathy) limiting the ability to walk for 6 minutes.
+11. Dependence on chronic oral steroid therapy.
+12. Stroke or transient ischemic attack leading to limitations in lower extremities or occurring within 180 days prior to screening.
+13. Active myocarditis, constrictive pericarditis, restrictive, hypertrophic or congenital cardiomyopathy.
+14. BMI \< 19 or \> 40 kg/m2.
+15. Left ventricular thrombus.
+16. Left ventricular wall thickness \< 8mm visualized in more than 50% of LV, and defined as a ""LV no-go zone
+17. LV aneurysm or candidate for surgical aneurysmectomy.
+18. Sustained VT or VF which led to AICD therapy (shock) within 3 months prior to screening.
+19. Primary valvular disease of ≥ moderate degree, including mitral or aortic stenosis (with aortic valve area \< 1.5 cm2) or regurgitation. Secondary mitral and tricuspid regurgitation due to LV dilatation will not be excluded
+20. Prosthetic valve in aortic or mitral position, or prior MitraClip placement.
+21. Chronic infection or active malignancy.
+22. Compromised renal function as reflected by a serum creatinine level \>2,0 mg/dL (\>0.177 mmol/l) or is currently on dialysis.
+23. Hematocrit \< 28%.
+24. Atherosclerosis and/or tortuosity of the aorta, iliac or femoral arteries of a degree that could impede or preclude the safe retrograde passage of the delivery catheter, including untreated aneurysm of the aorta.
+25. Chronic immunosuppressive therapy due to inflammatory or systemic disease.
+26. Patient tested positive for HIV 1 or 2, Hepatitis B or C, HTLV 1 or syphilis (as detailed in Section 19.1).
+27. Exposure to any previous experimental cell or angiogenic therapy and/or myocardial laser therapy and/or therapy with another investigational drug within 60 days prior to screening or enrollment in any concurrent study that may confound the results of this study.
+28. Known drug or alcohol dependence or any other factors which will interfere with the study conduct or interpretation of the results or in the opinion of the investigator are not suitable to participate.
+29. Any illness other than CHF which might reduce life expectancy to less than 2 years from screening.
+30. Known and relevant allergies and/or hyper-sensitivities to Dextran or other plasma volume expanders (including Gentran, Hyskon and Macrodex), to Bovine Serum Albumin (BSA) or to any albumin from animal origin.
+31. Known severe allergy to the cardiac radiological contrast mixture.
+32. Required dosage of cardiopoietic cells not reached",1,1,0,1,1,1,0,0,1,0,1,1,0
+NCT02544815,https://clinicaltrials.gov/study/NCT02544815,,"Inclusion Criteria:
+
+* Able to provide informed written consent.
+* Male or female aged ≥18 years old.
+* Admitted for acute heart failure defined by the presence of dypnea at rest or with minimal exertion , pulmonary congestion on chest radiograph ; and increased natriutic peptide concentrations ( BNP \>=350 pg/ml) or NTproBNP \>=1400 pg/ml ) .
+* Able to be randomized within 12 hours from presentation to the hospital.
+
+Exclusion Criteria:
+
+* Pregnant or breast feeding women.
+* Known severe or terminal renal failure.
+* Severe hepatic impairment.
+* Major surgery within 30 days.
+* Hematocrit \< 25%.
+* Alteration of consciousness GCS \< 15
+* Critically ill patients needing immediate mechanical hemodynamic of ventilatory support.
+* Confirmed or suspected diagnosis of ACS within 45 days before inclusion.
+* Severe arrhythmias including significant sinoatrial or atrioventricular blocks or WPW syndrome.
+* Implantable cardiac devices including pacemakers and defibrillators.
+* Hypertrophic obstructive, restrictive, or constrictive cardiomyopathy.
+* Noncardiac pulmonary edema, including suspected sepsis.
+* Severe pulmonary disease
+* Significant stenotic valvular disease .
+* Hyperkalemia \> 5.5 mmol /L .
+* Administration of an investigational drug or implantation of an investigational device or participation in another trial within 30 days before screening.
+* Previous treatment with digoxin before inclusion or contra-indications to digoxin.
+* Inability to follow instructions or comply with follow-up procedures.",0,1,1,0,0,0,0,0,0,0,0,1,0
+NCT02966028,https://clinicaltrials.gov/study/NCT02966028,80 Years,"Inclusion Criteria:
+
+* Female or male patients, 18 to 80 years (inclusive) of age at randomisation
+* CAC score of 100 to 3500 AU (Agatston Units) inclusive within a 3-week period prior to randomisation as measured by a multi-detector CT scanner
+* Patients who are EITHER ≥ 55 years OR have a history of diabetes mellitus at randomisation
+* Patients on HD for ≥ 6 months prior to randomisation
+* Willing and able to understand and sign the informed consent
+
+Exclusion Criteria:
+
+* Scheduled date for kidney transplant from a known living donor
+* Weight above 300 lbs (136 kg)
+* Hospitalisation in the previous 3 months prior to randomisation for unstable angina, MI, stroke, transient ischaemic attack, amputation or peripheral or coronary bypass surgery
+* History of unstable heart failure in the previous 3 months, defined as an unplanned presentation to a hospital or dialysis treatment facility with signs/symptoms of acute pulmonary edema and requiring ultrafiltration therapy
+* History of cancer that has been in remission for \< 5 years prior to randomisation. A history of basal cell carcinoma or Stage 1 squamous cell carcinoma of the skin is allowed
+* Pregnant or trying to become pregnant, currently breast-feeding, or of child-bearing potential (including peri-menopausal women who have had a menstrual period within one year) and not willing to practice birth control using a double barrier method (criteria apply to women only) at least 30 days post last dose of study medication
+* Hypocalcaemia defined as a serum calcium below 8.0 mg/dL (or 2.0 mmol/L) for the serum calcium most proximal to screening per patient's medical records
+* Extreme elevation in serum phosphorous, defined as a serum phosphorous above 10 mg/dL (or 3.23 mmol/L) within the last 2 months proximal to screening per patient's medical records
+* Uncontrolled hypertension defined as any 2 or more consecutive post-dialysis diastolic blood pressure (DBP) \> 100 mmHg within the last 2 months proximal to screening expected survival \< 2 years in the Investigator's medical opinion
+* Known active drug or alcohol abuse within 1 year of randomisation
+* Use of other investigational drugs within 30 days of randomisation
+* Non-compliance with dialysis treatment which, in the opinion of the Investigator, evidenced by either repeated missed dialysis treatments or significant non-compliance with the patient's medication regimen
+* Inability to comply with all required study procedures and schedule, inability to speak and read in the protocol-derived language of that patient's clinical site, or unwillingness or inability to give written informed consent",1,1,0,0,0,1,0,0,1,0,1,1,1
+NCT02454751,https://clinicaltrials.gov/study/NCT02454751,,"Inclusion Criteria:
+
+* Patients must be experiencing activity-induced incident dyspnea without reversible causes. They would have controlled background dyspnea without opioids.
+* Patients must be physically able to safely ambulate in order to complete the 6MWT (may have mobility devices and may use supplement oxygen prescribed pre-study).
+
+Exclusion Criteria:
+
+* Patients who are unable to perform the 6MWT for any reason or have contraindications to performing the 6MWT
+* Patients that have anatomical pathologies that would make intranasal administration impossible
+* Patients with known allergies/sensitivities to fentanyl/sufentanil",0,0,0,0,0,0,0,0,0,0,0,0,0
+NCT03629340,https://clinicaltrials.gov/study/NCT03629340,,"Inclusion Criteria:
+
+2\. PH-HFpEF Confirmed diagnosis by RHC within the past 6 months:
+
+Mean Pulmonary Arterial Pressure (mPAP) ≥ 25 mm Hg AND Pulmonary artery wedge pressure (PAWP) ≥ 15 mm Hg AND Transpulmonary Gradient (TPG) ≥ 12 mm Hg
+
+OR Exercise measurements
+
+Mean Pulmonary Arterial Pressure (mPAP) ≥ 30 mm Hg AND Pulmonary artery wedge pressure (PAWP) ≥ 20 mm Hg AND PA calculation (change in mPAP/change in cardiac output) = ≥3 mmHg/L/min
+
+3\. Three or more features of metabolic syndrome defined as:
+
+Body Mass Index (BMI) ≥ 30 kg/m² Systolic blood pressure (BP) ≥ 130 mm Hg and/or diastolic BP ≥ 85 mm Hg Elevated waist circumference \> 102 cm in men and \> 88 cm in women Fasting triglyceride (TG) level over 150 mg/dl High-density lipoprotein \<40 mg/dL in men or \< 50 mg/dL in women
+
+Exclusion Criteria:
+
+1. Age less than 18 years;
+2. Uncontrolled systemic hypertension based on repeated measurement of sitting systolic blood pressure \>170 mm Hg or sitting diastolic blood pressure \>95 mm Hg at Screening;
+3. Systemic sitting blood pressure \< 110 mmHg systolic or \< 60 mm Hg diastolic at Screening;
+4. Hemoglobin A1C \> 10;
+5. Currently taking metformin or history of intolerance to metformin or contraindication to taking metformin;
+6. Known type 1 diabetes
+7. Positive urine pregnancy test or breastfeeding
+8. Ejection Fraction \< 50%
+9. Dementia;
+
+11\. End-stage malignancy; 12. Major cardiovascular event or procedure within 6 weeks prior to enrollment; 13. Severe valvular disease; 14. Other severe acute or chronic medical, psychiatric or laboratory abnormality that may increase the risk associated with study participation or investigational product administration or may interfere with the interpretation of study results and, in the judgment of the investigator, would make the subject inappropriate for entry into this study or would prevent completion of the study; 15. Current Smoker; 16. Hemoglobin \<9 g/dL; 17. Estimated glomerular filtration rate (eGFR) \<30 mL/min/1.73 m2; 18. Receipt of an investigational product or device, or participation in a drug research study within a period of 15 days 19. \<3 months of stable dose of PDE5i",0,1,0,0,0,1,0,0,0,1,0,1,0
+NCT05084235,https://clinicaltrials.gov/study/NCT05084235,84 Years,"Inclusion Criteria:
+
+* Body mass index \>28kg/m2
+* Age 60-84 years
+* Established risk factor for developing heart failure, defined as at least one of the following:
+* hypertension
+* ischemic heart disease
+* stroke/transient cerebral ischemia
+* chronic kidney disease (eGFR 30-45ml/min/1.73m2)
+
+Exclusion Criteria:
+
+* Diabetes mellitus type 1 or 2 (no medical history, no antidiabetic treatment)
+* Heart failure with reduced ejection fraction (LVEF \<40%)
+* Inability to perform exercise test
+* Dementia
+* Severe non-compliance
+* Substance abuse
+* Severe chronic obstructive pulmonary disease (FEV1\<50% expected value)
+* Permanent atrial fibrillation
+* GFR \<30 ml/min/1,73m2
+* Severe peripheral artery disease
+* Cancer treatment within one year beside prostate cancer and basal cell carcinoma
+* Severe aortic or mitral valve disease
+* Pregnancy or breastfeeding
+* Acute hospital admission within 30 days
+* Participation in other pharmacological study",1,1,0,0,0,1,0,0,1,0,1,1,0
+NCT03159988,https://clinicaltrials.gov/study/NCT03159988,75 Years,"Inclusion Criteria:
+
+* Diagnosed with chronic HF ≥ 90 days prior to enrollment
+* Be clinically stable and on stable medications
+* Stable NYHA Class II-III HF or symptoms during mild or moderate exercise but not at rest (i.e. shortness of breath)
+* Fluent in English or formal education in English starting from at least the age of 5
+* Able and willing to provide informed consent
+
+Exclusion Criteria:
+
+* Evidence of decompensated HF
+* Symptoms or signs of active coronary ischemia
+* Criteria for DSM-IV diagnosis or history of serious psychiatric disease, or diagnosed learning disabilities. May have psychological problem that has been well controlled on medication for a sustained period of more than 2 years.
+* Any other neurological, psychiatric, or medical illness or injury expected to interfere with cognitive function or memory including but not limited to stroke (diagnosed with evidence of stroke), head injury, epilepsy, Alzheimer's, Parkinson's, brain cancer, depression (current, but ok in past). Migraines OK. May have TIAs with no sign of impairment and no sequelae following the event
+* Active substance abuse disorder i.e. alcohol, nicotine. Previous substance abuse of cocaine, Ecstasy, LSD, IV drugs
+* History of seizure disorder as child or currently experiencing or on medications for seizures. Exception is febrile seizures as a child.
+* Any condition which may prevent the subject from adhering to the study protocol, as determined by the Investigator i.e. reported learning disability, cataracts impairing vision, colorblindness.
+* Movement disorders that prevent the subject from being still for the MRI
+* The presence of any metallic implant or foreign body, including dental bridges excludes patients from MRI. Removable body piercings/implants okay. Patients with a metal implant or foreign body will still be enrolled; however these patients will not undergo MRI testing.
+* Professional metalworker or welder
+* Recurring panic attacks or claustrophobic
+* Abnormally high weight or height to fit in scanner (Bore 70cm)",1,0,0,0,0,1,0,0,0,1,1,0,1
+NCT04481919,https://clinicaltrials.gov/study/NCT04481919,,"Inclusion Criteria:
+
+* Age \> 18
+* Emergency Department diagnosis of Acute Heart Failure (AHF)
+* Any one of the following:
+
+  i. Chest radiograph or lung ultrasound consistent with AHF ii. Jugular venous distension iii. Pulmonary rales on auscultation iv. Lower extremity edema v. S3 gallop
+* \> 10 pounds of volume overload physician estimate or historical dry weight
+* IV diuretic ordered or planned to be during first 24 hours of ED or inpatient stay
+
+Exclusion Criteria:
+
+* End Stage Renal Disease (ESRD) requiring dialysis
+* Need for immediate intubation
+* Acute Coronary Syndrome - presentation consistent with myocardial ischemia AND new ST-Segment elevation/depression
+* Temperature \> 100.5ºF
+* End Stage Heart Failure: transplant list or ventricular assist device
+* Concurrent use of ototoxic medications including intravenous aminoglycosides and cisplatin
+* Systolic Blood Pressure \< 90 mmHg at time of consent
+* LV outflow obstruction, severe uncorrected stenotic valvular disease or severe restrictive cardiomyopathy
+* Greater than 2 doses of IV diuretic administered at the time of screening from the time of the hospital presentation leading to this admission (outside hospital time is included)
+* Severe, uncorrected serum electrolyte abnormalities at the time of consent (serum potassium \<3.0 mEq/L, magnesium \<1.0 mEq/L or sodium \<125 or \>150 mEq/l)
+* Lack of informed consent",0,1,0,0,0,0,0,0,0,0,0,0,0
+NCT02900378,https://clinicaltrials.gov/study/NCT02900378,,"Key Inclusion Criteria:
+
+* Written informed consent obtained before any study assessment is performed.
+* Ambulatory ≥ 18 years of age with a diagnosis of chronic symptomatic HF (NYHA class ≥ II) with reduced ejection fraction, defined as known LVEF ≤ 40%
+
+AND one of the following two criteria:
+
+* Plasma NT-proBNP level of ≥ 300 pg/mL or BNP ≥ 100 pg/mL (measurement may be recorded no longer than past 12 months) OR
+* Confirmation of a heart failure hospitalization last 12 months.
+* Patients must be on stable HF medication for at least 4 weeks prior to Week - 2, where the minimal daily dose of current evidence based therapies is equivalent to at least 2.5 mg/d enalapril
+* Willingness to wear the accelerometer wristband continuously for the duration of the trial.
+* Patients must be living in a setting, allowing them to move about freely and where they are primarily self-responsible for scheduling their sleep and daily activities.
+
+Key Exclusion Criteria:
+
+* History of hypersensitivity to any of the study drugs or their excipients or to drugs of similar chemical classes
+* Use of sacubitril/valsartan prior to week - 2.
+* Bedridden patients, or patients with significantly impaired/limited physical activity and/or fatigue due to medical conditions other than HF, such as, but not limited to angina (chest pain at exertion), arthritis, gout, peripheral artery occlusive disease, obstructive or restrictive lung disease, malignant disease, neurological disorders (e.g. Parkinson's or Alzheimer's disease, central and peripheral neuroinflammatory and -degenerative disorders or functional central nervous lesions due to hemodynamic or traumatic incidents), injuries (incl. diabetic foot ulcers) or missing limbs
+* Patients with palsy, tremor or rigor affecting the non-dominant arm.
+* Patients with any skin or other condition of the non-dominant arm that would limit the ability to wear the actigraphy device continuously (24h/day) over 14 weeks.
+* Patients fully depending on a mobility support system, e.g. wheelchair, scooter or walker. Patients are allowed to use a cane as long as this is not used with the non-dominant arm.",0,0,0,0,0,1,0,0,0,0,0,0,0
+NCT07008365,https://clinicaltrials.gov/study/NCT07008365,100 Years,"Inclusion Criteria:
+
+* Men or women over 18 years of age.
+* Diagnosis of heart failure (HF) based on the latest HF guidelines published in 2022.
+* N-terminal pro b-type natriuretic peptide (NT-proBNP) \&gt; 1000 pg/mL or Brain Natriuretic Peptide (BNP) \&gt; 250 pg/mL.
+* Placement of a urinary catheter to allow for the measurement of intra-abdominal pressure.
+* Intravascular or mixed congestion pattern, defined as the presence of one or more clinical signs of congestion (edema, ascites, and/or pleural effusion).
+* Signed informed consent
+
+Exclusion Criteria:
+
+* Patient with a stay in the Internal Medicine department \&gt; 24 hours.
+* Absence of sufficient clinical congestion (ADVOR score = 0 at the time of randomization).
+* Patient\&#39;s refusal to participate in the clinical trial.
+* Inability or contraindication for urinary catheter placement.
+* Systolic blood pressure at admission \&lt; 100 mmHg.
+* Heart rate at admission \&gt; 170 beats per minute (bpm).
+* Cardiogenic shock.
+* Acute myocardial ischemia.
+* Patients receiving renal replacement therapy (ultrafiltration or peritoneal dialysis).
+* Kidney transplant recipients.
+* Serum hemoglobin \&lt; 9 g/dL.
+* Pregnancy or breastfeeding.
+* History of hypersensitivity to hydrochlorothiazide or furosemide.
+* Patients admitted from the Intensive Care Unit.
+* Patients with recent cardiac surgery (within the last year) or heart transplant recipients.
+* Need for inotropic support to maintain adequate cardiac and/or renal output.",0,1,0,0,0,0,0,0,0,0,0,1,0
+NCT03102827,https://clinicaltrials.gov/study/NCT03102827,90 Years,"Inclusion Criteria:
+
+* NYHA II to IV
+* LVEF \<= 45% (Echo within 28 days of enrollment)
+* Predominantly central sleep apnea: AHI ≥15 events per hour, with \>80% central events (apnoea or hypopnoea) and central AHI of ≥10 events per hour
+* Peak VO2 \< 90% of predicted value (CPX test within 28 days of enrollment) Nocturnal hypoxemic burden ≥ 25min/night
+* Written informed consent
+
+Exclusion criteria:
+
+* Daytime hypercapnia (pCO2 \> 45 mmHg)
+* Ongoing ventilation therapy
+* Severe COPD (chronic obstructive pulmonary disease) defined as FEV1\< 50% (lung function test within 28 days of enrollment)
+* Cardiothoracic surgery within the last 3 months
+* Myocardial infarction within the last 6 months
+* Unstable angina
+* Acute myocarditis
+* Stroke within the last 3 months
+* Epilepsy or known cerebral damage or dementia
+* Untreated restless-legs-syndrome
+* Women of childbearing potential
+* Participation in any clinical study",1,0,0,0,0,0,0,0,0,0,0,1,0
+NCT06029712,https://clinicaltrials.gov/study/NCT06029712,,"Inclusion criteria:
+
+* Adults age 18+ with heart failure (current or prior NYHA stage II-IV)
+* Ejection fraction \<50% on the most recent echocardiogram or MRI
+* Last eGFR \> 30
+* Able to conveniently obtain medications through one of 3 available mechanisms (mail, pick up at a ZSFG clinic, or pick up at Daniel's pharmacy)
+* Working phone number for telephone visits
+* In addition to the inclusion criteria above, the investigators will preferentially recruit the following patient groups: people with HIV for a recruitment subgroup; patients who are less connected to cardiology care; people who are on \<4 pillars of GDMT, and have difficulty with medication adherence (as evidenced by detectable HIV viral load or refill gaps in Epic); and people who do not use bubble packs and do not have daily medication support staff for med administration.
+
+Exclusion criteria:
+
+* Patients who are not fluent in English (due to constraints of the small pilot trial)
+* Patients who are incarcerated
+* Patients who cannot provide informed consent
+* Patients with a ventricular assist device (VAD) or patients with an MI, unstable angina, stroke, or TIA within 12 weeks prior to enrollment
+* Women who are pregnant, breastfeeding or of childbearing potential and are not using and do not plan to continue using medically acceptable form of contraception throughout the study (pharmacological or barrier methods).
+* Concomitant medical condition which in the opinion of the study team could interfere with the safe conduct of the study including outcome assessment.
+* Participation in a concurrent interventional medical investigation or pharmacologic clinical trial. Patients in observational, natural history or epidemiological studies not involving an intervention are eligible.
+* Participant's responsible physician believes it is not appropriate for participant to take part in the study.
+* Unable to complete study procedures and/or plan to move out of the study area in the next 2 months.",0,1,0,0,0,0,0,0,0,0,0,1,1
+NCT07855692,https://clinicaltrials.gov/study/NCT07855692,,"Inclusion Criteria:
+
+* 1\. Patients who have been diagnosed with heart failure at least 12 weeks prior to providing informed consent and are classified as NYHA Class II to IV at screening.
+* 2\. Patients with LVEF of 50% or more as determined by echocardiography at screening.
+* 3\. Patients with an NT-proBNP level of 300 pg/mL or more at screening (or 600 pg/mL or more for patients with atrial fibrillation at screening).
+* 4\. Patients have evidence of structural heart disease (left atrial enlargement and/or left ventricular hypertrophy) based on echocardiography at screening, or who have a history of hospitalization for heart failure within 12 months prior to providing informed consent.
+* 5\. Patients receiving any of the following medications whose dosage regimen has remained unchanged for at least 4 weeks prior to the initiation of investigational product administration:
+
+  ・Diuretics,SGLT2 inhibitors, ARNIs, ARBs, ACE inhibitors, MRAs, beta-blockers, digitalis preparations, HCN channel blockers, Soluble guanylate cyclase stimulators
+* 6\. Patients with eGFR of 30 mL/min/1.73 m² or more at screening.
+* 7\. Patients with a BMI of less than 45 kg/m² at screening.
+* 8\. Patients with a systolic blood pressure of 160 mmHg or less and a diastolic blood pressure of 100 mmHg or less at screening, whose antihypertensive medication regimen has remained unchanged for at least 4 weeks prior to the initiation of investigational product administration.
+* 9\. Patients who agree to comply with the applicable requirement(s) below:
+* 1\) For female patients of childbearing potential, willingness to use contraceptionii from 30 days before the initiation of investigational product administration until 2 years after the end of investigational product administration.
+* 2\) For male patients with partners of childbearing potential, willingness to use contraceptionii from the initiation of investigational product administration until 6 months after the end of investigational product administration, and to refrain from sperm donation during this period.
+* 10\. Patients who are at least 26 years of age at the time informed consent is obtained.
+* 11\. Patients who have voluntarily provided written informed consent after receiving adequate information about the study.
+
+Exclusion Criteria:
+
+* 1\. Patients diagnosed with acute heart failure, atrial fibrillation, or atrial flutter with a resting heart rate greater than 110 bpm within 4 weeks prior to enrollment.
+* 2\. Patients with a history of myocardial infarction or unstable angina within 12 weeks prior to enrollment.
+* 3\. Patients with chronic heart failure attributable to cardiac amyloidosis, glycogen storage disease, hypertrophic cardiomyopathy, active myocarditis, mitochondrial cardiomyopathy, cardiac sarcoidosis, arrhythmogenic right ventricular cardiomyopathy, constrictive endocarditis, cardiac tamponade, untreated severe valvular heart disease, congenital heart disease, or other similar conditions.
+* 4\. Patients who have undergone PCI, CABG, valvuloplasty, valve replacement surgery, catheter ablation, implantation of an ICD, CRT, or any other cardiac surgery within 12 weeks prior to enrollment, or who are expected to require any of these procedures during the study period.
+* 5\. Patients who have received mechanical circulatory support within 12 weeks prior to enrollment.
+* 6\. Patients with a history of stroke or transient ischemic attack within 12 weeks prior to enrollment.
+* 7\. Patients with evidence of increased bleeding tendency or coagulation abnormalities, including thromboembolic disorders or hemorrhagic disorders (except for patients whose condition is adequately controlled with anticoagulants, antiplatelet agents, or similar medications).
+* 8\. Patients with pulmonary diseases, including primary pulmonary hypertension, chronic thromboembolic pulmonary hypertension, COPD, or interstitial lung disease.
+* 9\. Patients with hepatic impairment (AST 100 IU/L or more, or ALT 100 IU/L or more).
+* 10\. Patients with LDL cholesterol 180 mg/dL or more, or TG (non-fasting)300 mg/dL or more at screening.
+* 11\. Patients receiving maintenance dialysis or those considered likely to require initiation of dialysis within 1 year.
+* 12\. Patients with type 1 diabetes mellitus.
+* 13\. Patients with hemoglobin less than 9.0 g/dL at screening.
+* 14\. Patients with malignant neoplasms.
+* 15\. Patients whose life expectancy is anticipated to be less than 1 year.
+* 16\. Patients currently receiving vitamin A preparations or regularly taking supplements containing vitamin A.
+* 17\. Patients with hypervitaminosis A.
+* 18\. Breastfeeding female patients (except those who agree to discontinue breastfeeding during the investigational product treatment period and for 6 months after the last dose of investigational product).
+* 19\. Pregnant female patients or female patients with a positive pregnancy test result (female patients of childbearing potential who have had menstruation within 12 months prior to enrollment must undergo pregnancy testing; female patients for whom the possibility of pregnancy cannot be excluded, including those with amenorrhea for more than 12 months due to reasons such as chemical menopause, must also undergo pregnancy testing).
+* 20\. Patients with a history of hypersensitivity or anaphylactic reaction to any component of the investigational product.
+* 21\. Patients who have participated in, or are currently participating in, a clinical trial (observational clinical researches are permitted) within 4 weeks prior to enrollment.
+* 22\. Patients whom the Principal Investigator or Sub-Investigator considers unsuitable for participation in this study.",0,1,1,0,0,1,0,0,1,0,0,1,0
+NCT02923609,https://clinicaltrials.gov/study/NCT02923609,70 Years,"Inclusion Criteria:
+
+* Preserved left ventricular systolic function on echocardiography (LVEF\>50%)
+* Evidence of diastolic dysfunction by echocardiography (E/e'\>15)
+* Symptoms of heart failure
+* NT-proBNP levels \>300 pg/ml
+* absence of permanent atrial fibrillation
+
+Exclusion Criteria:
+
+* acute multi-organ failure
+* history of any malignant disease within 5 years
+* diminished functional capacity due to non-cardiac co-morbidities (COPD, PAOD, morbid obesity)
+* pregnancy",1,0,0,0,0,1,0,0,1,0,0,1,0
+NCT03877224,https://clinicaltrials.gov/study/NCT03877224,150 Years,"Inclusion Criteria:
+
+* Provision of signed informed consent prior to any study specific procedures
+* Male or female, aged ≥40 years
+* Established documented diagnosis of symptomatic HFpEF (NYHA functional class II-IV), which has been present for at least 8 weeks
+* LVEF\>40% and evidence of structural heart disease
+* Elevated NT-proBNP levels
+* Patients should receive background standard of care as described below: All patients will be treated according to locally recognised guidelines on standard of care treatment for patients with HFpEF. Therapy should have been individually optimised and stable for ≥4 weeks (this does not apply to diuretics) and include (unless contraindicated or not tolerated) treatment of co morbidities (including high blood pressure, ischaemic heart disease, atrial fibrillation/flutter).
+* 6MWD≥100 metres and ≤425 metres at enrolment and randomization
+
+Exclusion Criteria:
+
+* Presence of any condition that precludes exercise testing
+* Participation in a structured exercise training programme in the 1 month prior to screening or planned to start during the trial
+* Receiving therapy with an SGLT2 inhibitor within 4 weeks prior to enrolment or previous intolerance of an SGLT2 inhibitor
+* Type 1 diabetes mellitus
+* eGFR \<25 mL/min/1.73 m2 (CKD-EPI formula) at enrolment, unstable or rapidly progressing renal disease at time of randomisation
+* Systolic BP \<95 mmHg on 2 consecutive measurements
+* Systolic BP ≥160 mmHg if not on treatment with ≥3 blood pressure lowering medications or ≥180 mmHg irrespective of treatments, on 2 consecutive measurements
+* Current acute decompensated HF or hospitalisation due to decompensated HF \<4 weeks prior to enrolment
+* MI, unstable angina, coronary revascularization ablation of atrial fibrillation/flutter, valve repair/replacement, implantation of a cardiac resynchronization therapy device within 12 weeks prior to enrolment or planned to undergo any of these operations after randomization.
+* Stroke or transient ischemic attack within 12 weeks prior to enrolment.
+* Primary pulmonary hypertension, chronic pulmonary embolism, severe pulmonary disease including COPD.
+* Previous cardiac transplantation or implantation of a ventricular assistance device or similar device, or implantation expected after randomization
+* HF due to infiltrative cardiomyopathy, active myocarditis, constrictive pericarditis, cardiac tamponade, known genetic hypertrophic cardiomyopathy or obstructive hypertrophic cardiomyopathy, arrhythmogenic right ventricular cardiomyopathy/dysplasia, or uncorrected primary valvular disease",0,1,0,0,0,0,0,0,0,0,0,0,0
+NCT04142658,https://clinicaltrials.gov/study/NCT04142658,,"Inclusion Criteria:
+
+* Male or female at least 18 years of age at the time of giving informed consent.
+* Participants currently receiving warfarin anticoagulation and who are able to receive warfarin with a target INR 2.0 to 3.0.
+* Participants are able to take low-dose aspirin at a dose of 75 -100 mg daily or have a documented contraindication to aspirin use.
+* Implantation of an On-X mechanical valve in the aortic position at least 3 months (90 days) ago.
+* Female participants of childbearing potential, including those who are less than 2 years post-menopausal, must agree to, and comply with using a highly effective method of birth control (eg, barrier contraceptives \[condom or diaphragm with a spermicidal gel\], hormonal contraceptives \[implants, injectables, combination oral contraceptives, transdermal patches, or contraceptive rings\], intrauterine devices or sexual abstinence) while partaking in this study. In addition, all women of childbearing potential must agree to continue to use birth control throughout the study until last study visit.
+* Informed of the full nature and purpose of the study, including possible risks and side effects, given ample time and opportunity to read and understand this information, and sign and date the written informed consent before inclusion in the study.
+
+Exclusion Criteria:
+
+* Mechanical valve in any position other than aortic valve.
+* Any cardiac surgery in the three months (90 days) prior to enrollment.
+* Need to be on aspirin \>100 mg daily or a P2Y12 inhibitor (clopidogrel, ticagrelor, prasugrel, or ticlopidine).
+* Known hypersensitivity or other contraindication to apixaban.
+* On dialysis or a creatinine clearance \< 25 mL/min.
+* Ischemic stroke or intracranial hemorrhage within 3 months.
+* Active pathological bleeding at the time of screening for enrollment.
+* Active endocarditis at the time of screening for enrollment.
+* Pregnant, plan to become pregnant, or are breast feeding.
+* On concomitant combined strong P-gp and CYP3A4 inducers or inhibitors.
+* History of non-compliance with recommended monthly INR testing.",0,1,0,0,0,0,0,0,0,0,0,1,0
+NCT03037580,https://clinicaltrials.gov/study/NCT03037580,85 Years,"Inclusion Criteria:
+
+1. The subject voluntarily gave informed consent to participate in the study.
+2. The subject was 18 to 85 years of age (inclusive) at Screening (ie, date of providing written informed consent).
+3. A subject could qualify if they had undergone a right heart catheterization (RHC) within 180 days of Baseline.
+4. The subject had a diagnosis of heart failure with a left ventricular ejection fraction (LVEF) ≥45% by ECHO completed during Screening (prior to randomization).
+5. The subject's baseline 6MWD was at least 150 meters.
+6. The subject had pulmonary function tests conducted within 6 months of Screening or during the Screening Phase.
+7. Subjects on a chronic medication for heart failure were on a stable dose for ≥30 days prior to randomization.
+8. In the opinion of the Investigator, the subject was able to communicate effectively with study personnel, and was considered reliable, willing, and likely to be cooperative with protocol requirements, including attending all study visits.
+9. Women of childbearing potential, including any female who had experienced menarche and who had not undergone successful surgical sterilization or was not postmenopausal, must have practiced true abstinence from intercourse when it was in line with their preferred and usual lifestyle, or have used 2 different forms of highly effective contraception for the duration of the study, and for at least 30 days after discontinuing study drug. Male subjects with a partner of childbearing potential must have used a condom during the length of the study, and for at least 48 hours after discontinuing study drug.
+10. Subjects on chronic medications (eg, inhaled corticosteroids, long-acting beta2 adrenergic agonist, long acting muscarinic antagonists, combination inhaled drugs, anti-inflammatory drugs, oral/parenteral corticosteroids, or biologic agents) for any underlying respiratory condition were on a stable dose for ≥30 days prior to randomization.
+
+Exclusion Criteria:
+
+1. The subject was pregnant or lactating.
+2. In the opinion of the Principal Investigator, the subject had a primary diagnosis of PH other than WHO Group 2 PH.
+3. The subject had shown intolerance or significant lack of efficacy to a prostacyclin or prostacyclin analogue that resulted in discontinuation of therapy or inability to effectively titrate that therapy.
+4. The subject had received any approved pulmonary arterial hypertension (PAH) therapies within 30 days of randomization. Chronic use of an approved phosphodiesterase type 5 inhibitor (PDE5-I) was allowed as long as the subject has been on a stable dose for at least 90 days prior to randomization and had a RHC confirming the parameters necessary for inclusion in the study after being on a stable PDE5-I dose for at least 30 days.
+5. The subject had been hospitalized for a cardiopulmonary indication within 30 days of randomization.
+6. The subject had a myocardial infarction within 90 days of randomization.
+7. The subject had cardiac resynchronization therapy within 90 days of randomization or anticipated resynchronization therapy during the study treatment period.
+8. The subject had liver function tests greater than 3 times the upper limit of normal at Screening, clinically significant liver disease/dysfunction, known Child-Pugh Class C hepatic disease, or noncirrhotic portal hypertension.
+9. The subject had uncontrolled systemic hypertension, systolic blood pressure \<100 mmHg, or a resting heart rate \>100 beats per minute at Baseline.
+10. The subject had known genetic hypertrophic cardiomyopathy, sarcoidosis, or cardiac amyloidosis.
+11. The subject had a known history of any LVEF less than 40% by ECHO within 3 years of randomization. Note: a transient decline in LVEF below 40% that occurred and recovered more than 6 months before the start of Screening and was associated with an acute intercurrent condition (eg, atrial fibrillation) was allowed.
+12. The subject had hemodynamically significant valvular heart disease as determined by the Investigator, including: greater than mild aortic and/or mitral stenosis or severe mitral and/or aortic regurgitation (\>Grade 3)
+13. The subject had a Body Mass Index \>45 kg/m\^2.
+14. The subject had any musculoskeletal disorder, or had any other condition that limited ambulation.
+15. The subject had end-stage renal disease requiring/receiving dialysis.
+16. The subject participated in an investigational drug or device study within 30 days prior to the first dose of study drug.",1,1,1,0,0,0,0,0,1,0,0,1,0
+NCT07738276,https://clinicaltrials.gov/study/NCT07738276,,"Inclusion Criteria:
+
+* Age 18 years or older
+* Heart failure with reduced ejection fraction, defined as left ventricular ejection fraction ≤40% on echocardiography performed within the prior 3 months
+* Body mass index ≥27 kg/m², with at least one obesity-related comorbidity (hypertension, diabetes, or dyslipidemia)
+* Stable heart failure therapy for at least 4 weeks prior to enrollment, including beta-blockers, renin-angiotensin system inhibitors/angiotensin receptor-neprilysin inhibitors, and sodium-glucose cotransporter-2 inhibitors, if prescribed
+* Written informed consent
+
+Exclusion Criteria:
+
+* Acute heart failure decompensation or cardiac hospitalization within the prior 4 weeks
+* Uncontrolled blood pressure (systolic blood pressure \<90 mmHg or ≥180 mmHg)
+* Advanced renal impairment (estimated glomerular filtration rate \<30 mL/min/1.73m²)
+* Severe hepatic impairment (liver enzymes elevated to 3 times the upper limit of normal)
+* Active pancreatitis
+* Personal or first-degree family history of medullary thyroid carcinoma or multiple endocrine neoplasia type 2
+* Pregnancy or breastfeeding
+* Known hypersensitivity to glucagon-like peptide-1 (GLP-1) or glucose-dependent insulinotropic polypeptide (GIP) receptor agonist drugs
+* Concurrent use of other weight-loss medications",0,1,1,0,0,1,0,0,1,0,0,1,0
+NCT07188805,https://clinicaltrials.gov/study/NCT07188805,17 Years,"Inclusion Criteria:
+
+* Participants must be 6 months to \<18 years old at the time when the informed consent/assent is signed.
+* Left ventricular systolic dysfunction (LVSD) with left ventricular ejection fraction (LVEF) ≤ 50% at screening assessed by echocardiography.
+* Elevated NT-pro BNP levels
+
+  * \>500 ng/l for children ≥ 6 months to \< 2 years of age
+  * \>300 ng/l, for children ≥ 2 years to \<18 years
+* Heart failure etiologies including congenital heart defects (CHD) with biventricular physiology and systemic LV; idiopathic cardiomyopathy (CM); familial/inherited and/or genetic CM; history of myocarditis (diagnosis of an acute episode was at least 3 months prior to randomization); neuromuscular disorder (eg, duchenne muscular dystrophy); inborn error of metabolism; mitochondrial disorder; acquired (chemotherapy, iatrogenic, infection, rheumatic, or nutritional); ischemic (eg, Kawasaki disease and postoperative heart failure \[HF\]); LV noncompaction.
+* Receiving standard of care (SoC) treatment for heart failure according to local guidelines or investigator´s discretion and being on a stable regimen for 30 days prior to randomization.
+* Study participants must have a body weight ≥ 4.0 kg at Visit 1.
+
+Exclusion Criteria:
+
+* Serum/plasma potassium (based on local laboratory results):
+
+  * \> 5.0 mmol/L for children ≥ 2 years of age at either screening or randomization visit
+  * \> 5.3 mmol/L for children ≥ 6 months to \< 2 years of age at either screening or randomization visit (if estimated glomerular filtration rate \[eGFR\] \< 60 mL/min/1.73m², threshold of \> 5.0 mmol/L will be used)
+* Severe renal dysfunction with eGFR \< 30 mL/min/1.73m² at randomization visit based on local laboratory results.
+* Systolic blood pressure (SBP) \< 5th percentile for age, sex and height at screening or randomization.
+* Sustained or symptomatic arrhythmias not controlled by drug or device therapy within 30 days prior to randomization.
+* Treatment with a mineralocorticoid receptor antagonist (e.g., spironolactone, eplerenone) within 30 days of randomization.
+* Requirement of any intravenous (IV) vasoactive agents, mechanical ventilation, mechanical circulatory support within 30 days prior to randomization.
+* Recent surgical procedure or other intervention to correct or palliate CHD within 3 months prior to randomization or anticipated to undergo cardiac surgery during the 3 months after randomization.",1,1,0,0,0,0,0,0,1,0,0,0,0
+NCT05556044,https://clinicaltrials.gov/study/NCT05556044,,"Inclusion Criteria:
+
+* Subject age \>18 hospitalized for primary diagnosis of acute HF
+* Dyspnoea (exertional or at rest) and 2 of the following signs: Congestion on chest X-ray; Rales on chest auscultation; Clinically relevant oedema (e.g. ≥1+ on a 0 to 3+ scale); Elevated jugular venous pressure
+* Stabilization criteria (while in the hospital): systolic blood pressure ≥100mmHg and no symptoms of hypotension in the preceding 24 hours; No increase in i.v. diuretic dose for 24 h prior; No i.v. vasodilators including nitrates within the last 24 h prior; No i.v. inotropic drugs for 24 h prior
+* NT-proBNP ≥1600 pg/mL or BNP ≥400 pg/mL. (Patients with atrial fibrillation: NT-proBNP ≥2400 pg/mL or BNP
+
+  ≥600 pg/mL. Measured during index hospitalization
+* Heart failure hospitalization that requires the treatment of a minimum single dose of 40 mg of i.v.
+
+furosemide( or Equivalent i.v loop diuretics defined as 20 mg of torsemide or 1mg of bumetanide)
+
+Exclusion Criteria:
+
+* Cardiogenic shock
+* Documented history of HF with previous HF admission
+* Current hospitalization for acute HF primarily triggered by pulmonary embolism, cerebrovascular accident, or acute myocardial infraction
+* Interventions in the past 30 days prior or planned during the study: Major cardiac surgery, or Transcatheter aortic valve implantation (TAVI), or percutaneous coronary intervention (PCI), or MitraClip; Implantation of cardiac resynchronization therapy device; Cardiac mechanical support implantation
+* Current or expected heart transplant, left ventricular assist device (LVAD), intraaortic balloon pumping (IABP), or patients with planned inotropic support in an outpatient setting
+* Haemodynamically severe uncorrected primary cardiac valvular disease planned for surgery or intervention during the course of the study
+* eGFR \<20 mL/min/1.73m2 as measured during index hospitalization (latest measurement before randomization) or patients requiring dialysis
+* Type 1 diabetes mellitus (DM)
+* History of ketoacidosis, including diabetic ketoacidosis
+* Current or prior treatment with SGLT2 inhibitors in the 90 days prior to enrolment.",0,1,0,0,0,0,0,0,0,0,0,0,0
+NCT06217302,https://clinicaltrials.gov/study/NCT06217302,75 Years,"Inclusion Criteria:
+
+* Type1 diabetes (T1D) continuously treated with insulin within one year from diagnosis.
+* Duration of T1D ≥ 8 years;
+* eGFR based on serum creatinine and cystatin c (2021 serum creatinine-cystatin C CKD-EPI equation) between 20 and 60 ml/min/1.73 m2 at screening (with the option of a second eGFR measurement within 4 weeks from the first one if the eGFR was in the range of \>60 to ≤65 or ≥16 to \<20 ml/min/1.73 m2);
+* a. First morning void urinary albumin creatinine ratio (UACR) ≥200 mg/g at Screening or on repeat measurement within 4 weeks from the first one, or b. First morning void urinary UACR ≥100 mg/g at Screening or on repeat measurement within 4 weeks and at least one uACR \>=30 in the previous 2 years while treated with RASB at a stable dose;
+* HbA1c at screening \<10% (with the option of a second HbA1c measurement within 4 weeks from the first one if the HbA1c was ≤10.2%);
+* Receiving standard of care, including renin angiotensin system blockers (RASB) at a clinically appropriate dose, unless contraindicated or not tolerated.
+* Willing and able to comply with schedule of events and protocol requirements, including written informed consent, and willing to wear a continuous glucose monitoring (CGM) device for the entire duration of the study.
+* a. Blood pressure ≤155/95 mmHg at screening, or b. BP ≤155/95 mmHg at the end of the run-in period, or c. consistent BP ≤155/95 mmHg on home monitoring during the run-in period, as determined by study site investigator, despite BP values \>155/95 mmHg in clinic.
+
+Exclusion Criteria:
+
+* Type 2 diabetes or monogenic forms of diabetes or diabetes secondary to pancreatic disease;
+* Use of automated insulin delivery devices that are not approved by health regulatory agencies, or used in ways that do not align with manufacturer recommendations;
+* Use of any SGLT inhibitor in the previous 2 months;
+* Use of dual medication RASB therapy (spironolactone, eplerenone, finerenone are allowed in combination with RASB therapy);
+* Use of GLP-1 receptor agonists and other non-insulin glucose-lowering agents if not on stable dose for \> 2 months at screening (patients can be rescreened after being on stable dose for \> 2 months);
+* Use of anti tumor necrosis factor (TNF) alpha biologic medications at screening;
+* Known allergies, hypersensitivity, or intolerance to SOTA;
+* History of ≥3 severe hypoglycemic events (requiring third-party assistance for correction) within 3 months of screening;
+* History of diabetic ketoacidosis (DKA) or non-ketotic hyperosmolar state within 3 months of screening OR \>1 episode of DKA or non-ketotic hyperosmolar state within 12 months of screening;
+* Blood beta-hydroxybutyrate (BHB) \>0.6 mmol/L for \>2 hours on \>2 occasions during the Run-in period;
+* Inadequate beta hydroxybutyrate (BHB) testing (\<50% of the prescribed measurements) during Run-in;
+* History of primary renal glycosuria;
+* History of biopsy-proven non-diabetic chronic kidney disease (CKD);
+* History of kidney transplant or currently on chronic dialysis;
+* Current or past history of decompensated cirrhosis (defined as variceal bleeding, ascites or hepatic encephalopathy), and/or known diagnosis of cirrhosis based on liver biopsy, imaging, or elastography, and/or aspartate aminotransferase (AST) or alanine transaminase (ALT) at screening \>2 times upper limit of normal, and/or total bilirubin at screening \>1.3 times upper limit of normal).
+* History of severe acquired immune deficiency syndrome or human immunodeficiency virus (HIV) infection or severely immunocompromised status;
+* Cancer treatment (excluding non-melanoma skin cancer treated by excision, carcinoma in situ of the cervix or uterus, ductal breast cancer in situ, resected non-metastatic breast or prostate cancer) within one year of screening.
+* Illicit drug abuse within 6 months of screening;
+* Heavy alcohol use (for men, 5 drinks or more on any day or 15 drinks or more per week; for women, 4 drinks or more on any day or 8 drinks or more per week);
+* Participation in another interventional clinical research study within 30 days of screening;
+* Breastfeeding, pregnancy, or unwillingness to be on contraception during the trial;
+* Presence of a clinically significant medical history, physical examination, or laboratory finding that may interfere with any aspect of study conduct or interpretation of results;
+* Any condition that may render the patient unable to comply with study requirements and/or complete the study.",1,1,1,1,0,1,0,0,0,0,1,1,0
+NCT02502747,https://clinicaltrials.gov/study/NCT02502747,80 Years,"Population Adult male or female patients aged \< 80 years with acute myocardial infarction undergoing successful primary or rescue percutaneous recanalization of the infarct-related coronary artery, defined as TIMI 3 flow and residual stenosis \<20%) within 24 hours of symptom onset and Left Ventricular Ejection Fraction (LVEF) ≤ 45% at 3-6 after revascularization, as documented by a two-dimensional echocardiogram.
+
+Inclusion Criteria:
+
+1. Signed and dated informed consent
+2. Men and women of any ethnic origin aged ≥ 18 years
+3. Patients with acute ST-elevation myocardial infarction as defined by the universal definition of AMI.
+4. Successful acute reperfusion therapy (residual stenosis visually \<50% and TIMI flow ≥2) within 24 hours of symptom onset by successful percutaneous coronary intervention (PCI) or thrombolysis within 12 hours of symptom onset followed by successful PCI within 24 hours after thrombolysis
+5. Left ventricular ejection fraction ≤ 45% at 24 hours after revascularization, as documented by a two-dimensional echocardiogram.
+
+Exclusion Criteria:
+
+1. Participation in another clinical trial within 30 days prior to randomisation
+2. Pregnant or nursing women or women in childbearing age not able to esclude the possibility of a pregnancy
+3. Mental condition rendering the patient unable to understand the nature, scope and possible consequences of the study or to follow the protocol
+4. Necessity to revascularise additional vessels, outside the target coronary artery after investigational therapy/placebo administration (additional revascularisations after primary PCI and before investigational therapy/placebo administration are allowed)
+5. Persistent cardiogenic shock
+6. Known hematologic and neoplastic diseases
+7. Severe impaired renal function, i.e. GFR\<30 ml/min
+8. Persistent fever or diarrhoea not responsive to treatment within 4 weeks prior screening or severe infection
+9. Uncontrolled hypertension (systolic \>180 mmHg and diastolic \>120 mmHg)
+10. Life expectancy of less than 2 years from any non-cardiac cause or neoplastic disease",1,1,0,0,0,1,0,0,0,0,0,1,0
+NCT03841084,https://clinicaltrials.gov/study/NCT03841084,,"Inclusion Criteria:
+
+• Patients ≥18 years who are commenced on V-A ECMO for severe cardiac, or following refractory cardiac arrest.
+
+Exclusion Criteria:
+
+* Greater than 6 hours have elapsed from the time of initiation of ECMO to randomisation
+* Patients who are suspected or confirmed to be pregnant
+* Where an indication exists for a specific oxygen target as part of clinical care (e.g. carbon monoxide poisoning)
+* Patients who are already enrolled in another oxygen titration study (unless agreed by study committees)
+* Patients not willing to receive blood products (e.g. Jehovah's Witness)
+* Where the treating physician deems the study is not in the patient's best interest",0,0,0,0,0,0,0,0,0,0,0,1,0
+NCT06979362,https://clinicaltrials.gov/study/NCT06979362,84 Years,"Inclusion Criteria:
+
+* Age 40-84 years (both inclusive) at the time of signing the informed consent
+* Documented symptomatic chronic heart failure (HF) diagnosed greater than or equal to (≥) 90 days prior to screening with at least weekly need for oral diuretic treatment, and/or a sodium-glucose cotransporter-2 inhibitor (SGLT2i), and New York Heart Association class II-III at screening
+* Clinically stable and on optimised doses and unchanged drug classes of guideline-directed HF therapy ≥45 days prior to randomisation
+* Left ventricular ejection fraction ≥40% as assessed by echocardiography at screening, measured by central laboratory
+* Left ventricular hypertrophy assessed by echocardiography at screening measured by central laboratory with any of the following:
+
+  1. LVMi (greater than) \>88 gram per square meter (g/m\^2) for female participants and \>102 g/m\^2 for male participants, using the truncated ellipsoid method measured by central laboratory
+  2. LVMi \>95 g/m2 for female participants and \>115 g/m2 for male participants using the linear method (cube formula).
+  3. Interventricular septum diameter measured in diastole (IVSd) in the parasternal long axis view ≥1.1 cm for female participants and ≥1.2 cm for male participants.
+* Body mass index 18.5-45 kilogram per square meter (kg/m\^2) (both inclusive) and body weight less than or equal to (≤) 140 kilogram (kg). Body mass index is calculated in the electronic case report form based on height and body weight at the screening visit (visit 1)
+* NT-proBNP ≥300 picograms per milliliter (pg/mL); NT-proBNP ≥600 pg/mL if atrial fibrillation/flutter is present at time of screening, measured by central laboratory
+
+Exclusion Criteria:
+
+* Estimated glomerular filtration rate lesser than (\<) 30 milliliter per minute (mL/min)/1.73 square meter (m\^2) at time of screening, measured by central laboratory
+* Participants with an episode of acute kidney failure or acute kidney injury, at the discretion of the investigator, within 90 days prior to randomisation
+* Myocardial infarction, unstable angina pectoris or HF hospitalisation within 30 days prior to screening
+* Participants receiving intravenous HF medications within 45 days prior to randomisation
+* Participants with CRT, pacemaker or implantable cardioverter-defibrillator
+* Planned coronary revascularisation, pacemaker/cardioverter-defibrillator/CRT implantation, ablation of cardiac arrythmias and valve repair/replacement at the time of randomisation
+* Stroke or transient ischemic attack within 12 months prior to randomisation
+* Participants with potential disruption of the blood-brain barrier (e.g., multiple sclerosis), in the opinion of the investigator
+* Known history of severe liver disease and/or alanine aminotransferase or aspartate aminotransferase \>2.5 x upper limit of normal at screening, measured by central laboratory
+* Known genetic (or highly suspected due to family history) cause of increased cardiac mass (including dilated cardiomyopathy, Fabry disease and likely pathogenic or pathogenic variants within hypertrophic cardiomyopathy \[HCM\]).
+* Participants with suspected or diagnosed cardiac amyloidosis or sarcoidosis.",1,1,1,0,0,0,0,0,1,0,0,0,0
+NCT04490681,https://clinicaltrials.gov/study/NCT04490681,74 Years,"Inclusion Criteria:
+
+* Patients must agree to the study protocol and provide written informed consent
+* Outpatients ≥ 19 years, \<75 years of age, male or female
+* Non-diabetic or type 2 DM patients with HbA1c 7.0-10.5%
+* Patients with nonischemic cardiomyopathy (LVEF ≤40%)
+* Exclusion of ischemic origin cardiomyopathy using coronary angiography or CT angiography or SPECT scan (e.g. significant stenosis of proximal LAD or left main \& myocardial infarction)
+* Dyspnea of NYHA functional class II or III
+* NT-proBNP ≥ 400 pg/ml (≥ 900 pg/ml if atrial fibrillation or atrial flutter)
+* Titration of HF medications should be completed and patients must take a stable, optimized dose of a β-blocker and an ACE inhibitor (or ARB or ARNI if indicated) for at least 4 weeks prior to study entry
+
+Exclusion Criteria:
+
+* History of hypersensitivity or allergy to the study drug, drugs of similar chemical classes, or SGLT-2 as well as known or suspected contraindications to the study drug
+* Current use or prior use of a SGLT-2 inhibitor or combined SGLT-1 and 2 inhibitor
+* Known history of angioedema
+* Current acute decompensated heart failure or dyspnea of NYHA functional class IV
+* Medical history of hospitalization within 6 weeks
+* Acute coronary syndrome, stroke, major CV surgery, PCI within 3 months
+* Substantial myocardial ischemia requiring coronary revascularization therapy or a plan of coronary revascularization within 6 months
+* A plan of heart transplantation or implantation of cardiac resynchronization therapy
+* Symptomatic hypotension and/or a SBP \< 95 mmHg at screening
+* Estimated GFR \< 30 mL/min/1.73m2
+* History of ketoacidosis
+* Symptomatic peripheral artery disease and history of lower limb amputation
+* Evidence of hepatic disease as determined by any one of the following: AST or ALT values exceeding 3 x upper limit of normal (ULN) at screening visit (Visit 0), history of hepatic encephalopathy, history of esophageal varices, or history of portacaval shunt.
+* History of severe pulmonary disease
+* Significant mitral \& aortic valve disease (e.g. moderate to severe, severe degree)
+* Women of child-bearing potential, defined as all women physiologically capable of becoming pregnant, unless they are using a barrier method plus a hormonal method
+* Pregnant or nursing (lactating) women
+* Any clinically significant abnormality identified at the screening visit, physical examination, laboratory tests, or electrocardiogram which, in the judgment of the investigator, would preclude safe completion of the study",1,1,1,0,0,0,0,0,0,0,0,1,0
+NCT06979375,https://clinicaltrials.gov/study/NCT06979375,84 Years,"Inclusion Criteria:
+
+* Age 40-84 years (both inclusive) at the time of signing the informed consent.
+* Documented symptomatic heart failure (HF) diagnosed greater than or equal to (≥) 180 days prior to screening with at least weekly need for oral diuretic treatment, and New York Heart Association class II-III at screening.
+* Clinically stable and on optimized doses and unchanged drug classes of guideline-directed HF therapy ≥ 45 days prior to randomisation.
+* Left ventricular ejection fraction (LVEF) less than (\<) 50 percent (%) as assessed by echocardiography at screening, measured by central laboratory.
+* Left ventricular hypertrophy or left ventricular dilatation assessed by echocardiography at screening measured by central laboratory with any of the following:
+
+  1. LVMi greater than (\>)88 g/m\^2 for female participants and \>102 g/m\^2 for male participants using the truncated ellipsoid method.
+  2. LVMi \>95 g/m\^2 for female participants and \>115 g/m\^2 for male participants, using the linear method (cube formula).
+  3. Left ventricular end-diastolic diameter indexed to body surface area (LVEDDi) \>3.1 cm/m\^2 for female participants and \>3.0 cm/m\^2 for male participants.
+* Body mass index 18.5-40 kilogram per meter square (kg/m\^2) (both inclusive) and body weight less than or equal to (≤) 140 kilogram (kg). Body mass index is calculated in the electronic case report form based on height and body weight at the screening visit (visit 1).
+* N-terminal pro B-type natriuretic peptide (NT-proBNP) ≥ 300 picograms per milliliter (pg/mL); NT-proBNP ≥600 pg/mL if atrial fibrillation/flutter is present at time of screening, measured by central laboratory.
+
+Exclusion Criteria:
+
+* Estimated Glomerular Filtration Rate (eGFR) less than (\<) 30 milliliter/minute/ 1.73-meter square (mL/min/1.73 m\^2) at time of screening, measured by central laboratory.
+* Participants with an episode of acute kidney failure or acute kidney injury, at the discretion of the investigator,within 90 days prior to randomisation.
+* Myocardial infarction, unstable angina pectoris or HF hospitalization within 30 days prior to screening.
+* Participants receiving intravenous HF medications within 45 days prior to randomisation.
+* Planned coronary revascularization, pacemaker/cardioverter-defibrillator/cardiac resynchronization therapy (CRT) implantation, ablation of cardiac arrythmias or valve repair/replacement at the time of randomisation.
+* Stroke or transient ischemic attack within 12 months prior to randomisation.
+* Participants with potential disruption of the blood-brain barrier (e.g., multiple sclerosis), in the opinion of the investigator.
+* Known history of severe liver disease and/or alanine aminotransferase or aspartate aminotransferase greater than (\>) 2.5x upper limit of normal at screening, measured by central laboratory.
+* Known genetic (or highly suspected due to family history) cause of increased cardiac mass (including dilated cardiomyopathy, Fabry disease and likely pathogenic or pathogenic variants within hypertrophic cardiomyopathy (HCM).
+* Participants with suspected or diagnosed cardiac amyloidosis or sarcoidosis.",1,1,1,0,0,0,0,0,1,0,0,0,0
+NCT03448406,https://clinicaltrials.gov/study/NCT03448406,,"Inclusion Criteria:
+
+* Of full age of consent (according to local legislation, usually ≥ 18 years) at screening.
+* Male or female patients. Women of child bearing potential (WOCBP) must be ready and able to use highly effective methods of birth control per ICH M3 (R2) that result in a low failure rate of less than 1% per year when used consistently and correctly. A list of contraception methods meeting these criteria is provided in the patient information.
+* Signed and dated written informed consent in accordance with ICHGCP and local legislation prior to admission to the trial
+* Six minute walk test (6MWT) distance ≤350 m at screening and at baseline.
+* Patients with CHF diagnosed for at least 3 months before Visit 1, and currently in NYHA class II-IV
+* Chronic heart failure (CHF) with preserved Ejection fraction (EF) defined as left ventricle ejection fraction(LVEF) \> 40 % as per echocardiography at Visit 1 per local reading and no prior measurement of LVEF ≤ 40% under stable conditions.
+* Elevated N-Terminal Pro-Brain Natriuretic Peptide (NT-proBNP) \> 300 pg/ml for patients without atrial fibrillation (AF), OR \> 600 pg/ml for patients with AF, as analysed at the Central laboratory at Visit 1
+* Patients must have at least one of the following evidence of heart failure (HF):
+
+  * Structural heart disease (left atrial enlargement and/or left ventricular hypertrophy) documented by echocardiogram at Visit 1, OR
+  * Documented Hospitalization for Heart Failure (HHF) within 12 months prior to Visit 1
+* Consistent with prevailing CV guidelines, if oral diuretics are prescribed to control symptoms, patients must be on an appropriate and stable dose of oral diuretics for at least 2 weeks prior to Visit 1 to control symptoms.
+* Clinically stable at randomization with no signs of heart failure decompensation (as per investigator judgement).
+
+Exclusion Criteria:
+
+* Myocardial infarction (increase in cardiac enzymes in combination with symptoms of ischaemia or newly developed ischaemic ECG changes), coronary artery bypass graft surgery or other major cardiovascular surgery, stroke or transient ischemic attack in past 90 days prior to Visit 1
+* Acute decompensated HF (exacerbation of CHF) requiring intravenous (i.v.) diuretics, i.v. inotropes or i.v. vasodilators, or left ventricular assist device within 4 weeks prior to Visit 1, and/or during screening period until Visit 2
+* Previous or current randomisation in another Empagliflozin Heart Failure trial (i.e. studies 1245.110, 1245.121, 1245-0168)
+* Type 1 Diabetes Mellitus (T1DM)
+* Impaired renal function, defined as eGFR \< 20 mL/min/1.73 m2 (CKD-EPIcr) or requiring dialysis, as determined at Visit 1
+* Symptomatic hypotension or a systolic blood pressure (SBP) \< 100 mmHg at Visit 1 or 2
+* SBP ≥ 180 mmHg at Visit 1 or 2, or SBP \>160mmHg at both Visit 1 and 2
+* Atrial fibrillation or atrial flutter with a resting heart rate \> 110 bpm documented by ECG at Visit 1 (Screening)
+* Unstable angina pectoris in past 30 days prior to Visit 1
+* Largest distance walked in 6 minutes (6MWTD) at baseline \<100m.
+* Any presence of condition that precludes exercise testing such as:
+
+  * claudication,
+  * uncontrolled (according to investigator judgement) bradyarrhythmia or tachyarrhythmia,
+  * significant musculoskeletal disease,
+  * primary pulmonary hypertension,
+  * severe obesity (body mass index ≥40.0 kg/m2),
+  * orthopedic conditions that limit the ability to walk (such as arthritis in the leg, knee or hip injuries)
+  * amputation with artificial limb without stable prosthesis function for the past 3 months
+  * Any condition that in the opinion of the investigator would contraindicate the assessment of 6MWT
+* Patients in a structured (according to Investigator judgement) exercise training program in the 1 month prior to screening or planned to start one during the course of this trial.
+* ICD implantation within 1 month prior to Visit 1 or planned during the course of the trial
+* Implanted cardiac resynchronisation therapy (CRT)
+* Treatment with i.v. iron therapy or erythropoietin (EPO) within 3 months prior to screening.
+* Further exclusion criteria applies",0,1,0,0,0,0,0,0,1,0,0,0,0
+NCT05093621,https://clinicaltrials.gov/study/NCT05093621,,"Inclusion Criteria:
+
+1. Patients with a diagnosis of heart failure and who have been on a stable dose of a diuretic for at least 30 days.
+2. Plan for a daily outpatient oral loop diuretic regimen with anticipated need for long term loop diuretic use
+3. ≥ 18 years of age
+4. Signed informed consent
+
+Exclusion Criteria:
+
+1. End-stage renal disease requiring dialysis therapy
+2. Inability or unwillingness to comply with the study requirements
+3. History of heart transplant or actively listed for heart transplant
+4. Implanted left ventricular assist device or implant anticipated \<3 months
+5. Pregnant or nursing women or women who are trying to conceive
+6. Malignancy or other non-cardiac condition limiting life expectancy to \<12 months
+7. Known hypersensitivity to furosemide, torsemide, or related agents",0,1,0,0,0,1,0,0,0,0,0,1,0
