@@ -164,7 +164,8 @@ npm run check:switch   # after a build: switches condition in headless Chrome an
 
 ## 3. Screenshots
 
-Taken from the [live app](https://leftout.amplify.app/) on December 9, 2026.
+Taken from the [live app](https://leftout.amplify.app/): the main table on
+December 10, 2026, the other two on December 9.
 
 **The main table:** for lung cancer, the share of 3,802 trials that exclude
 each group, with 95% intervals and the validation banner.
