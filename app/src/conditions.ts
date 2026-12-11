@@ -22,6 +22,7 @@ export const AUTHOR_LINKS = [
   { label: 'GitHub', href: 'https://github.com/efchea1' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/emmanuel-fle-chea/' },
   { label: 'X', href: 'https://x.com/EmmanuelFleChea' },
+  { label: 'Source code', href: REPO },
 ]
 
 export type AccuracyInfo = {
