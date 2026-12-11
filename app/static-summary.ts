@@ -8,7 +8,7 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import type { Plugin } from 'vite'
-import { CONDITIONS, DISCLAIMER, REPO, noteText, rankGroups } from './src/conditions.ts'
+import { AUTHOR_LINKS, BUILT_BY, CONDITIONS, DISCLAIMER, INTRO, REPO, noteText, rankGroups } from './src/conditions.ts'
 
 type Summary = {
   n_trials: number
@@ -109,7 +109,7 @@ export function renderSummary(dataDir: string, readmePath: string): string {
       return `<h3>${esc(c.name)}</h3>
         <p class="note">${esc(info.intro)}</p>
         <table>
-          <thead><tr><th scope="col">Excluded group</th><th scope="col" class="num">Trials excluding (hand labels)</th><th scope="col" class="num">Precision (95% range)</th><th scope="col" class="num">Recall (95% range)</th></tr></thead>
+          <thead><tr><th scope="col">Excluded group</th><th scope="col" class="num">Trials excluding (labels)</th><th scope="col" class="num">Precision (95% range)</th><th scope="col" class="num">Recall (95% range)</th></tr></thead>
           <tbody>
               ${rows}
           </tbody>
@@ -153,9 +153,14 @@ export function renderSummary(dataDir: string, readmePath: string): string {
     .sort()
     .join(', ')
 
+  const authorLinks = AUTHOR_LINKS.map(
+    ({ label, href }) => ` · <a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`,
+  ).join('')
+
   return `<main class="static-summary">
         <h1>LeftOut</h1>
         <p class="tagline">LeftOut shows how often clinical trial eligibility criteria exclude common groups of patients, such as people with kidney disease, HIV or a past cancer, using trials registered on ClinicalTrials.gov.</p>
+        <p>${esc(INTRO)}</p>
         <p class="badge"><strong>Preliminary.</strong> ${checked}. Use these to see patterns across trials, not as exact figures to cite.</p>
         <p>The interactive version (with JavaScript) adds, for each group, breakdowns by phase, lead sponsor, start date and recruiting status, and example sentences from the criteria.</p>
         <h2>Groups excluded, by condition</h2>
@@ -172,7 +177,10 @@ export function renderSummary(dataDir: string, readmePath: string): string {
           ${exampleItems}
         </ul>
         <p class="note">Code and method: <a href="${REPO}">GitHub repository</a> · <a href="${sectionLink(readme, 5)}">README section 5 (what I found)</a> · <a href="${sectionLink(readme, 6)}">README section 6 (validation)</a>. Turn on JavaScript for the interactive version.</p>
-        <footer class="note">${esc(DISCLAIMER)}</footer>
+        <footer class="note">
+          <p>${esc(BUILT_BY)}${authorLinks}</p>
+          <p>${esc(DISCLAIMER)}</p>
+        </footer>
       </main>`
 }
 

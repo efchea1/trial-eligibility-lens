@@ -1,6 +1,16 @@
 import { Fragment, useEffect, useState } from 'react'
 import { Accuracy } from './Accuracy'
-import { CONDITIONS, DISCLAIMER, noteText, rankGroups, type Condition } from './conditions'
+import {
+  AUTHOR_LINKS,
+  BUILT_BY,
+  CONDITIONS,
+  DISCLAIMER,
+  INTRO,
+  INTRO_HOW,
+  noteText,
+  rankGroups,
+  type Condition,
+} from './conditions'
 import { ResultsTable, type Category, type Row } from './ResultsTable'
 
 type Summary = {
@@ -68,6 +78,9 @@ function App() {
         <p className="tagline">
           How often clinical trial eligibility criteria exclude common groups of patients.
         </p>
+        <p>
+          {INTRO} {INTRO_HOW}
+        </p>
       </header>
 
       <p className="badge" role="note">
@@ -134,7 +147,20 @@ function App() {
         )}
       </section>
 
-      <footer className="note">{DISCLAIMER}</footer>
+      <footer className="note">
+        <p>
+          {BUILT_BY}
+          {AUTHOR_LINKS.map(({ label, href }) => (
+            <Fragment key={label}>
+              {' · '}
+              <a href={href} target="_blank" rel="noopener noreferrer">
+                {label}
+              </a>
+            </Fragment>
+          ))}
+        </p>
+        <p>{DISCLAIMER}</p>
+      </footer>
     </main>
   )
 }

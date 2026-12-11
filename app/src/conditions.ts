@@ -9,6 +9,21 @@ export const REPO = 'https://github.com/efchea1/trial-eligibility-lens'
 export const DISCLAIMER =
   'Independent project, not affiliated with NIH or ClinicalTrials.gov. Not medical advice.'
 
+/** Intro under the subtitle: the app shows both sentences, the no-JavaScript summary only the first. */
+export const INTRO =
+  'Trial eligibility rules decide who new drugs are tested on, and who the evidence later applies to.'
+export const INTRO_HOW =
+  'Pick a condition to see how often its trials exclude groups like older adults or people with kidney disease, HIV or a past cancer, then open any group to read the sentences behind the number.'
+
+/** Credit line above the footer line, followed by the links. */
+export const BUILT_BY =
+  'Built by Emmanuel Fle Chea, MPH, clinical data scientist and AI engineer, for the AWS Amplify Your Ideas competition'
+export const AUTHOR_LINKS = [
+  { label: 'GitHub', href: 'https://github.com/efchea1' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/emmanuel-fle-chea/' },
+  { label: 'X', href: 'https://x.com/EmmanuelFleChea' },
+]
+
 export type AccuracyInfo = {
   /** Path of the scored validation results, as written by score_validation.py. */
   file: string
@@ -40,7 +55,7 @@ export const CONDITIONS: Condition[] = [
     name: 'Lung cancer',
     hidden: [],
     validation: {
-      headline: 'checked against 60 hand-labelled lung cancer trials',
+      headline: 'checked against 60 labelled lung cancer trials',
       detail:
         'On 30 trials not used for tuning, it mostly missed exclusions rather than inventing them, so these figures are more likely slightly too low than too high. See “How accurate is this?” below the table.',
       accuracy: {
@@ -63,7 +78,7 @@ export const CONDITIONS: Condition[] = [
     note:
       'Prior or concurrent cancer ({pct:prior_cancer}) is likely much too low for heart failure: in a blind check of 30 trials, the classifier found only 3 of 13 trials that exclude it (recall 0.23).',
     validation: {
-      headline: 'checked against 30 hand-labelled heart failure trials',
+      headline: 'checked against 30 labelled heart failure trials',
       detail:
         'On 30 randomly chosen trials, it mostly missed exclusions rather than inventing them (14 misses and 2 false flags in the groups shown), so these figures are more likely too low than too high. See “How accurate is this?” below the table.',
       accuracy: {
@@ -85,7 +100,7 @@ export const CONDITIONS: Condition[] = [
     name: 'Type 2 diabetes',
     hidden: ONCOLOGY_ONLY,
     validation: {
-      headline: 'checked against 30 hand-labelled type 2 diabetes trials',
+      headline: 'checked against 30 labelled type 2 diabetes trials',
       detail:
         'On 30 randomly chosen trials, it mostly missed exclusions rather than inventing them (15 misses and 4 false flags in the groups shown), so these figures are more likely too low than too high. See “How accurate is this?” below the table.',
       accuracy: {
@@ -107,9 +122,9 @@ export const CONDITIONS: Condition[] = [
     name: "Alzheimer's disease",
     hidden: ONCOLOGY_ONLY,
     note:
-      "Psychiatric history ({pct:psychiatric}) was checked on 30 hand-labelled trials, counting only psychiatric conditions separate from Alzheimer's disease: precision 0.95 (0.75–0.99), recall 0.95 (0.75–0.99).",
+      "Psychiatric history ({pct:psychiatric}) was checked on 30 labelled trials, counting only psychiatric conditions separate from Alzheimer's disease: precision 0.95 (0.75–0.99), recall 0.95 (0.75–0.99).",
     validation: {
-      headline: "checked against 30 hand-labelled Alzheimer's trials",
+      headline: "checked against 30 labelled Alzheimer's trials",
       detail:
         'On 30 randomly chosen trials, it mostly missed exclusions rather than inventing them (23 misses and 1 false flag in the groups shown), so these figures are more likely too low than too high. See “How accurate is this?” below the table.',
       accuracy: {
@@ -130,9 +145,9 @@ export const CONDITIONS: Condition[] = [
     name: 'Depression',
     hidden: ONCOLOGY_ONLY,
     note:
-      'Psychiatric history ({pct:psychiatric}) was checked on 30 hand-labelled trials, counting only psychiatric conditions other than the depression itself: precision 0.96 (0.82–0.99), recall 1.00 (0.87–1.00).',
+      'Psychiatric history ({pct:psychiatric}) was checked on 30 labelled trials, counting only psychiatric conditions other than the depression itself: precision 0.96 (0.82–0.99), recall 1.00 (0.87–1.00).',
     validation: {
-      headline: 'checked against 30 hand-labelled depression trials',
+      headline: 'checked against 30 labelled depression trials',
       detail:
         'On 30 randomly chosen trials, it mostly missed exclusions rather than inventing them (8 misses and 2 false flags in the groups shown), so these figures are more likely too low than too high. See “How accurate is this?” below the table.',
       accuracy: {

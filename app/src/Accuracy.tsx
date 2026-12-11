@@ -53,7 +53,7 @@ export function Accuracy({ info, order }: { info: AccuracyInfo; order: string[] 
             <tr>
               <th scope="col">Excluded group</th>
               <th scope="col" className="num">
-                Trials excluding (hand labels)
+                Trials excluding (labels)
               </th>
               <th scope="col" className="num">Precision</th>
               <th scope="col" className="num">Recall</th>
